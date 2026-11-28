@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Saturday &middot; November 28, 2026</p>
-        <h1>2 summaries, distilled.</h1>
+        <h1>3 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -410,6 +410,7 @@
         <div class="cards">
         <a class="card" href="#willphillips-24h-inside-ai-research-lab-world-models"><span class="num">01</span><span><span class="card-title">24h Inside a $5.3B AI Research Lab Building World Models for the Robotics Industry</span><span class="card-byline">Will Phillips</span></span><span class="card-dur">5:36</span><span class="listen-state" data-slug="willphillips-24h-inside-ai-research-lab-world-models"></span></a>
         <a class="card" href="#thisweekinstartups-rauch-vercel-biggest-customer-isnt-human"><span class="num">02</span><span><span class="card-title">Vercel&#x27;s Founder: My Biggest Customer Isn&#x27;t Human Anymore</span><span class="card-byline">This Week in Startups</span></span><span class="card-dur">7:20</span><span class="listen-state" data-slug="thisweekinstartups-rauch-vercel-biggest-customer-isnt-human"></span></a>
+        <a class="card" href="#natolambert-most-impactful-post-training-research-directions"><span class="num">03</span><span><span class="card-title">Today&#x27;s Most Impactful Post-Training Research Directions</span><span class="card-byline">Nathan Lambert</span></span><span class="card-dur">6:28</span><span class="listen-state" data-slug="natolambert-most-impactful-post-training-research-directions"></span></a>
         </div>
       </nav>
     </section>
@@ -505,6 +506,57 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#willphillips-24h-inside-ai-research-lab-world-models" data-route="article">&larr; Will Phillips</a>
         <a class="to-index" href="2026-11-28.html" data-route="index">All summaries</a>
+        <a class="next" href="#natolambert-most-impactful-post-training-research-directions" data-route="article">Nathan Lambert &middot; Today&#x27;s Most Impactful Post-Training Research Directions &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="natolambert-most-impactful-post-training-research-directions" hidden>
+      <div class="article-bar"><a class="back" href="2026-11-28.html" data-route="index">&larr; November 28, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Today&#x27;s Most Impactful Post-Training Research Directions &mdash; November 28, 2026 <span class="dur">&middot; 6:28</span></p>
+        <audio controls preload="none" src="../podcasts/natolambert-most-impactful-post-training-research-directions.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/natolambert-most-impactful-post-training-research-directions.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="natolambert-most-impactful-post-training-research-directions" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="natolambert-most-impactful-post-training-research-directions"></div>
+        <div class="episode-download"><a href="../podcasts/natolambert-most-impactful-post-training-research-directions.mp3" download>Download natolambert-most-impactful-post-training-research-directions.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Nathan Lambert</dd></div>
+        <div><dt>Published</dt><dd>November 28, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=Ud4sQz-5TOk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Nathan Lambert &middot; The post-training research directions that matter most, from his Cornell talk</p>
+        <h2>Today&#x27;s Most Impactful Post-Training Research Directions</h2>
+        <div>
+<p>On Nathan Lambert, &quot;Today&#x27;s Most Impactful Post-Training Research Directions&quot; is a talk Lambert gave at Cornell University on November 20, 2026, under his slide title &quot;Pushing Frontiers in Open Language Model Post-Training.&quot; Lambert, the author of the Interconnects newsletter and a well known open models researcher from the Allen Institute for AI, introduces himself in a new role: executive director of Trillium Labs, a nonprofit he set up to continue open post-training research and bridge the gap between academia and industry. The talk is his research agenda for that institution, a map of the problems he thinks matter most.</p>
+<p>Two thoughts frame everything. The first is scale: frontier post-training is now truly expensive and complicated, and the field&#x27;s shared knowledge is where pre-training knowledge was in 2023, right after ChatGPT, when many teams were trying to reproduce something the open community could not yet do reliably. The second is that post-training processes are poorly documented. Lambert says he has carried a laundry list for years of questions he considers crucial that his team at AI2 never had time to study while building Olmo, and the published literature is oddly empty for researchers who have modest compute and want to fine-tune models.</p>
+<p>He starts with a recap. Post-training, a term that coalesced inside OpenAI around the GPT-4 report, is a sequence of optimization methods combined through tacit recipes with data to produce a finished model. Its canonical recipes run from InstructGPT, with the three step RLHF process of supervised fine-tuning, reward modeling, and reinforcement learning, through the maturing open recipe of Tulu 3, where his team named RLVR, reinforcement learning with verifiable rewards, to DeepSeek-R1, which publicly showed large scale RL producing reasoning behavior and reoriented the whole industry.</p>
+<p>Today&#x27;s recipes are more specialized again. Labs use supervised fine-tuning and scaled RL to train teacher models for specific domains such as writing, coding, and math, then merge the teachers back into one model with techniques such as multi-teacher on-policy distillation, a term Xiaomi introduced with its MiMo V2 Flash model. On-policy distillation is the genuinely new idea of 2026, Lambert argues, and it needs far more academic study.</p>
+<p>The economics have flipped. When Lambert was at AI2 in 2024, post-training took the scraps, roughly 5 percent of compute, while DeepSeek-R1 spent about 95 percent of its compute on pre-training and a sliver on RL. Now post-training is estimated to consume most of a frontier lab&#x27;s compute, driven by the inference cost of large RL runs, and doing it well costs tens or hundreds of millions of dollars rather than a few million.</p>
+<p>One consequence is the rise of what he calls post-post training: taking a finished downloadable model and adapting it to a domain. He points to the legal startup Harvey, which fine-tuned the multi-trillion parameter Kimi model to beat frontier models on its legal tasks at much lower cost, and to similar work at Mercor. Another consequence worries him more. Fewer labs release base models, especially in China, and core post-training research depends on those base models, so the research community&#x27;s room to work is shrinking.</p>
+<p>The heart of the talk is a list of concrete problems. The first is harness specialization: how models use context and memory, and what the lasting abstractions should be. He praises the Context Language Models paper, which lets a model edit and manage its own context instead of relying on human designed primitives like compaction, and he argues that composing many different models inside one harness, routing tasks to the right model, is far richer than today&#x27;s subagent patterns.</p>
+<p>The second problem is character training, the suite of methods that shape a model&#x27;s personality and values, connected to documents like Claude&#x27;s constitution and OpenAI&#x27;s model spec. The open question is philosophical: is a robust, lasting model character actually achievable, or is alignment messy empirical engineering and character always breakable? Lambert notes that OpenAI recently rebuilt its model spec from the ground up for an agentic world rather than a chat world, that his own Open Character Training work measured traits in chat settings, and that attributing an agent&#x27;s actions to values is the harder, newer problem.</p>
+<p>The third problem is making data. Building good post-training data now takes serious compute, because candidate data has to be tested in evaluation rollouts and training runs, and Lambert wants working patterns that let the open community contribute the way it wants to. He holds up TMax, Hamish Ivison&#x27;s project of open RL recipes for terminal agents, as the model: progress built on deep, unglamorous care, reading thousands of data points by hand.</p>
+<p>Then come three scaling problems nobody has answered. Reasoning efficiency asks how token efficient a model is at reaching an answer: every frontier lab now advertises higher scores at fewer tokens, yet nobody has published where in the process to turn that dial. Lambert dreams of a controlled study with a single knob for compressing chain of thought, releasing checkpoints with different reasoning behavior from the same base model.</p>
+<p>Scaling laws for RL ask how much RL compute to spend for a given performance. He cites ScaleRL, a first pass from researchers at Meta that fits a curve predicting asymptotic accuracy on math tasks, but what he wants is methodological: a scaling ladder for RL, like the ladder pre-training researchers climb to de-risk ideas before a big run, so techniques like reasoning efficiency can be tested with confidence.</p>
+<p>Multi-agent scaling laws ask when agent swarms are worth it. OpenAI put thousands of agents on a Navier-Stokes problem, and labs publish plots showing more agents finishing faster, but the controlled studies are missing: which tasks benefit, whether heterogeneous models help, and how training should teach a model to use a subagent as a skill. Between the scaling topics he discusses Never Give Up, a method from an intern, Michael Nikovich, which dynamically changes how many completions GRPO samples per prompt so compute flows toward hard problems instead of being wasted on easy ones. Even that simple idea, he says, proved shockingly hard to make beat vanilla GRPO, which is itself an argument for more controlled empirical work.</p>
+<p>He closes with recursive self-improvement, the discourse he heard around Cornell about whether research still matters. His pushback is that research is mostly standard setting, communication, mentorship, and ecosystem building, and that the load bearing part of a researcher&#x27;s value, the idea and the vision, can be a tiny percentage of the hours worked. He questions what it means when Anthropic reports that AI models led 26 percent of the work over the summer: a student who implements and runs experiments is said to lead a paper, but the principal investigator&#x27;s insight is the piece that matters, and models are not close to supplying it. Models also cannot yet accelerate understanding itself, and their weakness at writing means they cannot yet build a literature of knowledge the way human scientists do.</p>
+<p>Some work would clearly be faster today: applying a new optimizer like DPO to real models, the Zephyr-Beta and Tulu 2 breakthroughs of November 2023, took six months mostly waiting on the right dataset and implementation, and evaluation projects like RewardBench were bottlenecked on code and data plumbing. But the long grind he values, the Tulu 3 and Olmo line of evolving evaluations, cleaning datasets, and tracking the open literature for months, will not change substantially. Trillium Labs, he says, is being built to do exactly that unautomatable work in public, releasing data and RL checkpoints so society has the tools to understand these systems. The lab is hiring researchers, students, interns, and fellows.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Can a model&#x27;s character be made genuinely robust across new domains, or will character training always turn out to be breakable surface behavior once agents act in the world?</li>
+<li>Where in the post-training process is reasoning efficiency actually controlled, and will any lab or open group publish the controlled study, with checkpoints, that shows how to turn that dial?</li>
+<li>As base model releases keep shrinking, especially from Chinese labs, what replaces them as the substrate for open post-training research?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary and episode are grounded in the full auto-generated English caption track of the video itself, fetched through the Android 20.10.38 player client; the caption endpoint returned srv3 XML for a json3 request, so the srv3 file is the grounding artifact. All three player clients served the identical title used here, matching the listing and oEmbed titles. Auto-caption garbles were corrected to published spellings in prose, including Trillium Labs (captioned as Trillion Labs), Tulu 3, AI2, Mercor (captioned as Merker), Nemotron (captioned as Nimetron), MiMo V2 Flash, and DeepSeek-R1 in one place where the captions read DeepSeek-R4. The talk is a single speaker recording with no host or introducer; Lambert confirms the Cornell setting and date in the talk itself.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#thisweekinstartups-rauch-vercel-biggest-customer-isnt-human" data-route="article">&larr; This Week in Startups</a>
+        <a class="to-index" href="2026-11-28.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -517,7 +569,8 @@
     (() => {
       const TITLES = {
       "willphillips-24h-inside-ai-research-lab-world-models": "24h Inside a $5.3B AI Research Lab Building World Models for the Robotics Industry",
-      "thisweekinstartups-rauch-vercel-biggest-customer-isnt-human": "Vercel's Founder: My Biggest Customer Isn't Human Anymore"
+      "thisweekinstartups-rauch-vercel-biggest-customer-isnt-human": "Vercel's Founder: My Biggest Customer Isn't Human Anymore",
+      "natolambert-most-impactful-post-training-research-directions": "Today's Most Impactful Post-Training Research Directions"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
