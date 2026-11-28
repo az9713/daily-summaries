@@ -1,6 +1,6 @@
 {
- "total": 972,
- "playable": 959,
+ "total": 973,
+ "playable": 960,
  "episodes": [
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natolambert-most-impactful-post-training-research-directions.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#natolambert-most-impactful-post-training-research-directions",
    "source_url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk"
+  },
+  {
+   "slug": "betterway-why-chinese-ai-is-slowing-down",
+   "title": "Here’s Why Chinese AI is Slowing Down",
+   "channel": "BetterWay",
+   "date": "2026-11-28",
+   "duration": "6:04",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/betterway-why-chinese-ai-is-slowing-down.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#betterway-why-chinese-ai-is-slowing-down",
+   "source_url": "https://www.youtube.com/watch?v=kIqdRzPa2VE"
   },
   {
    "slug": "bigthink-brian-greene-limits-of-human-mind",
