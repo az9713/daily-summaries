@@ -1,6 +1,6 @@
 {
- "total": 973,
- "playable": 960,
+ "total": 974,
+ "playable": 961,
  "episodes": [
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/betterway-why-chinese-ai-is-slowing-down.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#betterway-why-chinese-ai-is-slowing-down",
    "source_url": "https://www.youtube.com/watch?v=kIqdRzPa2VE"
+  },
+  {
+   "slug": "mts-anson-yu-ai-agents-vibe-hardware-boom",
+   "title": "AI Agents Will Spark a Vibe Hardware Boom in 1 Year | Anson Yu",
+   "channel": "MTS",
+   "date": "2026-11-28",
+   "duration": "4:45",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-anson-yu-ai-agents-vibe-hardware-boom.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#mts-anson-yu-ai-agents-vibe-hardware-boom",
+   "source_url": "https://www.youtube.com/watch?v=r689tptN5Vo"
   },
   {
    "slug": "bigthink-brian-greene-limits-of-human-mind",
