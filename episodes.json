@@ -1,6 +1,6 @@
 {
- "total": 971,
- "playable": 958,
+ "total": 972,
+ "playable": 959,
  "episodes": [
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-rauch-vercel-biggest-customer-isnt-human.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#thisweekinstartups-rauch-vercel-biggest-customer-isnt-human",
    "source_url": "https://www.youtube.com/watch?v=kggP6KwWVu0"
+  },
+  {
+   "slug": "natolambert-most-impactful-post-training-research-directions",
+   "title": "Today's Most Impactful Post-Training Research Directions",
+   "channel": "Nathan Lambert",
+   "date": "2026-11-28",
+   "duration": "6:28",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natolambert-most-impactful-post-training-research-directions.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#natolambert-most-impactful-post-training-research-directions",
+   "source_url": "https://www.youtube.com/watch?v=Ud4sQz-5TOk"
   },
   {
    "slug": "bigthink-brian-greene-limits-of-human-mind",
