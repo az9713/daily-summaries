@@ -1,6 +1,6 @@
 {
- "total": 970,
- "playable": 957,
+ "total": 971,
+ "playable": 958,
  "episodes": [
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/willphillips-24h-inside-ai-research-lab-world-models.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#willphillips-24h-inside-ai-research-lab-world-models",
    "source_url": "https://www.youtube.com/watch?v=X9ey-uRWmu8"
+  },
+  {
+   "slug": "thisweekinstartups-rauch-vercel-biggest-customer-isnt-human",
+   "title": "Vercel's Founder: My Biggest Customer Isn't Human Anymore",
+   "channel": "This Week in Startups",
+   "date": "2026-11-28",
+   "duration": "7:20",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-rauch-vercel-biggest-customer-isnt-human.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-28.html#thisweekinstartups-rauch-vercel-biggest-customer-isnt-human",
+   "source_url": "https://www.youtube.com/watch?v=kggP6KwWVu0"
   },
   {
    "slug": "bigthink-brian-greene-limits-of-human-mind",
