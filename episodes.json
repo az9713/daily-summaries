@@ -1,6 +1,6 @@
 {
- "total": 986,
- "playable": 973,
+ "total": 987,
+ "playable": 974,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/samuelalexander-openai-protein-models.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#samuelalexander-openai-protein-models",
    "source_url": "https://www.youtube.com/watch?v=ZZXlLj2Ne7E"
+  },
+  {
+   "slug": "mts-closed-frontier-labs-ai-science",
+   "title": "Closed Frontier Labs Won't Win AI Science | MIT & AlphaHive",
+   "channel": "MTS",
+   "date": "2026-11-29",
+   "duration": "5:55",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-closed-frontier-labs-ai-science.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#mts-closed-frontier-labs-ai-science",
+   "source_url": "https://www.youtube.com/watch?v=LiNdSbJ0T2s"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
