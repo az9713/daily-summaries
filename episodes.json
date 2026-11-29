@@ -1,6 +1,6 @@
 {
- "total": 987,
- "playable": 974,
+ "total": 988,
+ "playable": 975,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-closed-frontier-labs-ai-science.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#mts-closed-frontier-labs-ai-science",
    "source_url": "https://www.youtube.com/watch?v=LiNdSbJ0T2s"
+  },
+  {
+   "slug": "natebjones-stop-hitting-try-again",
+   "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-11-29",
+   "duration": "7:48",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-stop-hitting-try-again.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#natebjones-stop-hitting-try-again",
+   "source_url": "https://www.youtube.com/watch?v=3RthLAVII2E"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
