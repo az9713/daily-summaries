@@ -1,6 +1,6 @@
 {
- "total": 978,
- "playable": 965,
+ "total": 979,
+ "playable": 966,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-alex-imas-ai-abundance-who-benefits.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#turingpost-alex-imas-ai-abundance-who-benefits",
    "source_url": "https://www.youtube.com/watch?v=0Y99PYTaHyI"
+  },
+  {
+   "slug": "peteryang-inside-snowflake-ai-software-factory",
+   "title": "Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+   "channel": "Peter Yang",
+   "date": "2026-11-29",
+   "duration": "7:08",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/peteryang-inside-snowflake-ai-software-factory.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#peteryang-inside-snowflake-ai-software-factory",
+   "source_url": "https://www.youtube.com/watch?v=dx9WXeDSg7I"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
