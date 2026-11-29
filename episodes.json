@@ -1,6 +1,6 @@
 {
- "total": 985,
- "playable": 972,
+ "total": 986,
+ "playable": 973,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/moonshots-longevity-update-age-reversal-timelines-lev.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#moonshots-longevity-update-age-reversal-timelines-lev",
    "source_url": "https://www.youtube.com/watch?v=svdww-tW3Ys"
+  },
+  {
+   "slug": "samuelalexander-openai-protein-models",
+   "title": "OpenAI models meet protein research: outperform specialized protein models at some tasks",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-11-29",
+   "duration": "8:05",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/samuelalexander-openai-protein-models.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#samuelalexander-openai-protein-models",
+   "source_url": "https://www.youtube.com/watch?v=ZZXlLj2Ne7E"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
