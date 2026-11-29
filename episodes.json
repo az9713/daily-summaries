@@ -1,6 +1,6 @@
 {
- "total": 979,
- "playable": 966,
+ "total": 980,
+ "playable": 967,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/peteryang-inside-snowflake-ai-software-factory.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#peteryang-inside-snowflake-ai-software-factory",
    "source_url": "https://www.youtube.com/watch?v=dx9WXeDSg7I"
+  },
+  {
+   "slug": "aiengineer-frank-coyle-ontologies-guardrails-agents",
+   "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+   "channel": "AI Engineer",
+   "date": "2026-11-29",
+   "duration": "6:54",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/aiengineer-frank-coyle-ontologies-guardrails-agents.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#aiengineer-frank-coyle-ontologies-guardrails-agents",
+   "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
