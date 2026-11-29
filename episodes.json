@@ -1,7 +1,19 @@
 {
- "total": 976,
- "playable": 963,
+ "total": 977,
+ "playable": 964,
  "episodes": [
+  {
+   "slug": "davidsenra-carl-pei-nothing",
+   "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+   "channel": "David Senra",
+   "date": "2026-11-29",
+   "duration": "9:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-carl-pei-nothing.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#davidsenra-carl-pei-nothing",
+   "source_url": "https://www.youtube.com/watch?v=pm3fH88zpMQ"
+  },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
    "title": "24h Inside a $5.3B AI Research Lab Building World Models for the Robotics Industry",
