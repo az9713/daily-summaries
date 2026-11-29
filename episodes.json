@@ -1,6 +1,6 @@
 {
- "total": 983,
- "playable": 970,
+ "total": 984,
+ "playable": 971,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theeconomist-china-economy-new-growth-model.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#theeconomist-china-economy-new-growth-model",
    "source_url": "https://www.youtube.com/watch?v=1fmKwvhvLWY"
+  },
+  {
+   "slug": "sabrinahalper-will-depue-intelligence-explosion",
+   "title": "Inside the intelligence explosion — Will DePue",
+   "channel": "Sabrina Halper Show",
+   "date": "2026-11-29",
+   "duration": "7:04",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sabrinahalper-will-depue-intelligence-explosion.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#sabrinahalper-will-depue-intelligence-explosion",
+   "source_url": "https://www.youtube.com/watch?v=gnc7UgWWugE"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
