@@ -1,6 +1,6 @@
 {
- "total": 984,
- "playable": 971,
+ "total": 985,
+ "playable": 972,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sabrinahalper-will-depue-intelligence-explosion.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#sabrinahalper-will-depue-intelligence-explosion",
    "source_url": "https://www.youtube.com/watch?v=gnc7UgWWugE"
+  },
+  {
+   "slug": "moonshots-longevity-update-age-reversal-timelines-lev",
+   "title": "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317",
+   "channel": "Peter H. Diamandis",
+   "date": "2026-11-29",
+   "duration": "7:08",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/moonshots-longevity-update-age-reversal-timelines-lev.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#moonshots-longevity-update-age-reversal-timelines-lev",
+   "source_url": "https://www.youtube.com/watch?v=svdww-tW3Ys"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
