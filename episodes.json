@@ -1,6 +1,6 @@
 {
- "total": 982,
- "playable": 969,
+ "total": 983,
+ "playable": 970,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mckinsey-ai-value-gap-adoption-value.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#mckinsey-ai-value-gap-adoption-value",
    "source_url": "https://www.youtube.com/watch?v=VVyWcWRUl10"
+  },
+  {
+   "slug": "theeconomist-china-economy-new-growth-model",
+   "title": "China’s economy explained: why Beijing needs a new growth model | The Economist",
+   "channel": "The Economist",
+   "date": "2026-11-29",
+   "duration": "4:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theeconomist-china-economy-new-growth-model.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#theeconomist-china-economy-new-growth-model",
+   "source_url": "https://www.youtube.com/watch?v=1fmKwvhvLWY"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
