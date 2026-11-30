@@ -1,6 +1,6 @@
 {
- "total": 993,
- "playable": 980,
+ "total": 994,
+ "playable": 981,
  "episodes": [
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/indydevdan-2027-plan-king-agentic-engineering.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#indydevdan-2027-plan-king-agentic-engineering",
    "source_url": "https://www.youtube.com/watch?v=qZ2tkItN5Us"
+  },
+  {
+   "slug": "cleoabram-cut-deep-sea-internet-cable",
+   "title": "What If You Cut A Deep Sea Internet Cable?",
+   "channel": "Cleo Abram",
+   "date": "2026-11-30",
+   "duration": "4:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cleoabram-cut-deep-sea-internet-cable.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#cleoabram-cut-deep-sea-internet-cable",
+   "source_url": "https://www.youtube.com/watch?v=IiccMHqXxVo"
   },
   {
    "slug": "davidsenra-carl-pei-nothing",
