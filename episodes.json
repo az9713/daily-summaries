@@ -1,6 +1,6 @@
 {
- "total": 988,
- "playable": 975,
+ "total": 989,
+ "playable": 976,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-stop-hitting-try-again.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#natebjones-stop-hitting-try-again",
    "source_url": "https://www.youtube.com/watch?v=3RthLAVII2E"
+  },
+  {
+   "slug": "samuelalexander-student-ai-ivy-league-math",
+   "title": "This student claims AI has ruined his Ivy League applied-math classes",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-11-29",
+   "duration": "5:32",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/samuelalexander-student-ai-ivy-league-math.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#samuelalexander-student-ai-ivy-league-math",
+   "source_url": "https://www.youtube.com/watch?v=X_lPNPzEIqA"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
