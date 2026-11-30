@@ -1,6 +1,6 @@
 {
- "total": 989,
- "playable": 976,
+ "total": 990,
+ "playable": 977,
  "episodes": [
   {
    "slug": "davidsenra-carl-pei-nothing",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/samuelalexander-student-ai-ivy-league-math.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#samuelalexander-student-ai-ivy-league-math",
    "source_url": "https://www.youtube.com/watch?v=X_lPNPzEIqA"
+  },
+  {
+   "slug": "wesroth-ai-labs-cryptography-bombshell",
+   "title": "Anthropic just triggered an EMERGENCY panel...",
+   "channel": "Wes Roth",
+   "date": "2026-11-29",
+   "duration": "5:26",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/wesroth-ai-labs-cryptography-bombshell.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-29.html#wesroth-ai-labs-cryptography-bombshell",
+   "source_url": "https://www.youtube.com/watch?v=hW-DwhEY8FA"
   },
   {
    "slug": "willphillips-24h-inside-ai-research-lab-world-models",
