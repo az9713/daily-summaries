@@ -1,6 +1,6 @@
 {
- "total": 1017,
- "playable": 1004,
+ "total": 1018,
+ "playable": 1005,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mastersofscale-ethan-mollick-lose-ai-think-for-us.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#mastersofscale-ethan-mollick-lose-ai-think-for-us",
    "source_url": "https://www.youtube.com/watch?v=uX-Q9vW_cGw"
+  },
+  {
+   "slug": "drbriankeating-proof-nobody-understands-stephen-wolfram",
+   "title": "The Proof Nobody Understands: Stephen Wolfram",
+   "channel": "Dr Brian Keating",
+   "date": "2026-12-01",
+   "duration": "10:17",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/drbriankeating-proof-nobody-understands-stephen-wolfram.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#drbriankeating-proof-nobody-understands-stephen-wolfram",
+   "source_url": "https://www.youtube.com/watch?v=yTWURoKrWJA"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
