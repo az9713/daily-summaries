@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Monday &middot; November 30, 2026</p>
-        <h1>13 summaries, distilled.</h1>
+        <h1>14 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -421,6 +421,7 @@
         <a class="card" href="#oneusefulthing-organizational-ai-gap"><span class="num">11</span><span><span class="card-title">The Organizational AI Gap</span><span class="card-byline">One Useful Thing · Ethan Mollick</span></span><span class="card-dur">9:03</span><span class="listen-state" data-slug="oneusefulthing-organizational-ai-gap"></span></a>
         <a class="card" href="#alexkantrowitz-nvidias-undoing-chinas-ai-decline"><span class="num">12</span><span><span class="card-title">Nvidia’s Undoing?, China’s AI Decline, Alexandr Wang’s Superintelligence Warning</span><span class="card-byline">Alex Kantrowitz</span></span><span class="card-dur">9:01</span><span class="listen-state" data-slug="alexkantrowitz-nvidias-undoing-chinas-ai-decline"></span></a>
         <a class="card" href="#thisweekinstartups-leopolds-leaked-letter"><span class="num">13</span><span><span class="card-title">Leopold’s LEAKED Letter: Gold, Houses, &amp; Nvidia Go To ZERO</span><span class="card-byline">This Week in Startups</span></span><span class="card-dur">9:59</span><span class="listen-state" data-slug="thisweekinstartups-leopolds-leaked-letter"></span></a>
+        <a class="card" href="#betterstack-rsa-rumor-was-wrong"><span class="num">14</span><span><span class="card-title">The RSA Rumor Was Wrong. The Real Paper Is Weirder</span><span class="card-byline">Better Stack</span></span><span class="card-dur">6:16</span><span class="listen-state" data-slug="betterstack-rsa-rumor-was-wrong"></span></a>
         </div>
       </nav>
     </section>
@@ -1050,6 +1051,53 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#alexkantrowitz-nvidias-undoing-chinas-ai-decline" data-route="article">&larr; Alex Kantrowitz</a>
         <a class="to-index" href="2026-11-30.html" data-route="index">All summaries</a>
+        <a class="next" href="#betterstack-rsa-rumor-was-wrong" data-route="article">Better Stack &middot; The RSA Rumor Was Wrong. The Real Paper Is Weirder &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="betterstack-rsa-rumor-was-wrong" hidden>
+      <div class="article-bar"><a class="back" href="2026-11-30.html" data-route="index">&larr; November 30, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">The RSA Rumor Was Wrong. The Real Paper Is Weirder &mdash; November 30, 2026 <span class="dur">&middot; 6:16</span></p>
+        <audio controls preload="none" src="../podcasts/betterstack-rsa-rumor-was-wrong.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/betterstack-rsa-rumor-was-wrong.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="betterstack-rsa-rumor-was-wrong" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="betterstack-rsa-rumor-was-wrong"></div>
+        <div class="episode-download"><a href="../podcasts/betterstack-rsa-rumor-was-wrong.mp3" download>Download betterstack-rsa-rumor-was-wrong.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Better Stack</dd></div>
+        <div><dt>Published</dt><dd>November 30, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=tBnrv8sVezc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Better Stack &middot; The real Anthropic lattice papers behind the RSA-2048 rumor</p>
+        <h2>The RSA Rumor Was Wrong. The Real Paper Is Weirder</h2>
+        <div>
+<p>On Better Stack, &quot;The RSA Rumor Was Wrong. The Real Paper Is Weirder&quot; opens with the rumor that swept through tech circles this week, boosted by people like Elon Musk, that an AI had possibly cracked RSA-2048 encryption. None of that appears to be true. What actually happened is that Anthropic released four theoretical mathematics papers produced with an unreleased Claude model. The main one presents a quantum algorithm that, in theory, solves some of the mathematics behind the new encryption standards built to survive quantum computers faster than anything before it, but only at key sizes far bigger than anyone actually uses. The paper&#x27;s own title calls the algorithm galactic.</p>
+<p>Anthropic posted the four papers on GitHub, and the first one alone runs over 238 pages. Before publishing, Anthropic shared drafts with outside cryptographers and with the US government. A group of 21 cryptographers, the Cryptography Instant Review Group, or CRG, put out its own assessment at the same time. Anthropic&#x27;s summary of the whole release is that the results do not have practical real world consequences for today&#x27;s security systems. So the video&#x27;s real question is why any of this matters at all.</p>
+<p>The answer starts with lattices. A lattice is basically a grid of points, like graph paper, but in hundreds of dimensions. The mathematics problems built on these grids are thought to be unsolvable even by quantum computers, which is why the new post-quantum standards use them. ML-KEM turns that into a puzzle called module learning with errors: a big set of simple equations that all hide the same secret, where every answer has a bit of random noise added. Without the noise, school algebra would hand you the secret. With it, nobody knows a fast way to find it.</p>
+<p>The module part is where the structure comes in. Instead of a giant table of random numbers, ML-KEM builds its equations out of polynomials with 256 coefficients each, which keeps keys small and fast. It comes in three sizes, 512, 768, and 1,024, and all three use that same 256. What changes between them is how many of those blocks get stacked together: two, three, or four. That structure is a trade-off, because CRG notes that unstructured lattices are less efficient but may offer fewer avenues for attack.</p>
+<p>What Claude found, in short, is a quantum algorithm that solves that noisy equations puzzle far faster than any known method, at least in theory, once the puzzle gets big enough. Normally, the work facing an attacker explodes as keys get bigger, and that explosion is what keeps the encryption safe. With this algorithm, the work still grows as keys grow, just nowhere near as fast. There are catches. CRG points out that the slower growth only happens if the standards are scaled up in a certain way. The algorithm also needs a quantum computer, and a machine big enough to run it does not exist as far as anyone knows. Anthropic says it found no faster attack for ordinary computers.</p>
+<p>The word galactic in the paper&#x27;s title is a real term in computer science. It describes an algorithm that wins on paper for enormous inputs but is far too slow for anything of realistic size, and the paper says outright that this one is not practical for the new standards. For the smallest version of the standard, the paper says some of the lattices it has to work through would have more than 2^10400 dimensions. CRG estimates that even 2^1000 operations on a quantum computer, a number over 300 digits long, would fall far below the algorithm&#x27;s cost. There are even older attacks that are cheaper than this new one at the sizes in use today, and those are far out of reach too.</p>
+<p>It all comes down to which dial gets turned. The new attack only pulls ahead of the older ones as each polynomial grows enormously bigger than 256 coefficients. ML-KEM never turns that dial. It gets stronger by stacking more blocks, two, three, or four, with each polynomial stuck at 256. So the attack only wins against giant hypothetical versions of ML-KEM that nobody uses, and it is galactic against the version everyone does use. What does change is the theory. Anthropic says the results lower long-term confidence in structured lattices and calls them a limited signal that weaknesses could be found there in the future. Anthropic still says ML-KEM and ML-DSA are two of the strongest public key algorithms available.</p>
+<p>CRG says it is reasonable to expect the attack will be improved in the near future, and the key question is whether those improvements cut the cost of breaking the actual standards. Scott Aaronson, the complexity theorist who had been hinting at this for a week, wrote a few hours before the papers came out that, assuming the result is correct, these structured lattice problems can no longer be considered quantumly hard. In the same post, he also said it is not an imminent danger to current encryption. The other three papers point the other way: they put the simpler, slower kind of lattice encryption, the kind built on a plain table of random numbers instead of polynomials, on firmer ground, and CRG calls them meaningful evidence for its security against quantum computers. So this is not a sign that lattice encryption in general is in trouble. It is a question mark over the shortcut that makes ML-KEM fast, and if that shortcut ever does fail, there is a slower lattice option that is now on firmer ground.</p>
+<p>The practical advice has four parts. First, keep moving to post-quantum cryptography. CRG is clear that delaying would prolong reliance on existing systems, such as RSA and elliptic curves, which can be broken with far fewer quantum resources than this attack needs, and which NIST already plans to phase out after 2030. Second, if you are picking an ML-KEM size, CRG recommends the highest security level your application can support, ML-KEM-1024 rather than the usual 768 where you can. Third, hybrids: OpenSSH already pairs ML-KEM with X25519 by default, and so does most browser traffic that goes through Cloudflare. The caveat is that a hybrid only keeps you safe as long as one of its two halves holds up, and a big enough quantum computer would break the X25519 half, so against a quantum attacker it is the ML-KEM part doing the work. Right now, no attack, old or new, comes anywhere near breaking it in practice. Fourth, build for agility, so you can swap out an algorithm without a rewrite. CRG is already asking NIST to standardize more designs built on different mathematics, even if they are slower.</p>
+<p>To summarize the whole story: no, Claude did not break your encryption. It found a weak spot in the theory behind the kind of lattice ML-KEM is built on, at a size nobody uses and at a cost the paper itself calls galactic. But attacks only get better. So the boring advice is now urgent: keep migrating, pick the bigger key size, and make swapping algorithms easy.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>CRG expects this attack to be improved in the near future. If an improvement arrives, how will anyone tell whether it has crossed the line from galactic theory into a practical threat against ML-KEM as it is actually deployed, and who should be trusted to make that call?</li>
+<li>These papers were produced with an unreleased AI model, and Anthropic shared drafts with the US government and outside cryptographers before publishing. What should the disclosure norms be when a lab&#x27;s model turns up a cryptographic result, and is a rapid review group of 21 cryptographers the right model for checking one?</li>
+<li>If structured lattices now carry a long term question mark while the slower unstructured designs sit on firmer ground, how much should new deployments hedge toward the slower options today, given the cost of migrating twice?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Summary and episode grounded in the full transcript of this video (about 1,350 words) taken from the watch page&#x27;s own transcript panel, because the YouTube caption endpoints returned login required on every player client and yt-dlp was bot-walled, so no caption file was reachable. The panel transcript is automatic speech recognition text, and its garbled spellings are resolved to the published forms in the prose: &quot;latis&quot; and &quot;latises&quot; for lattice and lattices, &quot;polomials&quot; for polynomials, &quot;MLKM&quot; for ML-KEM, &quot;MLDDSA&quot; for ML-DSA, &quot;CG&quot; in the later chapters for CRG, &quot;NISK&quot; for NIST, &quot;Scott Erensson&quot; for Scott Aaronson, and &quot;2 to the^ of 10,400&quot; for 2^10400. The paper&#x27;s results, the review group&#x27;s estimates, and every other claim are presented strictly as the video presents them, as claims and assessments, not as established results.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#thisweekinstartups-leopolds-leaked-letter" data-route="article">&larr; This Week in Startups</a>
+        <a class="to-index" href="2026-11-30.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1073,7 +1121,8 @@
       "forwardfuture-microsoft-ai-chief-suleyman": "Microsoft AI Chief: AI Risks, Self-Improvement, Anthropic Competition, and more",
       "oneusefulthing-organizational-ai-gap": "The Organizational AI Gap",
       "alexkantrowitz-nvidias-undoing-chinas-ai-decline": "Nvidia’s Undoing?, China’s AI Decline, Alexandr Wang’s Superintelligence Warning",
-      "thisweekinstartups-leopolds-leaked-letter": "Leopold’s LEAKED Letter: Gold, Houses, & Nvidia Go To ZERO"
+      "thisweekinstartups-leopolds-leaked-letter": "Leopold’s LEAKED Letter: Gold, Houses, & Nvidia Go To ZERO",
+      "betterstack-rsa-rumor-was-wrong": "The RSA Rumor Was Wrong. The Real Paper Is Weirder"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
