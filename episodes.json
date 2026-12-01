@@ -1,6 +1,6 @@
 {
- "total": 1003,
- "playable": 990,
+ "total": 1004,
+ "playable": 991,
  "episodes": [
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-leopolds-leaked-letter.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#thisweekinstartups-leopolds-leaked-letter",
    "source_url": "https://www.youtube.com/watch?v=ihzY9ADZF2A"
+  },
+  {
+   "slug": "betterstack-rsa-rumor-was-wrong",
+   "title": "The RSA Rumor Was Wrong. The Real Paper Is Weirder",
+   "channel": "Better Stack",
+   "date": "2026-11-30",
+   "duration": "6:16",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/betterstack-rsa-rumor-was-wrong.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#betterstack-rsa-rumor-was-wrong",
+   "source_url": "https://www.youtube.com/watch?v=tBnrv8sVezc"
   },
   {
    "slug": "davidsenra-carl-pei-nothing",
