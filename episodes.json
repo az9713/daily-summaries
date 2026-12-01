@@ -1,6 +1,6 @@
 {
- "total": 1013,
- "playable": 1000,
+ "total": 1014,
+ "playable": 1001,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/microsoft-datacenter-200000-gpus-catalyst-e6.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#microsoft-datacenter-200000-gpus-catalyst-e6",
    "source_url": "https://www.youtube.com/watch?v=R6NGpXDSfIQ"
+  },
+  {
+   "slug": "632nm-father-silicon-photonics-richard-soref",
+   "title": "The Father of Silicon Photonics on Data Centers, Photonic Chips, and Poetry | Richard Soref",
+   "channel": "632nm",
+   "date": "2026-12-01",
+   "duration": "9:52",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nm-father-silicon-photonics-richard-soref.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#632nm-father-silicon-photonics-richard-soref",
+   "source_url": "https://www.youtube.com/watch?v=keQLqheMaTM"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
