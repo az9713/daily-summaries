@@ -1,6 +1,6 @@
 {
- "total": 1012,
- "playable": 999,
+ "total": 1013,
+ "playable": 1000,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semafor-bill-ackman-jensen-huang-anthropic-ipo.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#semafor-bill-ackman-jensen-huang-anthropic-ipo",
    "source_url": "https://www.youtube.com/watch?v=p_HCDzpxzUI"
+  },
+  {
+   "slug": "microsoft-datacenter-200000-gpus-catalyst-e6",
+   "title": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
+   "channel": "Microsoft",
+   "date": "2026-12-01",
+   "duration": "4:55",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/microsoft-datacenter-200000-gpus-catalyst-e6.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#microsoft-datacenter-200000-gpus-catalyst-e6",
+   "source_url": "https://www.youtube.com/watch?v=R6NGpXDSfIQ"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
