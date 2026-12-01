@@ -1,6 +1,6 @@
 {
- "total": 1014,
- "playable": 1001,
+ "total": 1015,
+ "playable": 1002,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nm-father-silicon-photonics-richard-soref.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#632nm-father-silicon-photonics-richard-soref",
    "source_url": "https://www.youtube.com/watch?v=keQLqheMaTM"
+  },
+  {
+   "slug": "matthewberman-encryption-is-dead-anthropic-cryptography",
+   "title": "Anthropic just cracked Internet Encryption",
+   "channel": "Matthew Berman",
+   "date": "2026-12-01",
+   "duration": "5:57",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-encryption-is-dead-anthropic-cryptography.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#matthewberman-encryption-is-dead-anthropic-cryptography",
+   "source_url": "https://www.youtube.com/watch?v=ez4UG_tOltM"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
