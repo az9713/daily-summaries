@@ -1,6 +1,6 @@
 {
- "total": 1006,
- "playable": 993,
+ "total": 1007,
+ "playable": 994,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thebuilders-feifei-li-autonomous-weapons.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#thebuilders-feifei-li-autonomous-weapons",
    "source_url": "https://www.youtube.com/watch?v=S76poWRwgtE"
+  },
+  {
+   "slug": "turingposttv-why-everyone-fighting-ai-distillation",
+   "title": "Everyone Misread Google's Distillation Page – How Distillation Works Now (GLM 5.2, VOPD, CoT-Proxy)",
+   "channel": "Turing Post TV",
+   "date": "2026-12-01",
+   "duration": "10:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingposttv-why-everyone-fighting-ai-distillation.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#turingposttv-why-everyone-fighting-ai-distillation",
+   "source_url": "https://www.youtube.com/watch?v=HcLpKZh4pzY"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
