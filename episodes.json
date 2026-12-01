@@ -1,7 +1,19 @@
 {
- "total": 1004,
- "playable": 991,
+ "total": 1005,
+ "playable": 992,
  "episodes": [
+  {
+   "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
+   "title": "Scott Aaronson | AI and the Future of Learning Theory Mentorship Workshop | Learning Theory Alliance",
+   "channel": "Learning Theory Alliance (LeT-All)",
+   "date": "2026-12-01",
+   "duration": "8:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/learningtheoryalliance-scott-aaronson-ai-future-learning-theory.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
+   "source_url": "https://www.youtube.com/watch?v=rJfBo_hfK8g"
+  },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
    "title": "AI-related cryptography rumors are going crazy right now",
