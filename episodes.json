@@ -1,6 +1,6 @@
 {
- "total": 1007,
- "playable": 994,
+ "total": 1008,
+ "playable": 995,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingposttv-why-everyone-fighting-ai-distillation.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#turingposttv-why-everyone-fighting-ai-distillation",
    "source_url": "https://www.youtube.com/watch?v=HcLpKZh4pzY"
+  },
+  {
+   "slug": "semianalysis-ep045-ai-labs-selling-cure-cybersecurity",
+   "title": "Ep. 045 - Stolen API Keys Are Worth More Than Cash (Cybersecurity)",
+   "channel": "SemiAnalysis",
+   "date": "2026-12-01",
+   "duration": "9:20",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semianalysis-ep045-ai-labs-selling-cure-cybersecurity.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#semianalysis-ep045-ai-labs-selling-cure-cybersecurity",
+   "source_url": "https://www.youtube.com/watch?v=X2IVZrwLs9s"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
