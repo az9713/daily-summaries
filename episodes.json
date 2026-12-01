@@ -1,6 +1,6 @@
 {
- "total": 1002,
- "playable": 989,
+ "total": 1003,
+ "playable": 990,
  "episodes": [
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/alexkantrowitz-nvidias-undoing-chinas-ai-decline.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#alexkantrowitz-nvidias-undoing-chinas-ai-decline",
    "source_url": "https://www.youtube.com/watch?v=0jqYRntc130"
+  },
+  {
+   "slug": "thisweekinstartups-leopolds-leaked-letter",
+   "title": "Leopold’s LEAKED Letter: Gold, Houses, & Nvidia Go To ZERO",
+   "channel": "This Week in Startups",
+   "date": "2026-11-30",
+   "duration": "9:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-leopolds-leaked-letter.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-11/2026-11-30.html#thisweekinstartups-leopolds-leaked-letter",
+   "source_url": "https://www.youtube.com/watch?v=ihzY9ADZF2A"
   },
   {
    "slug": "davidsenra-carl-pei-nothing",
