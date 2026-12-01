@@ -1,6 +1,6 @@
 {
- "total": 1009,
- "playable": 996,
+ "total": 1010,
+ "playable": 997,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ubscenter-beyond-contracts-profits-oliver-hart.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#ubscenter-beyond-contracts-profits-oliver-hart",
    "source_url": "https://www.youtube.com/watch?v=46NwKVKBMEg"
+  },
+  {
+   "slug": "bigthinkclips-brian-greene-biggest-mysteries-black-holes",
+   "title": "Brian Greene: The biggest mysteries of black holes",
+   "channel": "Big Think Clips",
+   "date": "2026-12-01",
+   "duration": "6:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigthinkclips-brian-greene-biggest-mysteries-black-holes.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#bigthinkclips-brian-greene-biggest-mysteries-black-holes",
+   "source_url": "https://www.youtube.com/watch?v=k1KOdQNae4c"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
