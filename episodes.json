@@ -1,6 +1,6 @@
 {
- "total": 1010,
- "playable": 997,
+ "total": 1011,
+ "playable": 998,
  "episodes": [
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigthinkclips-brian-greene-biggest-mysteries-black-holes.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#bigthinkclips-brian-greene-biggest-mysteries-black-holes",
    "source_url": "https://www.youtube.com/watch?v=k1KOdQNae4c"
+  },
+  {
+   "slug": "siliconvalleygirl-linkedin-ceo-daniel-shapero",
+   "title": "LinkedIn CEO: The Job Market Is Frozen. Here’s How People Still Get Hired",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-01",
+   "duration": "7:58",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-linkedin-ceo-daniel-shapero.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-01.html#siliconvalleygirl-linkedin-ceo-daniel-shapero",
+   "source_url": "https://www.youtube.com/watch?v=iIHrpyXol0s"
   },
   {
    "slug": "samuelalexander-ai-cryptography-rumors",
