@@ -1,6 +1,6 @@
 {
- "total": 1028,
- "playable": 1015,
+ "total": 1029,
+ "playable": 1016,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-1b-bet-ai-models-you-can-own.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#ycombinator-1b-bet-ai-models-you-can-own",
    "source_url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+  },
+  {
+   "slug": "dwarkeshpatel-mr-amodei-tear-down-this-wall",
+   "title": "Mr. Amodei, tear down this wall",
+   "channel": "Dwarkesh Patel",
+   "date": "2026-12-02",
+   "duration": "9:55",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/dwarkeshpatel-mr-amodei-tear-down-this-wall.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#dwarkeshpatel-mr-amodei-tear-down-this-wall",
+   "source_url": "https://www.youtube.com/watch?v=f-D4266zN_U"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
