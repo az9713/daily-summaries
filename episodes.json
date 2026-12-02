@@ -1,6 +1,6 @@
 {
- "total": 1026,
- "playable": 1013,
+ "total": 1027,
+ "playable": 1014,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-upside-down-hiring.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#a16z-upside-down-hiring",
    "source_url": "https://www.a16z.news/p/upside-down-hiring"
+  },
+  {
+   "slug": "pragmaticengineer-how-ramp-builds-with-ai",
+   "title": "How Ramp builds with AI",
+   "channel": "The Pragmatic Engineer",
+   "date": "2026-12-02",
+   "duration": "11:54",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-how-ramp-builds-with-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#pragmaticengineer-how-ramp-builds-with-ai",
+   "source_url": "https://www.youtube.com/watch?v=wFj0jbgSJmU"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
