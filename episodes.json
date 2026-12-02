@@ -1,6 +1,6 @@
 {
- "total": 1021,
- "playable": 1008,
+ "total": 1022,
+ "playable": 1009,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/zenvanriel-21-lessons-junior-to-senior-github.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#zenvanriel-21-lessons-junior-to-senior-github",
    "source_url": "https://www.youtube.com/watch?v=YuTPbiJ_Zx8"
+  },
+  {
+   "slug": "intheloop-i-was-wrong-about-google-ai-advantage",
+   "title": "I Was Wrong About Google. Their AI Advantage Is Genius.",
+   "channel": "In the Loop AI",
+   "date": "2026-12-02",
+   "duration": "5:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/intheloop-i-was-wrong-about-google-ai-advantage.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#intheloop-i-was-wrong-about-google-ai-advantage",
+   "source_url": "https://www.youtube.com/watch?v=0ON9xETSdz4"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
