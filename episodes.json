@@ -1,6 +1,6 @@
 {
- "total": 1030,
- "playable": 1017,
+ "total": 1031,
+ "playable": 1018,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/interconnects-podcast-21-amazons-ergo-open-model.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#interconnects-podcast-21-amazons-ergo-open-model",
    "source_url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+  },
+  {
+   "slug": "natebjones-app-era-ending-salesforce-log-in",
+   "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-02",
+   "duration": "5:31",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-app-era-ending-salesforce-log-in.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#natebjones-app-era-ending-salesforce-log-in",
+   "source_url": "https://www.youtube.com/watch?v=hPLF5QdEwc4"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
