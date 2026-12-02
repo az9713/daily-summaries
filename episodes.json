@@ -1,6 +1,6 @@
 {
- "total": 1022,
- "playable": 1009,
+ "total": 1023,
+ "playable": 1010,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/intheloop-i-was-wrong-about-google-ai-advantage.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#intheloop-i-was-wrong-about-google-ai-advantage",
    "source_url": "https://www.youtube.com/watch?v=0ON9xETSdz4"
+  },
+  {
+   "slug": "davidsenra-noah-shinn-instinct-10b-ai-assistant",
+   "title": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
+   "channel": "David Senra",
+   "date": "2026-12-02",
+   "duration": "9:12",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-noah-shinn-instinct-10b-ai-assistant.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#davidsenra-noah-shinn-instinct-10b-ai-assistant",
+   "source_url": "https://www.youtube.com/watch?v=nhFOmdl9X60"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
