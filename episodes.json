@@ -1,6 +1,6 @@
 {
- "total": 1020,
- "playable": 1007,
+ "total": 1021,
+ "playable": 1008,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/axios-mustafa-suleyman-ai-risks-hackers-nvidia.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#axios-mustafa-suleyman-ai-risks-hackers-nvidia",
    "source_url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
+  },
+  {
+   "slug": "zenvanriel-21-lessons-junior-to-senior-github",
+   "title": "21 Lessons From Junior to Senior Engineer at GitHub",
+   "channel": "Zen van Riel",
+   "date": "2026-12-02",
+   "duration": "6:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/zenvanriel-21-lessons-junior-to-senior-github.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#zenvanriel-21-lessons-junior-to-senior-github",
+   "source_url": "https://www.youtube.com/watch?v=YuTPbiJ_Zx8"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
