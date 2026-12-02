@@ -1,6 +1,6 @@
 {
- "total": 1024,
- "playable": 1011,
+ "total": 1025,
+ "playable": 1012,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/goldmansachs-ai-reshaping-workplace.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#goldmansachs-ai-reshaping-workplace",
    "source_url": "https://www.youtube.com/watch?v=LiqhJ7C5m3Y"
+  },
+  {
+   "slug": "startalk-explaining-2026-nobel-prize-physics-francis-halzen",
+   "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
+   "channel": "StarTalk",
+   "date": "2026-12-02",
+   "duration": "9:38",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/startalk-explaining-2026-nobel-prize-physics-francis-halzen.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#startalk-explaining-2026-nobel-prize-physics-francis-halzen",
+   "source_url": "https://www.youtube.com/watch?v=R6q-gNcseAE"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
