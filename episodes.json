@@ -1,6 +1,6 @@
 {
- "total": 1029,
- "playable": 1016,
+ "total": 1030,
+ "playable": 1017,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/dwarkeshpatel-mr-amodei-tear-down-this-wall.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#dwarkeshpatel-mr-amodei-tear-down-this-wall",
    "source_url": "https://www.youtube.com/watch?v=f-D4266zN_U"
+  },
+  {
+   "slug": "interconnects-podcast-21-amazons-ergo-open-model",
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "channel": "Interconnects",
+   "date": "2026-12-02",
+   "duration": "10:15",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/interconnects-podcast-21-amazons-ergo-open-model.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#interconnects-podcast-21-amazons-ergo-open-model",
+   "source_url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
