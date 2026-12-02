@@ -1,6 +1,6 @@
 {
- "total": 1019,
- "playable": 1006,
+ "total": 1020,
+ "playable": 1007,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/scottaaronson-claudes-crypto-breakthrough-not-practical.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#scottaaronson-claudes-crypto-breakthrough-not-practical",
    "source_url": "https://www.youtube.com/watch?v=Kz4X-1Yu40g"
+  },
+  {
+   "slug": "axios-mustafa-suleyman-ai-risks-hackers-nvidia",
+   "title": "Microsoft AI CEO Mustafa Suleyman on AI risks, Hackers and Nvidia’s power | The Axios Show",
+   "channel": "Axios",
+   "date": "2026-12-02",
+   "duration": "8:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/axios-mustafa-suleyman-ai-risks-hackers-nvidia.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#axios-mustafa-suleyman-ai-risks-hackers-nvidia",
+   "source_url": "https://www.youtube.com/watch?v=-IHgoWzVN2U"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
