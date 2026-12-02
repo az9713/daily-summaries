@@ -1,7 +1,19 @@
 {
- "total": 1018,
- "playable": 1005,
+ "total": 1019,
+ "playable": 1006,
  "episodes": [
+  {
+   "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
+   "title": "Anthropic’s “Open Secret” Sparked a Crypto Panic - Scott Aaronson",
+   "channel": "The Pretrained Pod",
+   "date": "2026-12-02",
+   "duration": "8:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/scottaaronson-claudes-crypto-breakthrough-not-practical.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#scottaaronson-claudes-crypto-breakthrough-not-practical",
+   "source_url": "https://www.youtube.com/watch?v=Kz4X-1Yu40g"
+  },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
    "title": "Scott Aaronson | AI and the Future of Learning Theory Mentorship Workshop | Learning Theory Alliance",
