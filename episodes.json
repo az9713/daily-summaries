@@ -1,6 +1,6 @@
 {
- "total": 1042,
- "playable": 1029,
+ "total": 1043,
+ "playable": 1030,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourcery-elad-gil-thrive-140m-method-security.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#sourcery-elad-gil-thrive-140m-method-security",
    "source_url": "https://www.youtube.com/watch?v=8N4a_HRjvRY"
+  },
+  {
+   "slug": "semafor-att-ceo-john-stankey-ceo-signal",
+   "title": "AT&T CEO John Stankey: 'Respect The Past, But Create The Future' | The CEO Signal",
+   "channel": "Semafor",
+   "date": "2026-12-03",
+   "duration": "7:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semafor-att-ceo-john-stankey-ceo-signal.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#semafor-att-ceo-john-stankey-ceo-signal",
+   "source_url": "https://www.youtube.com/watch?v=pJzbUYCOOQQ"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
