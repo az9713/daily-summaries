@@ -1,6 +1,6 @@
 {
- "total": 1039,
- "playable": 1026,
+ "total": 1040,
+ "playable": 1027,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/investlikethebest-michael-dell-market-doesnt.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#investlikethebest-michael-dell-market-doesnt",
    "source_url": "https://www.youtube.com/watch?v=eRiXHKfFoM8"
+  },
+  {
+   "slug": "a16z-chatgpt-claude-dont-write-like-humans",
+   "title": "Why ChatGPT and Claude Still Don’t Write Like Humans",
+   "channel": "a16z",
+   "date": "2026-12-03",
+   "duration": "7:08",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-chatgpt-claude-dont-write-like-humans.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#a16z-chatgpt-claude-dont-write-like-humans",
+   "source_url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
