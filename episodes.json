@@ -1,6 +1,6 @@
 {
- "total": 1038,
- "playable": 1025,
+ "total": 1039,
+ "playable": 1026,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/madpodcast-googles-comeback-us-vs-china-nathan-lambert.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#madpodcast-googles-comeback-us-vs-china-nathan-lambert",
    "source_url": "https://www.youtube.com/watch?v=CZufeDYMVvA"
+  },
+  {
+   "slug": "investlikethebest-michael-dell-market-doesnt",
+   "title": "What Michael Dell Sees That the Market Doesn't",
+   "channel": "Invest Like The Best",
+   "date": "2026-12-03",
+   "duration": "12:47",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/investlikethebest-michael-dell-market-doesnt.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#investlikethebest-michael-dell-market-doesnt",
+   "source_url": "https://www.youtube.com/watch?v=eRiXHKfFoM8"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
