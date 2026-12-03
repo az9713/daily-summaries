@@ -1,6 +1,6 @@
 {
- "total": 1034,
- "playable": 1021,
+ "total": 1035,
+ "playable": 1022,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -193,6 +193,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-accredited-investor-fight-amazons-ergo-buffet.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#thisweekinstartups-accredited-investor-fight-amazons-ergo-buffet",
    "source_url": "https://www.youtube.com/watch?v=kr8xhNnVi_w"
+  },
+  {
+   "slug": "latentspace-llms-scientific-method-before-biology-sri-kosuri",
+   "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+   "channel": "Latent Space",
+   "date": "2026-12-02",
+   "duration": "9:10",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-llms-scientific-method-before-biology-sri-kosuri.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#latentspace-llms-scientific-method-before-biology-sri-kosuri",
+   "source_url": "https://www.youtube.com/watch?v=lOqm7UGEbwo"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
