@@ -1,6 +1,6 @@
 {
- "total": 1033,
- "playable": 1020,
+ "total": 1034,
+ "playable": 1021,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -181,6 +181,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-engineer-dinosaurs-without-dna-ben-lamm.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#mts-engineer-dinosaurs-without-dna-ben-lamm",
    "source_url": "https://www.youtube.com/watch?v=LFwr1kFCXc0"
+  },
+  {
+   "slug": "thisweekinstartups-accredited-investor-fight-amazons-ergo-buffet",
+   "title": "The Accredited Investor Fight, Amazon’s Ergo, and Buffet's Last Lesson",
+   "channel": "This Week in Startups",
+   "date": "2026-12-02",
+   "duration": "10:58",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinstartups-accredited-investor-fight-amazons-ergo-buffet.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#thisweekinstartups-accredited-investor-fight-amazons-ergo-buffet",
+   "source_url": "https://www.youtube.com/watch?v=kr8xhNnVi_w"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
