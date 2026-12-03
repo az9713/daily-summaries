@@ -1,6 +1,6 @@
 {
- "total": 1036,
- "playable": 1023,
+ "total": 1037,
+ "playable": 1024,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/no-priors-lumaril-founders-agi-manufacturing.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#no-priors-lumaril-founders-agi-manufacturing",
    "source_url": "https://www.youtube.com/watch?v=ml0IsJkoBsw"
+  },
+  {
+   "slug": "harvard-business-school-contrarian-founder-bill-ackman",
+   "title": "The Contrarian Founder: Bill Ackman on Judgment, Failure, and Starting Over | The Founder Mindset",
+   "channel": "Harvard Business School",
+   "date": "2026-12-03",
+   "duration": "11:47",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/harvard-business-school-contrarian-founder-bill-ackman.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#harvard-business-school-contrarian-founder-bill-ackman",
+   "source_url": "https://www.youtube.com/watch?v=oeSZJT2WISo"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
