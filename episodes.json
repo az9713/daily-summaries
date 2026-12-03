@@ -1,6 +1,6 @@
 {
- "total": 1048,
- "playable": 1035,
+ "total": 1049,
+ "playable": 1036,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinai-claude-secretly-sabotaging-ai-research.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#thisweekinai-claude-secretly-sabotaging-ai-research",
    "source_url": "https://www.youtube.com/watch?v=J22IVAqmlGc"
+  },
+  {
+   "slug": "lowlevel-did-ai-just-crack-encryption",
+   "title": "Did AI Just Crack Encryption?",
+   "channel": "Low Level",
+   "date": "2026-12-03",
+   "duration": "5:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lowlevel-did-ai-just-crack-encryption.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#lowlevel-did-ai-just-crack-encryption",
+   "source_url": "https://www.youtube.com/watch?v=TRp1TyHHvoI"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
