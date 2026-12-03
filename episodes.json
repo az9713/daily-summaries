@@ -1,6 +1,6 @@
 {
- "total": 1046,
- "playable": 1033,
+ "total": 1047,
+ "playable": 1034,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-openai-spends-45bn-fundraise-hits-wall.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#20vc-openai-spends-45bn-fundraise-hits-wall",
    "source_url": "https://www.youtube.com/watch?v=fhVLtBTbe9A"
+  },
+  {
+   "slug": "googledeepmind-ai-jobs-future-of-economy",
+   "title": "AI, jobs and the future of the economy",
+   "channel": "Google DeepMind",
+   "date": "2026-12-03",
+   "duration": "9:31",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/googledeepmind-ai-jobs-future-of-economy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#googledeepmind-ai-jobs-future-of-economy",
+   "source_url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
