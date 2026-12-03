@@ -1,7 +1,19 @@
 {
- "total": 1035,
- "playable": 1022,
+ "total": 1036,
+ "playable": 1023,
  "episodes": [
+  {
+   "slug": "no-priors-lumaril-founders-agi-manufacturing",
+   "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+   "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+   "date": "2026-12-03",
+   "duration": "6:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/no-priors-lumaril-founders-agi-manufacturing.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#no-priors-lumaril-founders-agi-manufacturing",
+   "source_url": "https://www.youtube.com/watch?v=ml0IsJkoBsw"
+  },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
    "title": "Anthropic’s “Open Secret” Sparked a Crypto Panic - Scott Aaronson",
