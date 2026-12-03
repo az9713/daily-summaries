@@ -1,6 +1,6 @@
 {
- "total": 1040,
- "playable": 1027,
+ "total": 1041,
+ "playable": 1028,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-chatgpt-claude-dont-write-like-humans.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#a16z-chatgpt-claude-dont-write-like-humans",
    "source_url": "https://www.youtube.com/watch?v=2q3hhDDmgpQ"
+  },
+  {
+   "slug": "bloomberg-zero-next-battery-breakthrough",
+   "title": "Where to Look for the Next Battery Breakthrough",
+   "channel": "Bloomberg Podcasts",
+   "date": "2026-12-03",
+   "duration": "5:52",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bloomberg-zero-next-battery-breakthrough.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#bloomberg-zero-next-battery-breakthrough",
+   "source_url": "https://www.youtube.com/watch?v=oZmXZDuQz0U"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
