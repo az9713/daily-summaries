@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Thursday &middot; December 3, 2026</p>
-        <h1>13 summaries, distilled.</h1>
+        <h1>14 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -421,6 +421,7 @@
         <a class="card" href="#20vc-openai-spends-45bn-fundraise-hits-wall"><span class="num">11</span><span><span class="card-title">OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall | a16z Targets $20BN New Fund</span><span class="card-byline">20VC with Harry Stebbings</span></span><span class="card-dur">7:47</span><span class="listen-state" data-slug="20vc-openai-spends-45bn-fundraise-hits-wall"></span></a>
         <a class="card" href="#googledeepmind-ai-jobs-future-of-economy"><span class="num">12</span><span><span class="card-title">AI, jobs and the future of the economy</span><span class="card-byline">Google DeepMind</span></span><span class="card-dur">9:31</span><span class="listen-state" data-slug="googledeepmind-ai-jobs-future-of-economy"></span></a>
         <a class="card" href="#thisweekinai-claude-secretly-sabotaging-ai-research"><span class="num">13</span><span><span class="card-title">Is Claude Secretly Sabotaging AI Research?</span><span class="card-byline">This Week in AI</span></span><span class="card-dur">10:27</span><span class="listen-state" data-slug="thisweekinai-claude-secretly-sabotaging-ai-research"></span></a>
+        <a class="card" href="#lowlevel-did-ai-just-crack-encryption"><span class="num">14</span><span><span class="card-title">Did AI Just Crack Encryption?</span><span class="card-byline">Low Level</span></span><span class="card-dur">5:21</span><span class="listen-state" data-slug="lowlevel-did-ai-just-crack-encryption"></span></a>
         </div>
       </nav>
     </section>
@@ -1052,6 +1053,50 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#googledeepmind-ai-jobs-future-of-economy" data-route="article">&larr; Google DeepMind</a>
         <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
+        <a class="next" href="#lowlevel-did-ai-just-crack-encryption" data-route="article">Low Level &middot; Did AI Just Crack Encryption? &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="lowlevel-did-ai-just-crack-encryption" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-03.html" data-route="index">&larr; December 3, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Did AI Just Crack Encryption? &mdash; December 3, 2026 <span class="dur">&middot; 5:21</span></p>
+        <audio controls preload="none" src="../podcasts/lowlevel-did-ai-just-crack-encryption.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/lowlevel-did-ai-just-crack-encryption.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="lowlevel-did-ai-just-crack-encryption" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="lowlevel-did-ai-just-crack-encryption"></div>
+        <div class="episode-download"><a href="../podcasts/lowlevel-did-ai-just-crack-encryption.mp3" download>Download lowlevel-did-ai-just-crack-encryption.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Low Level</dd></div>
+        <div><dt>Published</dt><dd>December 3, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=TRp1TyHHvoI" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Low Level · tracing the RSA 2048 break rumor and the NSA twist</p>
+        <h2>Did AI Just Crack Encryption?</h2>
+        <div>
+<p>On Low Level, &quot;Did AI Just Crack Encryption?&quot; is a solo walkthrough of the rumor that RSA 2048 encryption has been broken, recorded as the story took a fresh turn. His position up front is measured: he does not think there is cause for panic, but the headlines unsettled him, starting with an SC Media report that Germany&#x27;s cybersecurity agency is investigating unverified claims of an RSA 2048 break. The video traces how the claim started, what the actual research turned out to be, and why the NSA then reignited the story hours before he recorded.</p>
+<p>The stakes explain the reaction. Most of the internet&#x27;s secrecy rides on RSA 2048, so a genuine break would be, in his words, very bad. He lays out the basics for viewers: symmetric encryption uses one shared secret key, which raises the problem of agreeing on that key over a channel someone may be watching, while asymmetric encryption uses a public key anyone can encrypt with and a private key that alone can decrypt. RSA, named for its three inventors, rests on a hard mathematical problem, the difficulty of factoring very large numbers. Classically, he says, factoring an RSA 2048 modulus would take on the order of a billion years.</p>
+<p>The rumor&#x27;s trail starts with a cryptic tweet from a researcher, the same one who in September 2026 used Claude to factor a smaller RSA 896 number, linking to a new Cryptography Incident Review Group website that said little more than that it would handle cryptography incidents. The post drew some 7 million views, amplified by an alarmed repost from an Anthropic employee. The same day, Elon Musk posted that he had heard from multiple people that a frontier AI lab may have cracked 2048-bit RSA encryption. Between the two posts, the internet went into a frenzy, and the German agency began evaluating the claims.</p>
+<p>Breaking RSA, he explains, would require either an enormous computer, perhaps one an AI model helped develop or a nation state built, or a fundamental break in the underlying mathematics, and the standing fear is that AI models might invent a new style of math that does exactly that. The known quantum route is Shor&#x27;s algorithm, published in 1994, which factors integers efficiently on a quantum computer. Post-quantum replacement algorithms exist, he notes, but the internet is not yet set up to run on them, so a real break today would be a disaster.</p>
+<p>The next day, the story deflated. The review group published its paper, and NPR reported that Anthropic had found a theoretical way to crack advanced encryption, but the target was lattice-based encryption, one of the post-quantum families, not RSA. The attack would require 2 to the power of 1000 quantum bits, a machine that, as the paper concedes, would need many more atoms than exist in the observable universe. The authors call it a galactic algorithm: a genuine theoretical breakthrough against post-quantum cryptography, but purely theoretical and not feasible now. On RSA itself, he concludes, the finding was a bit of a nothing-burger, and the internet breathed a sigh of relief.</p>
+<p>Then, about six hours before he recorded, the NSA issued an advisory from Fort Meade urging an immediate transition to post-quantum cryptography to protect national security systems. The advisory says frontier AI companies, the release uses the letters SI where, as he explains, an executive order mandates that wording in place of AI, have engaged with the US government to responsibly disclose recent discoveries that affect the security of some cryptographic systems currently in use. Its recommended steps are practical: verify vendor post-quantum readiness, inventory cryptographic dependencies, assess risk, triage, and implement. The timing re-spun the frenzy, because it hints that perhaps something was found after all.</p>
+<p>His own reading stays grounded. Talk of Q-Day, the day a capable quantum computer becomes accessible to a nation state or another bad actor, has circulated since Shor&#x27;s algorithm appeared in 1994, and the need to migrate to post-quantum cryptography has been on the table just as long. The NSA-approved options are not exotic: AES remains fine for symmetric encryption, and lattice-based algorithms are the designated post-quantum replacements. The genuinely hard problem, he argues, is inventory. Telling your own SSH server to use only post-quantum algorithms is easy. Knowing what cryptography every edge device in an organization runs, the unmaintained VPN appliance, the firmware whose signatures may still be validated with RSA, is a bill of materials problem much like the Log4j scramble, and it will be difficult for a long time. Something may or may not have been found, he concludes, but the transition was necessary either way.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>What exactly did the frontier AI companies responsibly disclose to the US government, and does any of it touch RSA, or does it concern only the theoretical lattice result?</li>
+<li>Was the NSA&#x27;s call for an immediate transition a reaction to a specific discovery, or a precaution it would have issued anyway given the long-standing quantum threat?</li>
+<li>Can organizations build a complete inventory of the cryptography running across their servers, appliances, and firmware before the post-quantum migration becomes urgent rather than advisable?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full English ASR caption track of this video, its only caption track, fetched through the Android 21.02.35 player client (the endpoint returned srv3 XML for both the json3 and srv3 requests, so the srv3 file is the grounding artifact; 3,261 words). The player-served title is identical on the Android 21.02.35, Android 20.10.38, and iOS clients, and the oEmbed title agrees; no listing or oEmbed variant was found. The captions render the surname of the researcher who factored RSA 896 two different ways and garble the name of the Anthropic employee whose repost amplified the claim, so the summary refers to both by role; the captions also render Euler&#x27;s totient, lattice, and civilian phonetically, and the summary uses the published forms. A sponsored segment for Flare, a threat intelligence platform, appears mid-video and is not part of the story. The video presents the RSA break claims as unverified throughout, and the summary follows the video&#x27;s own framing.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#thisweekinai-claude-secretly-sabotaging-ai-research" data-route="article">&larr; This Week in AI</a>
+        <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1075,7 +1120,8 @@
       "gregisenberg-voice-ai-getting-too-good": "Voice AI is getting too good",
       "20vc-openai-spends-45bn-fundraise-hits-wall": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
       "googledeepmind-ai-jobs-future-of-economy": "AI, jobs and the future of the economy",
-      "thisweekinai-claude-secretly-sabotaging-ai-research": "Is Claude Secretly Sabotaging AI Research?"
+      "thisweekinai-claude-secretly-sabotaging-ai-research": "Is Claude Secretly Sabotaging AI Research?",
+      "lowlevel-did-ai-just-crack-encryption": "Did AI Just Crack Encryption?"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
