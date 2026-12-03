@@ -1,6 +1,6 @@
 {
- "total": 1047,
- "playable": 1034,
+ "total": 1048,
+ "playable": 1035,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/googledeepmind-ai-jobs-future-of-economy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#googledeepmind-ai-jobs-future-of-economy",
    "source_url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
+  },
+  {
+   "slug": "thisweekinai-claude-secretly-sabotaging-ai-research",
+   "title": "Is Claude Secretly Sabotaging AI Research?",
+   "channel": "This Week in AI",
+   "date": "2026-12-03",
+   "duration": "10:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinai-claude-secretly-sabotaging-ai-research.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#thisweekinai-claude-secretly-sabotaging-ai-research",
+   "source_url": "https://www.youtube.com/watch?v=J22IVAqmlGc"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
