@@ -1,6 +1,6 @@
 {
- "total": 1043,
- "playable": 1030,
+ "total": 1044,
+ "playable": 1031,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semafor-att-ceo-john-stankey-ceo-signal.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#semafor-att-ceo-john-stankey-ceo-signal",
    "source_url": "https://www.youtube.com/watch?v=pJzbUYCOOQQ"
+  },
+  {
+   "slug": "a16z-infinite-hands-healthcares-robotics",
+   "title": "Infinite Hands: Healthcare’s Robotics Moment",
+   "channel": "a16z News",
+   "date": "2026-12-03",
+   "duration": "11:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-infinite-hands-healthcares-robotics.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#a16z-infinite-hands-healthcares-robotics",
+   "source_url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
