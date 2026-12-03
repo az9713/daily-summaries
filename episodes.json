@@ -1,6 +1,6 @@
 {
- "total": 1032,
- "playable": 1019,
+ "total": 1033,
+ "playable": 1020,
  "episodes": [
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-behind-panic-ai-encryption.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#a16z-behind-panic-ai-encryption",
    "source_url": "https://www.youtube.com/watch?v=ipUwJdK1Oo4"
+  },
+  {
+   "slug": "mts-engineer-dinosaurs-without-dna-ben-lamm",
+   "title": "Humanity Could Engineer Dinosaurs Without DNA | Ben Lamm",
+   "channel": "MTS",
+   "date": "2026-12-02",
+   "duration": "6:17",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-engineer-dinosaurs-without-dna-ben-lamm.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-02.html#mts-engineer-dinosaurs-without-dna-ben-lamm",
+   "source_url": "https://www.youtube.com/watch?v=LFwr1kFCXc0"
   },
   {
    "slug": "learningtheoryalliance-scott-aaronson-ai-future-learning-theory",
