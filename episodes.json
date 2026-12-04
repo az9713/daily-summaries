@@ -1,6 +1,6 @@
 {
- "total": 1054,
- "playable": 1041,
+ "total": 1055,
+ "playable": 1042,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -229,6 +229,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bendavis-you-kinda-suck-at-prompting.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#bendavis-you-kinda-suck-at-prompting",
    "source_url": "https://www.youtube.com/watch?v=eIF1WPpm1bw"
+  },
+  {
+   "slug": "latentspace-why-bots-are-hot",
+   "title": "Why Bots are Hot",
+   "channel": "Latent Space",
+   "date": "2026-12-03",
+   "duration": "6:40",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-why-bots-are-hot.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#latentspace-why-bots-are-hot",
+   "source_url": "https://www.youtube.com/watch?v=wyM8cSv85hk"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
