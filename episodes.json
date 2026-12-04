@@ -1,6 +1,6 @@
 {
- "total": 1058,
- "playable": 1045,
+ "total": 1059,
+ "playable": 1046,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lmsys-lilian-weng-recursive-self-improvement.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#lmsys-lilian-weng-recursive-self-improvement",
    "source_url": "https://www.youtube.com/watch?v=un-SX0Egcb8"
+  },
+  {
+   "slug": "lmsys-pytorch-tpus-future-ai-compute-bill-jia",
+   "title": "PyTorch on TPUs and the Future of AI Compute | Fireside Chat with Bill Jia | SGLang Summit 2026",
+   "channel": "LMSYS Org Official",
+   "date": "2026-12-04",
+   "duration": "5:51",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lmsys-pytorch-tpus-future-ai-compute-bill-jia.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#lmsys-pytorch-tpus-future-ai-compute-bill-jia",
+   "source_url": "https://www.youtube.com/watch?v=e-Aze1LzZP4"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
