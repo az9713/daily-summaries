@@ -1,6 +1,6 @@
 {
- "total": 1061,
- "playable": 1048,
+ "total": 1062,
+ "playable": 1049,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-covenant-long-range-strike.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#a16z-covenant-long-range-strike",
    "source_url": "https://www.youtube.com/watch?v=vbLFDuAKZE0"
+  },
+  {
+   "slug": "axios-altimeter-apoorv-agrawal-trillion-dollar-ai-economy",
+   "title": "Altimeter's Apoorv Agrawal on the trillion-dollar AI economy",
+   "channel": "Axios",
+   "date": "2026-12-04",
+   "duration": "5:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/axios-altimeter-apoorv-agrawal-trillion-dollar-ai-economy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#axios-altimeter-apoorv-agrawal-trillion-dollar-ai-economy",
+   "source_url": "https://www.youtube.com/watch?v=x9hGvDUyJ5U"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
