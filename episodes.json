@@ -1,6 +1,6 @@
 {
- "total": 1050,
- "playable": 1037,
+ "total": 1051,
+ "playable": 1038,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -181,6 +181,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-silent-speech-replace-keyboards-touchscreens-tacit.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#mts-silent-speech-replace-keyboards-touchscreens-tacit",
    "source_url": "https://www.youtube.com/watch?v=ov13geiu_ts"
+  },
+  {
+   "slug": "semidoped-crusoes-managed-inference-memoryalloy-kv-cache",
+   "title": "Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning",
+   "channel": "Semi Doped",
+   "date": "2026-12-03",
+   "duration": "6:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#semidoped-crusoes-managed-inference-memoryalloy-kv-cache",
+   "source_url": "https://www.youtube.com/watch?v=IfedZEmw2Z0"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
