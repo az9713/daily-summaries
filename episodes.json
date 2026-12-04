@@ -1,6 +1,6 @@
 {
- "total": 1063,
- "playable": 1050,
+ "total": 1064,
+ "playable": 1051,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sources-sequoia-backed-anthropic-alex-heath.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#sources-sequoia-backed-anthropic-alex-heath",
    "source_url": "https://www.youtube.com/watch?v=F2daiBeSLOg"
+  },
+  {
+   "slug": "a16z-charts-of-the-week-situation-monitoring",
+   "title": "Charts of the Week: Situation Monitoring Is So Back",
+   "channel": "a16z News",
+   "date": "2026-12-04",
+   "duration": "8:19",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-charts-of-the-week-situation-monitoring.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#a16z-charts-of-the-week-situation-monitoring",
+   "source_url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
