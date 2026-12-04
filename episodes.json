@@ -1,6 +1,6 @@
 {
- "total": 1057,
- "playable": 1044,
+ "total": 1058,
+ "playable": 1045,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/tedhesser-rsa-inventor-ai-break-encryption.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#tedhesser-rsa-inventor-ai-break-encryption",
    "source_url": "https://www.youtube.com/watch?v=F_amnD9Hw80"
+  },
+  {
+   "slug": "lmsys-lilian-weng-recursive-self-improvement",
+   "title": "Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026",
+   "channel": "LMSYS Org Official",
+   "date": "2026-12-04",
+   "duration": "7:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lmsys-lilian-weng-recursive-self-improvement.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#lmsys-lilian-weng-recursive-self-improvement",
+   "source_url": "https://www.youtube.com/watch?v=un-SX0Egcb8"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
