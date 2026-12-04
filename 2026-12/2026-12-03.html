@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Thursday &middot; December 3, 2026</p>
-        <h1>15 summaries, distilled.</h1>
+        <h1>16 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -423,6 +423,7 @@
         <a class="card" href="#thisweekinai-claude-secretly-sabotaging-ai-research"><span class="num">13</span><span><span class="card-title">Is Claude Secretly Sabotaging AI Research?</span><span class="card-byline">This Week in AI</span></span><span class="card-dur">10:27</span><span class="listen-state" data-slug="thisweekinai-claude-secretly-sabotaging-ai-research"></span></a>
         <a class="card" href="#lowlevel-did-ai-just-crack-encryption"><span class="num">14</span><span><span class="card-title">Did AI Just Crack Encryption?</span><span class="card-byline">Low Level</span></span><span class="card-dur">5:21</span><span class="listen-state" data-slug="lowlevel-did-ai-just-crack-encryption"></span></a>
         <a class="card" href="#mts-silent-speech-replace-keyboards-touchscreens-tacit"><span class="num">15</span><span><span class="card-title">Silent Speech Will Replace Keyboards and Touchscreens | Tacit</span><span class="card-byline">MTS</span></span><span class="card-dur">4:50</span><span class="listen-state" data-slug="mts-silent-speech-replace-keyboards-touchscreens-tacit"></span></a>
+        <a class="card" href="#semidoped-crusoes-managed-inference-memoryalloy-kv-cache"><span class="num">16</span><span><span class="card-title">Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning</span><span class="card-byline">Semi Doped</span></span><span class="card-dur">6:33</span><span class="listen-state" data-slug="semidoped-crusoes-managed-inference-memoryalloy-kv-cache"></span></a>
         </div>
       </nav>
     </section>
@@ -1142,6 +1143,53 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#lowlevel-did-ai-just-crack-encryption" data-route="article">&larr; Low Level</a>
         <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
+        <a class="next" href="#semidoped-crusoes-managed-inference-memoryalloy-kv-cache" data-route="article">Semi Doped &middot; Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="semidoped-crusoes-managed-inference-memoryalloy-kv-cache" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-03.html" data-route="index">&larr; December 3, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning &mdash; December 3, 2026 <span class="dur">&middot; 6:33</span></p>
+        <audio controls preload="none" src="../podcasts/semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="semidoped-crusoes-managed-inference-memoryalloy-kv-cache" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="semidoped-crusoes-managed-inference-memoryalloy-kv-cache"></div>
+        <div class="episode-download"><a href="../podcasts/semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3" download>Download semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Semi Doped</dd></div>
+        <div><dt>Published</dt><dd>December 3, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=IfedZEmw2Z0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Semi Doped · Michael YenChi Ho on managed inference, KV cache, and fast tokens</p>
+        <h2>Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning</h2>
+        <div>
+<p>On Semi Doped, &quot;Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning&quot; is an in-person conversation recorded at Crusoe&#x27;s San Francisco office, where hosts Vik Sekar and Austin Lyons sit down with Michael YenChi Ho, Crusoe&#x27;s director of technical product marketing. Most people know Crusoe as an energy company that builds data centers. This episode is about the other side of the business: a managed platform that lets customers fine-tune and serve models, and pay for tokens instead of GPU hours.</p>
+<p>The route there runs through the company&#x27;s history. Crusoe started in energy, moved into building data centers, and then became a cloud provider, and Ho says customers kept asking for more than raw machines. They wanted the whole model life cycle handled: training, post-training, fine-tuning, evaluation, and finally deployment and inference. So customers can now buy two ways. They can rent GPUs by the hour, with Kubernetes or Slurm and the networking and storage underneath, and build their own stack. Or they can use the managed services, skip the plumbing, and pay per million tokens for fine-tuning and inference, closer to the OpenRouter model except that the model and the data are the customer&#x27;s own.</p>
+<p>Where a model sits on the latency and throughput tradeoff is the customer&#x27;s choice, at least in the self-serve tier. A robotics company that needs instant reactions can pick a latency profile; a coding or research agent workload that cares about volume can pick throughput. Tailored deployments go further, with Crusoe engineers tuning the setup to a specific workload. Ho concedes that optimizing one side of the curve normally costs the other, and says Crusoe&#x27;s underlying technologies are meant to push the whole curve outward instead of just moving along it.</p>
+<p>The pitch to enterprises is that they know the outcome they want but cannot build the pipeline. A biotech team may want a model for protein or genomics work and have no software engineers to build the training stack. Customers keep their data in their own object storage, under strict data usage terms, and they can download the trained weights and checkpoints and run the model locally, which Ho says matters to semiconductor and robotics customers who are protective of their designs. For the tuning itself, Crusoe offers supervised fine-tuning for stable datasets, a newly rolled out reinforcement learning option where the customer defines what a good output looks like as a reward, and agent-based evaluation that scores the result before deployment.</p>
+<p>Getting customers to that point takes handholding, and Ho describes three layers of it. The first is technical content and documentation on Crusoe&#x27;s website. The second is newer: Crusoe has published skills that teach AI agents how to operate its cloud platform, so an agent can learn what is available and how the pieces connect, with more skills coming for other agents and models. The third is people: solution engineers and engineering staff who partner with the customer, learn the business, and tune the service to the goal. It is, as Lyons observes, closer to traditional consulting than to the build-it-and-they-will-come approach.</p>
+<p>MemoryAlloy, the technology in the episode&#x27;s title, is Crusoe&#x27;s KV cache play. Normally a model&#x27;s cache of already processed tokens lives in the memory of the single machine serving it, which limits its size and forces expensive recomputation at the prefill stage whenever a long context arrives. MemoryAlloy turns that cache into a fabric spread across the memory of the whole fleet, expanding its size, bandwidth, and accessibility. Ho says the win is biggest for enterprises, whose requests carry large shared headers: system prompts, policy text, and required input and output formats that would otherwise be recomputed on every request.</p>
+<p>Fast Tokens attacks the same problem from the other side. It is a tokenizer that processes tokens more efficiently before anything reaches the GPU, and used together with MemoryAlloy it improves the whole cache experience. Crusoe has contributed Fast Tokens to the open source inference world, including SGLang, vLLM, and NVIDIA Dynamo, while keeping some proprietary fine-tuning optimizations for its own platform. Ho&#x27;s explanation is that so much of the stack is already built in the open that contributing back speeds up problem solving for everyone, and Crusoe also co-develops with partners so its managed service can absorb their best work.</p>
+<p>Underneath, the platform is largely indifferent to which chips it runs on. Crusoe works closely with NVIDIA on snapshots, a checkpointing capability that warms cold compute nodes faster and lets an interrupted training run, or an interrupted inference session, resume from a saved state instead of recomputing everything. In the serverless tier the customer never sees any of this: they get tokens at a speed and a cost. More sophisticated customers on self-serve or tailored deployments can go deeper and specify particular chips, such as Blackwell or Blackwell Ultra parts.</p>
+<p>The strategic claim running through the episode is vertical integration. Because Crusoe secures its own energy sites and has its own manufacturing and construction teams, Ho says it can bring capacity up with unusual predictability, pointing to Stargate-scale sites built in roughly 16 to 18 months. Crusoe Spark, a modular, prefabricated, liquid-cooled data center design launched with NVIDIA at GTC Berlin, ships to a site largely pre-built, so deployment becomes mostly a matter of connecting power and water. Most competing inference services, by contrast, rent GPUs from someone else and operate only the software layer, which leaves them exposed to rising rental costs and harder capacity planning.</p>
+<p>That ownership shapes how Crusoe wants customers to judge price. Ho points to TCO research the company has published on its site arguing that the GPU sticker price is only part of the total: ease of setup, reliability and goodput, recovery and auto-remediation, and the APIs and tools developers use to connect their data all count. The episode closes at the other end of the market, with individuals. Crusoe offers free credits and a built-in model playground, fine-tuning is close to push-button (an AI can format the training file for you), and a million fine-tuning tokens cost on the order of a couple of dollars. The hosts&#x27; advice is to fine-tune a small model for a repetitive job instead of stuffing a frontier model with the same long context every day, then download it and run it locally. A note on framing: Crusoe is the show&#x27;s presenting sponsor, and this episode is a sponsored visit to its office, which the conversation&#x27;s warmth reflects.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If the KV cache becomes a shared fabric across a provider&#x27;s whole fleet, what isolation guarantees do enterprise customers need before their shared prompts and cached context live in pooled memory?</li>
+<li>Does contributing technology like Fast Tokens to open source frameworks strengthen Crusoe&#x27;s managed platform, or does it hand competitors the very optimizations the service charges for?</li>
+<li>As fine-tuning gets cheap enough for one person with a few dollars of credit, how much of the enterprise market still needs a managed platform, and how much splits off into self-serve tools?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full English ASR caption track of this video, fetched through the Android 21.02.35 player client (the endpoint returned srv3 XML for a json3 request, so the srv3 file is the grounding artifact; 9,296 words). The player-served title is identical on the Android 21.02.35 and iOS clients, and the oEmbed title agrees. The show&#x27;s podcast feed lists the same episode under a longer variant title, &quot;Beyond GPU Rental: Crusoe Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning&quot;, and its description identifies the guest as Michael YenChi Ho and notes the episode is paid for by Crusoe. The captions render the company variously as Cruso, Cruise, and Cuso, the show as Semi-Dope, the guest&#x27;s surname as Yeniho, Kimi as Kimmy, latency as Lindsay, the Pareto curve as paralo, and the open source frameworks as SGON VM; the summary uses the published forms (Crusoe, Semi Doped, Michael YenChi Ho, Kimi, SGLang and vLLM) throughout, with host surnames taken from the show&#x27;s own materials. Figures are reported as the speakers state them, including the 16 to 18 month build time for Stargate-scale sites and the roughly two dollar cost of a million fine-tuning tokens.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#mts-silent-speech-replace-keyboards-touchscreens-tacit" data-route="article">&larr; MTS</a>
+        <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1167,7 +1215,8 @@
       "googledeepmind-ai-jobs-future-of-economy": "AI, jobs and the future of the economy",
       "thisweekinai-claude-secretly-sabotaging-ai-research": "Is Claude Secretly Sabotaging AI Research?",
       "lowlevel-did-ai-just-crack-encryption": "Did AI Just Crack Encryption?",
-      "mts-silent-speech-replace-keyboards-touchscreens-tacit": "Silent Speech Will Replace Keyboards and Touchscreens | Tacit"
+      "mts-silent-speech-replace-keyboards-touchscreens-tacit": "Silent Speech Will Replace Keyboards and Touchscreens | Tacit",
+      "semidoped-crusoes-managed-inference-memoryalloy-kv-cache": "Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
