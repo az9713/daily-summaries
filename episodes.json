@@ -1,6 +1,6 @@
 {
- "total": 1059,
- "playable": 1046,
+ "total": 1060,
+ "playable": 1047,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lmsys-pytorch-tpus-future-ai-compute-bill-jia.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#lmsys-pytorch-tpus-future-ai-compute-bill-jia",
    "source_url": "https://www.youtube.com/watch?v=e-Aze1LzZP4"
+  },
+  {
+   "slug": "ycombinator-startup-connecting-bluetooth-to-space",
+   "title": "The $1.6B Startup Connecting Bluetooth To Space",
+   "channel": "Y Combinator",
+   "date": "2026-12-04",
+   "duration": "4:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-startup-connecting-bluetooth-to-space.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#ycombinator-startup-connecting-bluetooth-to-space",
+   "source_url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
