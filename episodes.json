@@ -1,6 +1,6 @@
 {
- "total": 1053,
- "playable": 1040,
+ "total": 1054,
+ "playable": 1041,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -217,6 +217,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/jonhernandez-google-deepmind-vp-warns-not-prepared.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#jonhernandez-google-deepmind-vp-warns-not-prepared",
    "source_url": "https://www.youtube.com/watch?v=X8_CUg8pMuI"
+  },
+  {
+   "slug": "bendavis-you-kinda-suck-at-prompting",
+   "title": "You Kinda Suck at Prompting",
+   "channel": "Ben Davis",
+   "date": "2026-12-03",
+   "duration": "5:47",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bendavis-you-kinda-suck-at-prompting.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#bendavis-you-kinda-suck-at-prompting",
+   "source_url": "https://www.youtube.com/watch?v=eIF1WPpm1bw"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
