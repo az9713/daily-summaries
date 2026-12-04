@@ -1,7 +1,19 @@
 {
- "total": 1055,
- "playable": 1042,
+ "total": 1056,
+ "playable": 1043,
  "episodes": [
+  {
+   "slug": "theoriesofeverything-riemann-is-proved",
+   "title": "Prove the Riemann Hypothesis. Make No Mistakes.",
+   "channel": "Theories of Everything with Curt Jaimungal",
+   "date": "2026-12-04",
+   "duration": "8:05",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theoriesofeverything-riemann-is-proved.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#theoriesofeverything-riemann-is-proved",
+   "source_url": "https://www.youtube.com/watch?v=Vf5GOfMepkc"
+  },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
    "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
