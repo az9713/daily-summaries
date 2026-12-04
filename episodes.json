@@ -1,6 +1,6 @@
 {
- "total": 1051,
- "playable": 1038,
+ "total": 1052,
+ "playable": 1039,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -193,6 +193,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semidoped-crusoes-managed-inference-memoryalloy-kv-cache.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#semidoped-crusoes-managed-inference-memoryalloy-kv-cache",
    "source_url": "https://www.youtube.com/watch?v=IfedZEmw2Z0"
+  },
+  {
+   "slug": "matthewberman-everything-about-emergency-ai-situation",
+   "title": "Everything You Need to Know About the “Emergency” AI Situation",
+   "channel": "Matthew Berman",
+   "date": "2026-12-03",
+   "duration": "6:22",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-everything-about-emergency-ai-situation.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#matthewberman-everything-about-emergency-ai-situation",
+   "source_url": "https://www.youtube.com/watch?v=yetJtXkN96M"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
