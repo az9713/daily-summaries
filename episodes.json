@@ -1,6 +1,6 @@
 {
- "total": 1052,
- "playable": 1039,
+ "total": 1053,
+ "playable": 1040,
  "episodes": [
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
@@ -205,6 +205,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-everything-about-emergency-ai-situation.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#matthewberman-everything-about-emergency-ai-situation",
    "source_url": "https://www.youtube.com/watch?v=yetJtXkN96M"
+  },
+  {
+   "slug": "jonhernandez-google-deepmind-vp-warns-not-prepared",
+   "title": "Google DeepMind’s Vice President Warns: We’re Not Prepared for What’s Coming",
+   "channel": "Jon Hernández",
+   "date": "2026-12-03",
+   "duration": "6:08",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/jonhernandez-google-deepmind-vp-warns-not-prepared.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-03.html#jonhernandez-google-deepmind-vp-warns-not-prepared",
+   "source_url": "https://www.youtube.com/watch?v=X8_CUg8pMuI"
   },
   {
    "slug": "scottaaronson-claudes-crypto-breakthrough-not-practical",
