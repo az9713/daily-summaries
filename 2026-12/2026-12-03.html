@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Thursday &middot; December 3, 2026</p>
-        <h1>18 summaries, distilled.</h1>
+        <h1>19 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -426,6 +426,7 @@
         <a class="card" href="#semidoped-crusoes-managed-inference-memoryalloy-kv-cache"><span class="num">16</span><span><span class="card-title">Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning</span><span class="card-byline">Semi Doped</span></span><span class="card-dur">6:33</span><span class="listen-state" data-slug="semidoped-crusoes-managed-inference-memoryalloy-kv-cache"></span></a>
         <a class="card" href="#matthewberman-everything-about-emergency-ai-situation"><span class="num">17</span><span><span class="card-title">Everything You Need to Know About the “Emergency” AI Situation</span><span class="card-byline">Matthew Berman</span></span><span class="card-dur">6:22</span><span class="listen-state" data-slug="matthewberman-everything-about-emergency-ai-situation"></span></a>
         <a class="card" href="#jonhernandez-google-deepmind-vp-warns-not-prepared"><span class="num">18</span><span><span class="card-title">Google DeepMind’s Vice President Warns: We’re Not Prepared for What’s Coming</span><span class="card-byline">Jon Hernández</span></span><span class="card-dur">6:08</span><span class="listen-state" data-slug="jonhernandez-google-deepmind-vp-warns-not-prepared"></span></a>
+        <a class="card" href="#bendavis-you-kinda-suck-at-prompting"><span class="num">19</span><span><span class="card-title">You Kinda Suck at Prompting</span><span class="card-byline">Ben Davis</span></span><span class="card-dur">5:47</span><span class="listen-state" data-slug="bendavis-you-kinda-suck-at-prompting"></span></a>
         </div>
       </nav>
     </section>
@@ -1286,6 +1287,50 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#matthewberman-everything-about-emergency-ai-situation" data-route="article">&larr; Matthew Berman</a>
         <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
+        <a class="next" href="#bendavis-you-kinda-suck-at-prompting" data-route="article">Ben Davis &middot; You Kinda Suck at Prompting &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="bendavis-you-kinda-suck-at-prompting" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-03.html" data-route="index">&larr; December 3, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">You Kinda Suck at Prompting &mdash; December 3, 2026 <span class="dur">&middot; 5:47</span></p>
+        <audio controls preload="none" src="../podcasts/bendavis-you-kinda-suck-at-prompting.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/bendavis-you-kinda-suck-at-prompting.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="bendavis-you-kinda-suck-at-prompting" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="bendavis-you-kinda-suck-at-prompting"></div>
+        <div class="episode-download"><a href="../podcasts/bendavis-you-kinda-suck-at-prompting.mp3" download>Download bendavis-you-kinda-suck-at-prompting.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Ben Davis</dd></div>
+        <div><dt>Published</dt><dd>December 3, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=eIF1WPpm1bw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Ben Davis · Prompting agents by end state, not steps</p>
+        <h2>You Kinda Suck at Prompting</h2>
+        <div>
+<p>On Ben Davis, &quot;You Kinda Suck at Prompting&quot; is a tour of how Davis actually works with coding agents now, built around real threads from his own projects. His thesis is blunt: you should be more psychotic and ambitious. The way he prompted agents this past summer is completely different from how he works with them now, and the results are much better. The shift is from specifying steps to defining the goal end state and letting the agent figure out the path.</p>
+<p>He frames it as a spectrum. At one end, you tell the agent very specific changes to make in specific files for specific reasons, and a fast model snaps through them. At the other end, you throw multi-hour voice recordings and many paragraphs of voice-to-text at the model, tell it to go figure it out, and iterate on what comes back. Both extremes feel good, he says. The bad place is the awkward middle: keeping changes bite-sized, heavily reviewing everything as it goes, and never pushing the agent further.</p>
+<p>His first example is a redesign of Stash, his private Google Drive replacement that runs on a NAS and home server and holds the assets for his channel. He found a color palette post on Twitter, asked Gemini for a design pass with almost no direction, and got back what he calls utter slop. Instead of adding more specific instructions, he blew the scope up: start from scratch, keep the core of the site in true neutrals, use the new colors for highlights and patterns, and fix the awful buttons. The second version was much better but still not right, and since he is not a designer and could not articulate what was wrong with the buttons, he had the agents fan out and make around twenty different style showcases so he could pick a direction. He picked five, the page was redesigned around them, and the same fan-out trick produced a batch of logos, of which exactly one, number eleven, was actually good.</p>
+<p>That, for Davis, is the central insight about where models are right now. They are incredible at fanning out and generating options, and they are fully capable of producing the perfect solution somewhere in the batch. They just cannot decide which one it is. The human&#x27;s job in the loop is the decision: which option gets picked, what actually gets created. The workflow that follows is to massively blow up the scope at the beginning, let the agent do everything imaginable, then trim down and refine against a real asset instead of reviewing abstractions.</p>
+<p>A second thread explores the new Effect UI package inside a SvelteKit project of his, converting state and management for primitives like an SVG to PNG converter away from Svelte. What he emphasizes here is tooling: agents need to run and use the code as they build it, taking screenshots and reviewing their own work with other models, and Effect UI&#x27;s time travel dev tools help because both he and the agent can inspect every state of the interface over time and fix loading and error states. He also shares a habit from his global agents file: the agent ends every turn with a few numbered questions about what to look at next, which keeps the iteration moving. The thread ends with an instruction he credits to Theo: wired up to all the tools, make a PR, full stop. That means the pull request is fully ready to merge, with review bots satisfied, sub-agent review loops run, the code actually tested, and artifacts showing what changed. When he merges, he does not read line by line, but he runs the thing, reviews the decisions and the architecture, and scans for the tells that the work is in the right shape.</p>
+<p>The most delusional example is a card game. Visiting family in Ohio over Thanksgiving, Davis recorded a roughly twenty minute ordinary conversation with his cousin about a card game the cousin had designed but never built, using the Voice Memos app on his phone, with no prompting or instructions at all. Back in T3 Code, he dropped in the audio file, added paragraphs of voice-to-text describing the stack he wanted and the orchestration, different models for review and implementation, CLI tools so an agent could iterate on the game, and fired it off. The agent transcribed the conversation, worked out who was speaking, made its own inferences, and returned a full playable game. From there it was the same loop at larger scale: a sub-agent polishing each card, review loops with other models, and walls of playtesting notes with images, until the game reached a state he genuinely enjoys playing against the bots.</p>
+<p>None of this works without the setup, he stresses. You need access to the agents, an environment where they can run in the background, and orchestration. He ran the entire card game build from his phone through T3 Code, checking in occasionally, and argues that cloud agents are now essential, whether that is a hosted Cursor or Codex instance or your own machines set up as remote boxes. He names the five models he weaves together, Astra, Soul, Fable, Opus, and what the captions render as Gemini 4 Neon, and promises a dedicated video on how he uses each, while noting that plain Claude Code with Opus sub-agents is plenty to get most of the benefit. His closing tip is about stamina: if a run will take a long time, tell the agent you are going to bed and will not be watching. Review loops that forbid the agent from stopping until other agents are satisfied, he says, do a great job of beating the laziness out of it.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If the human&#x27;s irreplaceable job is deciding among options the agent generates, how do you get better at that judgment, and what happens to people whose taste does not keep up?</li>
+<li>How much of this workflow depends on Davis&#x27;s particular setup, his tooling, his remote machines, and his stable of five models, and how far does a single agent on a laptop actually get?</li>
+<li>When an agent builds a whole game from a casual family conversation, who owns the result, and how should credit and consent work for the people whose talking became the spec?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full English ASR caption track of this video, fetched through the Android 21.02.35 player client (the endpoint returned srv3 XML for a json3 request, so the srv3 file is the grounding artifact; 4,847 words). The player-served title &quot;You Kinda Suck at Prompting&quot; is identical on the Android 21.02.35, Android 20.10.38, and iOS clients, and the oEmbed title agrees; no listing or oEmbed variant was found. The captions render the surname of the SpaceX poster whose prompts open the video phonetically and unreliably, so this summary does not rely on it. Model names such as Astra, Soul, Fable, and Gemini 4 Neon are reported as Davis states them. The video is solo. A sponsor segment for Firecrawl and its Alexandria data library appears early in the video and is not covered above.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#jonhernandez-google-deepmind-vp-warns-not-prepared" data-route="article">&larr; Jon Hernández</a>
+        <a class="to-index" href="2026-12-03.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1314,7 +1359,8 @@
       "mts-silent-speech-replace-keyboards-touchscreens-tacit": "Silent Speech Will Replace Keyboards and Touchscreens | Tacit",
       "semidoped-crusoes-managed-inference-memoryalloy-kv-cache": "Crusoe’s Managed Inference, MemoryAlloy KV Cache, Fast Tokens, Fine-Tuning",
       "matthewberman-everything-about-emergency-ai-situation": "Everything You Need to Know About the “Emergency” AI Situation",
-      "jonhernandez-google-deepmind-vp-warns-not-prepared": "Google DeepMind’s Vice President Warns: We’re Not Prepared for What’s Coming"
+      "jonhernandez-google-deepmind-vp-warns-not-prepared": "Google DeepMind’s Vice President Warns: We’re Not Prepared for What’s Coming",
+      "bendavis-you-kinda-suck-at-prompting": "You Kinda Suck at Prompting"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
