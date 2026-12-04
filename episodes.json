@@ -1,6 +1,6 @@
 {
- "total": 1060,
- "playable": 1047,
+ "total": 1061,
+ "playable": 1048,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-startup-connecting-bluetooth-to-space.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#ycombinator-startup-connecting-bluetooth-to-space",
    "source_url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
+  },
+  {
+   "slug": "a16z-covenant-long-range-strike",
+   "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+   "channel": "a16z",
+   "date": "2026-12-04",
+   "duration": "5:07",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-covenant-long-range-strike.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#a16z-covenant-long-range-strike",
+   "source_url": "https://www.youtube.com/watch?v=vbLFDuAKZE0"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
