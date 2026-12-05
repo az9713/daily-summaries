@@ -1,6 +1,6 @@
 {
- "total": 1069,
- "playable": 1056,
+ "total": 1070,
+ "playable": 1057,
  "episodes": [
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/londoninstitute-ken-ono-ai-mathematics.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#londoninstitute-ken-ono-ai-mathematics",
    "source_url": "https://www.youtube.com/watch?v=m_3qW6XCx8I"
+  },
+  {
+   "slug": "turingpost-open-weight-ai-really-open",
+   "title": "Did DeepSeek and Amazon Just Switch Sides on Open-Weight AI?",
+   "channel": "Turing Post TV",
+   "date": "2026-12-05",
+   "duration": "13:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-open-weight-ai-really-open.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#turingpost-open-weight-ai-really-open",
+   "source_url": "https://www.youtube.com/watch?v=BKlqBquKF-s"
   },
   {
    "slug": "theoriesofeverything-riemann-is-proved",
