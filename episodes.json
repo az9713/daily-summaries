@@ -1,6 +1,6 @@
 {
- "total": 1065,
- "playable": 1052,
+ "total": 1066,
+ "playable": 1053,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/yahoofinance-hugging-face-ceo-three-ai-labs-compute.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#yahoofinance-hugging-face-ceo-three-ai-labs-compute",
    "source_url": "https://www.youtube.com/watch?v=Kq6XmI4w7L4"
+  },
+  {
+   "slug": "allin-jensen-grilled-nvidia-encryption-buffett",
+   "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+   "channel": "All-In Podcast",
+   "date": "2026-12-04",
+   "duration": "9:07",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/allin-jensen-grilled-nvidia-encryption-buffett.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#allin-jensen-grilled-nvidia-encryption-buffett",
+   "source_url": "https://www.youtube.com/watch?v=JxMjFeuXS3w"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
