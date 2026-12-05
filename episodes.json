@@ -1,6 +1,6 @@
 {
- "total": 1071,
- "playable": 1058,
+ "total": 1072,
+ "playable": 1059,
  "episodes": [
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-richard-socher-recursive.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#20vc-richard-socher-recursive",
    "source_url": "https://www.youtube.com/watch?v=YjTriVKrMnI"
+  },
+  {
+   "slug": "a16z-panic-ai-cryptography",
+   "title": "What to make of the panic over AI and cryptography",
+   "channel": "a16z News",
+   "date": "2026-12-05",
+   "duration": "5:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-panic-ai-cryptography.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#a16z-panic-ai-cryptography",
+   "source_url": "https://a16zfrontier.substack.com/p/patch-the-planet"
   },
   {
    "slug": "theoriesofeverything-riemann-is-proved",
