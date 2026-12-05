@@ -1,6 +1,6 @@
 {
- "total": 1066,
- "playable": 1053,
+ "total": 1067,
+ "playable": 1054,
  "episodes": [
   {
    "slug": "theoriesofeverything-riemann-is-proved",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/allin-jensen-grilled-nvidia-encryption-buffett.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#allin-jensen-grilled-nvidia-encryption-buffett",
    "source_url": "https://www.youtube.com/watch?v=JxMjFeuXS3w"
+  },
+  {
+   "slug": "mts-ai-agents-recursively-self-improve-paddy-srinivasan",
+   "title": "AI Agents Will Recursively Self-Improve | Paddy Srinivasan",
+   "channel": "MTS",
+   "date": "2026-12-04",
+   "duration": "3:22",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-ai-agents-recursively-self-improve-paddy-srinivasan.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-04.html#mts-ai-agents-recursively-self-improve-paddy-srinivasan",
+   "source_url": "https://www.youtube.com/watch?v=_-PUT7VbwJ4"
   },
   {
    "slug": "no-priors-lumaril-founders-agi-manufacturing",
