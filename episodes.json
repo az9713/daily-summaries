@@ -1,6 +1,6 @@
 {
- "total": 1072,
- "playable": 1059,
+ "total": 1073,
+ "playable": 1060,
  "episodes": [
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-panic-ai-cryptography.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#a16z-panic-ai-cryptography",
    "source_url": "https://a16zfrontier.substack.com/p/patch-the-planet"
+  },
+  {
+   "slug": "matthewberman-ai-news-wildest-weeks-of-the-year",
+   "title": "AI News: One of the Wildest Weeks of the Year",
+   "channel": "Matthew Berman",
+   "date": "2026-12-05",
+   "duration": "6:36",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-ai-news-wildest-weeks-of-the-year.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#matthewberman-ai-news-wildest-weeks-of-the-year",
+   "source_url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
   },
   {
    "slug": "theoriesofeverything-riemann-is-proved",
