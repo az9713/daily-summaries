@@ -1,6 +1,6 @@
 {
- "total": 1084,
- "playable": 1071,
+ "total": 1085,
+ "playable": 1072,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-sam-altman-future-harder-to-predict.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#a16z-sam-altman-future-harder-to-predict",
    "source_url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
+  },
+  {
+   "slug": "a16z-roughgarden-p-vs-np-cryptography",
+   "title": "Why Everyone’s Talking About P vs. NP, and Why It Matters for Cryptography (ft. Tim Roughgarden)",
+   "channel": "a16z",
+   "date": "2026-12-06",
+   "duration": "10:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-roughgarden-p-vs-np-cryptography.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#a16z-roughgarden-p-vs-np-cryptography",
+   "source_url": "https://www.youtube.com/watch?v=1pJszHQk1ac"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
