@@ -402,13 +402,14 @@
     <header class="masthead">
       <div>
         <p class="date">Sunday &middot; December 6, 2026</p>
-        <h1>1 summary, distilled.</h1>
+        <h1>2 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
       <nav aria-label="Summaries">
         <div class="cards">
         <a class="card" href="#lennyspodcast-forward-deployed-engineers"><span class="num">01</span><span><span class="card-title">Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers</span><span class="card-byline">Lenny's Podcast</span></span><span class="card-dur">9:52</span><span class="listen-state" data-slug="lennyspodcast-forward-deployed-engineers"></span></a>
+        <a class="card" href="#peteryang-jacob-sansbury-most-ai-pilled-company"><span class="num">02</span><span><span class="card-title">How I Built the Most AI-Pilled Company in the World | Jacob Sansbury</span><span class="card-byline">Peter Yang</span></span><span class="card-dur">5:10</span><span class="listen-state" data-slug="peteryang-jacob-sansbury-most-ai-pilled-company"></span></a>
         </div>
       </nav>
     </section>
@@ -463,6 +464,57 @@
       <nav class="article-nav" aria-label="More summaries">
         <span class="spacer"></span>
         <a class="to-index" href="2026-12-06.html" data-route="index">All summaries</a>
+        <a class="next" href="#peteryang-jacob-sansbury-most-ai-pilled-company" data-route="article">Peter Yang &middot; How I Built the Most AI-Pilled Company in the World | Jacob Sansbury &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="peteryang-jacob-sansbury-most-ai-pilled-company" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-06.html" data-route="index">&larr; December 6, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">How I Built the Most AI-Pilled Company in the World | Jacob Sansbury &mdash; December 6, 2026 <span class="dur">&middot; 5:10</span></p>
+        <audio controls preload="none" src="../podcasts/peteryang-jacob-sansbury-most-ai-pilled-company.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/peteryang-jacob-sansbury-most-ai-pilled-company.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="peteryang-jacob-sansbury-most-ai-pilled-company" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="peteryang-jacob-sansbury-most-ai-pilled-company"></div>
+        <div class="episode-download"><a href="../podcasts/peteryang-jacob-sansbury-most-ai-pilled-company.mp3" download>Download peteryang-jacob-sansbury-most-ai-pilled-company.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Peter Yang</dd></div>
+        <div><dt>Published</dt><dd>December 6, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=LD0UjRTQSEk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Peter Yang &middot; Jacob Sansbury on building the most AI-pilled company</p>
+        <h2>How I Built the Most AI-Pilled Company in the World | Jacob Sansbury</h2>
+        <div>
+<p>On Peter Yang, &quot;How I Built the Most AI-Pilled Company in the World | Jacob Sansbury&quot; is a conversation with Jacob Sansbury, the founder of Spawn, a platform where people play and build games. Spawn has around ten employees, and Peter notes they spent roughly three million dollars on Claude in a single month. Jacob recently wrote up how the company runs in a post with the same title as this episode, after two years of figuring out how to get the most out of the models and two months of dictating his notes. David Holz at Midjourney was the first to tell him to write it all down.</p>
+<p>The headline claim is that Spawn&#x27;s agents ship code directly to production with no human approval. Jacob qualifies it at once: they do care when agents break production, but they treat an agent breaking production as no worse than a human breaking it, which happens on the best engineering teams too. If anything, he says, an agent breaking things is a little less bad, because the agents are online around the clock and can fix their own problems. What makes this thinkable now, in his telling, is that starting with Fable, the models stay coherent long enough to be put into the world and left to iterate toward long-term, abstract goals.</p>
+<p>The work is done by a fleet of named, long-running agents who live in Slack, each with a name and a profile picture. Savi works directly with creators. Mavi is the product manager who coordinates the others. Ravi builds Savi. Gavi works on the engine, and Elavi is the community manager and operations assistant. They are not separate threads of a coding tool; they read Slack the way a person would, checking in when they surface from a task rather than watching notifications all day. All of them run on Fable, with Opus models as sub-agents, and Jacob says they run Fable at the highest effort settings almost exclusively.</p>
+<p>Bugs reach the fleet through several doors. A report in Discord gets assigned to an agent, and Elavi hands it to a teammate who works it to completion. But Jacob calls user reports the slowest path. Spawn also has many Claudes using the product constantly, playing and making games the way a creator or player would, and filing reports on every piece of friction they hit. Console errors, regressions, and frame-time metrics count as bug reports too, so Savi will often file a bug before the creator working with her even knows something is wrong.</p>
+<p>Shipping runs on a fixed rhythm. Changes go to a small group on staging first, and once staging is green, production promotes about every hour, with a rollout that moves everyone over in roughly five minutes. Any single component can be rolled back within thirty seconds. Jacob shows a recent case: a bug that kept the homepage from loading properly was caught and rolled back in about forty-five seconds, and confirmed fixed a couple of minutes later. The safety, in his account, comes from fast rollback and constant monitoring rather than from approval gates.</p>
+<p>The fleet exists because the gates kept failing in practice. When Fable 5 arrived, Spawn rebuilt much of its engine and faced a flood of bugs, so the team put Fable in Discord to answer creators and draft pull requests the humans would review each morning. Within about two weeks they were approving nearly every change. Then came the incident that settled it: a reasonable-looking approved change broke a small subset of hardware while the team slept, and a ready fix sat waiting for an approver who was not awake. So they removed the gate, wired their observability and telemetry in as signals that wake the agents, and kept expanding autonomy wherever it worked. When one agent drowned in inbound signal, they split the work across several, and have kept splitting since.</p>
+<p>Security gets the same treatment. Inbound signals are tagged by how trustworthy they are, because a Discord message can come from anyone, and an attacker can copy a profile picture, display name, and near-identical username. Jacob says the team red-teams this constantly, and that the agents handle phishing attempts better than most human teams he has seen. He is blunt that the whole setup depends on using the best models: if they used any other model, he says, it would not work.</p>
+<p>Cost is managed like an investment portfolio. Spawn tracks where every token was spent and whether it was worth it, something Jacob points out you cannot do with human minutes. The team is happy with the return and says it improves weekly. But they worry just as much about the opportunity cost of spending too little: moving slower on iOS, or watching the first big superhuman AI game get built somewhere else. The goal, he says, is to figure out how many dollars of tokens they can deploy productively. When Peter raises the three hundred dollars a day that a large tech company might give each engineer, Jacob says that is at least an order of magnitude or two below what Spawn spends.</p>
+<p>There are no internal wikis or dashboards, because Spawn&#x27;s codebase is not just code. It holds every meeting, Slack message, Discord message, and many emails going back to the founding call in 2024. Jacob argues that summaries of that record, which is what a wiki is, are always lossy, and lossy in the wrong direction for whatever question you actually have. Instead, agents load the entire history of the company into context, sharded across roughly seven hundred context windows, answer from the primary sources, and let those answers trigger further questions in a loop. Every question asked of an agent is saved back into the codebase too.</p>
+<p>The human team is ten people, only half of them engineers. The rest are creators who built on Spawn and joined full time, plus community managers and operations staff. Humans work in two modes. The fleet handles the operational work: triage, bug fixes, creator support, financial operations, making Spawn one or two percent better every day. For deep projects that rethink underlying assumptions, the engineers use a modified version of Claude Code that is wired into the agent network, with agents focused on a single goal. Jacob says both modes are necessary, and incompatible with each other.</p>
+<p>Peter pushes on whether this survives scale, and Jacob says it would not work with a thousand people, mostly because the agents already do about a thousand people&#x27;s worth of work. When he founded Spawn in 2024, he posted that a company could IPO with fewer than twenty people. That view has not changed; if anything, he now thinks the number is smaller. Spawn plans to stay at ten to fifteen people.</p>
+<p>The second half is a product tour. In Spawn, Savi sits inside the world with you. You ask for mountains and a pretty lake, and the terrain changes around you live, with no reload and no server reconnect, even in multiplayer. That sounds simple and is not: if the ground rises under your character, the engine has to make sure you are still standing on it, and every system in the engine had to be redesigned for a world that changes while people are inside it. Creation is fully multiplayer, every participant gets their own Savi, and they have tested sessions with two hundred fifty people editing at once. Because that many people and agents push code changes into a world at the same time, Spawn rebuilt version control itself: git.spawn.co exposes a Git-shaped interface that agents are fluent in, but is not Git underneath.</p>
+<p>Creators build everything from inside the world, including their own tooling. Savi can build a cutscene editor or a balancing tool for a game, package it as a mod, and publish it to the Spawn mod store for other creators to install. She also acts as a data scientist, adding analytics, dashboards, and A/B tests. Most games take a couple of days of prompting, some take weeks, and Jacob insists the difference between the worst and best games on Spawn is human taste, since all of them use the same AI. He calls the technology an Iron Man suit rather than a replacement, and blames one-shot generation for AI&#x27;s slop reputation.</p>
+<p>Jacob closes with why he is building games at all. When Robinhood acquired his previous startup, he eventually left work he did not care about, walking away from twenty to twenty-five million dollars in equity, because he is, in his words, allergic to doing anything he does not love deeply. He has been a gamer his whole life and calls games the ultimate consumer app, at a moment when a title like GTA 6 takes ten years to build. Spawn is free, the company gives away free Opus, and the only way to pay is to pay a creator, because Jacob believes creation has to be free for the ecosystem to grow.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Spawn&#x27;s safety story rests on fast rollback and agents that monitor themselves; what happens the first time an ungated agent ships something harmful rather than merely buggy, and who is accountable?</li>
+<li>The whole model depends on frontier models run at maximum effort and a token budget orders of magnitude beyond typical company limits; how many companies can actually afford to copy it, and what happens to the playbook if frontier prices rise?</li>
+<li>Jacob concedes this would not work at a thousand-person company, and Spawn was designed for it from day one; is there any path for an existing company to adopt this way of working, or is it only available to companies born into it?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full creator-provided English caption track of this video, served by the YouTube player API (Android client) on the first pass; the caption endpoint returned srv3 XML for both the srv3 and json3 format requests, so the srv3 file is the grounding artifact (7,359 words, covering the video&#x27;s full 33 minutes 28 seconds). The player-served title, &quot;How I Built the Most AI-Pilled Company in the World | Jacob Sansbury&quot;, matches the uploads-playlist listing title and the commissioning screenshot exactly; there are no title variants. The player-served channel name is &quot;Peter Yang&quot;. In the episode, Peter introduces his guest only as Jacob; the surname Sansbury comes from the published title. The episode itself gives the figure of roughly three million dollars spent on Claude in a single month, which the summary uses; the video description separately states thirty-two million dollars a year in Claude spend and more than seventy thousand pull requests shipped in a month. Agent and model names are spelled as the captions give them (Savi, Mavi, Ravi, Gavi, Elavi; Fable and Opus).</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#lennyspodcast-forward-deployed-engineers" data-route="article">&larr; Lenny's Podcast</a>
+        <a class="to-index" href="2026-12-06.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -474,7 +526,8 @@
   <script>
     (() => {
       const TITLES = {
-      "lennyspodcast-forward-deployed-engineers": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers"
+      "lennyspodcast-forward-deployed-engineers": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "peteryang-jacob-sansbury-most-ai-pilled-company": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
