@@ -1,6 +1,6 @@
 {
- "total": 1085,
- "playable": 1072,
+ "total": 1086,
+ "playable": 1073,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-roughgarden-p-vs-np-cryptography.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#a16z-roughgarden-p-vs-np-cryptography",
    "source_url": "https://www.youtube.com/watch?v=1pJszHQk1ac"
+  },
+  {
+   "slug": "aiengineer-yacine-mahdid-agent-shapes",
+   "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+   "channel": "AI Engineer",
+   "date": "2026-12-06",
+   "duration": "11:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/aiengineer-yacine-mahdid-agent-shapes.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#aiengineer-yacine-mahdid-agent-shapes",
+   "source_url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
