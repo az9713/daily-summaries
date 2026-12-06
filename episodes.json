@@ -1,6 +1,6 @@
 {
- "total": 1074,
- "playable": 1061,
+ "total": 1075,
+ "playable": 1062,
  "episodes": [
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/grantsanderson-1994-essay-math-conversation-toby-hendy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#grantsanderson-1994-essay-math-conversation-toby-hendy",
    "source_url": "https://www.youtube.com/watch?v=ivoLGbfgwlc"
+  },
+  {
+   "slug": "knowmads-scott-aaronson-how-did-ai-learn-to-think",
+   "title": "How Did AI Learn to Think? | Scott Aaronson",
+   "channel": "The Knowmads Podcast",
+   "date": "2026-12-05",
+   "duration": "4:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/knowmads-scott-aaronson-how-did-ai-learn-to-think.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#knowmads-scott-aaronson-how-did-ai-learn-to-think",
+   "source_url": "https://www.youtube.com/watch?v=nRBr27r3B54"
   },
   {
    "slug": "theoriesofeverything-riemann-is-proved",
