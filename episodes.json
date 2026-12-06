@@ -1,6 +1,6 @@
 {
- "total": 1073,
- "playable": 1060,
+ "total": 1074,
+ "playable": 1061,
  "episodes": [
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-ai-news-wildest-weeks-of-the-year.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#matthewberman-ai-news-wildest-weeks-of-the-year",
    "source_url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+  },
+  {
+   "slug": "grantsanderson-1994-essay-math-conversation-toby-hendy",
+   "title": "This 1994 essay foreshadowed the math conversation today, with Toby Hendy  | 3b1b Podcast",
+   "channel": "Grant Sanderson",
+   "date": "2026-12-05",
+   "duration": "8:11",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/grantsanderson-1994-essay-math-conversation-toby-hendy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-05.html#grantsanderson-1994-essay-math-conversation-toby-hendy",
+   "source_url": "https://www.youtube.com/watch?v=ivoLGbfgwlc"
   },
   {
    "slug": "theoriesofeverything-riemann-is-proved",
