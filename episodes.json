@@ -1,6 +1,6 @@
 {
- "total": 1078,
- "playable": 1065,
+ "total": 1079,
+ "playable": 1066,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-scott-wu-cognition-ai-race.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#davidsenra-scott-wu-cognition-ai-race",
    "source_url": "https://www.youtube.com/watch?v=y-Z2YeXnMWw"
+  },
+  {
+   "slug": "aiengineer-philip-kiely-inference-engineering-coding-agents",
+   "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+   "channel": "AI Engineer",
+   "date": "2026-12-06",
+   "duration": "7:45",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/aiengineer-philip-kiely-inference-engineering-coding-agents.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#aiengineer-philip-kiely-inference-engineering-coding-agents",
+   "source_url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
