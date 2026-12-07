@@ -1,6 +1,6 @@
 {
- "total": 1095,
- "playable": 1082,
+ "total": 1096,
+ "playable": 1083,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/indydevdan-m5-ultra-mac-studio-stats.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#indydevdan-m5-ultra-mac-studio-stats",
    "source_url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo"
+  },
+  {
+   "slug": "20vc-openai-may-not-survive-jurvetson",
+   "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+   "channel": "20VC with Harry Stebbings",
+   "date": "2026-12-07",
+   "duration": "10:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-openai-may-not-survive-jurvetson.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#20vc-openai-may-not-survive-jurvetson",
+   "source_url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
