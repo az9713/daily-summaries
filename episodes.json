@@ -1,6 +1,6 @@
 {
- "total": 1094,
- "playable": 1081,
+ "total": 1095,
+ "playable": 1082,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/howiai-ai-moneyball-ai-coach-claude.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#howiai-ai-moneyball-ai-coach-claude",
    "source_url": "https://www.youtube.com/watch?v=Bg-lonhuqQ8"
+  },
+  {
+   "slug": "indydevdan-m5-ultra-mac-studio-stats",
+   "title": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",
+   "channel": "IndyDevDan",
+   "date": "2026-12-07",
+   "duration": "5:34",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/indydevdan-m5-ultra-mac-studio-stats.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#indydevdan-m5-ultra-mac-studio-stats",
+   "source_url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
