@@ -1,6 +1,6 @@
 {
- "total": 1101,
- "playable": 1088,
+ "total": 1102,
+ "playable": 1089,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cloudflaredevelopers-state-local-government-security.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#cloudflaredevelopers-state-local-government-security",
    "source_url": "https://www.youtube.com/watch?v=14oXGfdHDb4"
+  },
+  {
+   "slug": "twist-biggest-merger-in-history-collapsed",
+   "title": "The Biggest Merger in History Just Collapsed",
+   "channel": "This Week in Startups",
+   "date": "2026-12-07",
+   "duration": "7:32",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-biggest-merger-in-history-collapsed.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#twist-biggest-merger-in-history-collapsed",
+   "source_url": "https://www.youtube.com/watch?v=p26DStMJZn0"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
