@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Monday &middot; December 7, 2026</p>
-        <h1>3 summaries, distilled.</h1>
+        <h1>4 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -411,6 +411,7 @@
         <a class="card" href="#a16z-innovators-dillma-alex-danco"><span class="num">01</span><span><span class="card-title">The Innovator’s DiLLMa</span><span class="card-byline">a16z News · Alex Danco</span></span><span class="card-dur">6:05</span><span class="listen-state" data-slug="a16z-innovators-dillma-alex-danco"></span></a>
         <a class="card" href="#ycombinator-robotics-hype-vs-reality"><span class="num">02</span><span><span class="card-title">Robotics Hype vs. Reality | YC Paper Club</span><span class="card-byline">Y Combinator</span></span><span class="card-dur">7:14</span><span class="listen-state" data-slug="ycombinator-robotics-hype-vs-reality"></span></a>
         <a class="card" href="#sourcery-2027-defense-outlook"><span class="num">03</span><span><span class="card-title">Inside America’s New Arms Race | a16z, Saronic, Planet, Booz Allen, Apex, &amp; more..</span><span class="card-byline">Sourcery with Molly O'Shea</span></span><span class="card-dur">8:15</span><span class="listen-state" data-slug="sourcery-2027-defense-outlook"></span></a>
+        <a class="card" href="#howiai-ai-moneyball-ai-coach-claude"><span class="num">04</span><span><span class="card-title">We built an AI basketball coach with Claude Code</span><span class="card-byline">How I AI</span></span><span class="card-dur">5:47</span><span class="listen-state" data-slug="howiai-ai-moneyball-ai-coach-claude"></span></a>
         </div>
       </nav>
     </section>
@@ -559,6 +560,53 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#ycombinator-robotics-hype-vs-reality" data-route="article">&larr; Y Combinator</a>
         <a class="to-index" href="2026-12-07.html" data-route="index">All summaries</a>
+        <a class="next" href="#howiai-ai-moneyball-ai-coach-claude" data-route="article">How I AI &middot; We built an AI basketball coach with Claude Code &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="howiai-ai-moneyball-ai-coach-claude" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-07.html" data-route="index">&larr; December 7, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">We built an AI basketball coach with Claude Code &mdash; December 7, 2026 <span class="dur">&middot; 5:47</span></p>
+        <audio controls preload="none" src="../podcasts/howiai-ai-moneyball-ai-coach-claude.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/howiai-ai-moneyball-ai-coach-claude.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="howiai-ai-moneyball-ai-coach-claude" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="howiai-ai-moneyball-ai-coach-claude"></div>
+        <div class="episode-download"><a href="../podcasts/howiai-ai-moneyball-ai-coach-claude.mp3" download>Download howiai-ai-moneyball-ai-coach-claude.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>How I AI</dd></div>
+        <div><dt>Published</dt><dd>December 7, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=Bg-lonhuqQ8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">How I AI &middot; Two high school coaches build an AI basketball coach with Claude Code</p>
+        <h2>We built an AI basketball coach with Claude Code</h2>
+        <div>
+<p>On How I AI, &quot;We built an AI basketball coach with Claude Code&quot; brings host Claire Vo together with Bill Dettering and Mike Murphy, the coaches and co-founders behind Hoopsalytics, a basketball video, stats, and AI platform used by teams around the world. Bill is a lifelong software entrepreneur who previously founded Zingtree and came to coaching later in life. Mike is a former college player who coaches high school basketball in San Francisco.</p>
+<p>The company began with a simpler observation. Video-linked stats were impressive, and Bill thought he could build that himself. The product he and Mike built tracks full play-by-play data, marking assists, turnovers, rebounds, shots, and inbound plays, and produces box scores with some 120 data points. Bill says he was inspired by Moneyball: the point is to give coaches better grounds for decisions about who plays, when they play, and what to do in special situations, instead of relying on preconceived biases.</p>
+<p>The problem, as Mike frames it, is that coaches have lives. Before AI, breaking down an opponent meant watching three games and then spending hours more on the breakdown. Coaches also struggled to interpret the deep analytics the platform already produced. The AI assistant they added compresses and synthesizes that data, answering questions like which lineup works best when the star player is out, or which players defend best per possession against a team that pushes in transition, and it produces a scouting report in minutes.</p>
+<p>The pair describe the platform itself as a pre-AI product, built in PHP and MySQL, that Claude Code has helped them modernize over the past year. Because the infrastructure was already there, Bill can now describe a change in plain language, such as adding a statistic to a report or making a chat feature behave a certain way, and Claude Code works through the codebase to do it. He calls the result remarkable, while stressing that it remains a collaboration with back and forth.</p>
+<p>The heart of the episode is their claim that the prompts are the product. Anyone can hand a box score to a model and get a generic answer. What Hoopsalytics sells is coaching expertise encoded into instructions: what to look at, and how to interpret it. Bill gives the example of pace, a measure of how fast a team gets a shot up, which the AI initially read backwards, treating a higher number as faster when it actually means slower. They had to teach the system how each stat should be read and why it matters, including why net points per possession is valuable, before the analysis became trustworthy.</p>
+<p>Mike shows the same idea from the teaching side. His shooting framework is the three Rs: a shooter needs room, rhythm, and range. Coaches record comments on shot clips, noting things like footwork, balance, and drift, and the AI turns those comments plus the shot data into a shooting evaluation and a practice plan written in the coach&#x27;s own terminology. The player reads feedback in the vocabulary he hears every day in practice, which Mike calls a maximum game changer.</p>
+<p>They are candid about how they choose models. They started with Gemini and now test models through OpenRouter; at the moment an OpenAI model does the job, though Bill expects that may change. Their evaluations are deliberately unformalized: they coach a game, form their own view of what happened, and check whether the model&#x27;s summary matches or surfaces something worth a second look. Cost matters too. They are not using the most expensive frontier model for this, Bill says, because cheaper and faster models do the work just as well. As a side experiment, Bill has had different models predict final scores of games without being fed the game&#x27;s data, as a rough way of tying model quality to real outcomes.</p>
+<p>AI is also allowed to be fun. Bill generated NBA player comparisons for every player on his team: one kid who thought he was Luka Dončić turned out to be Luka Dončić, while another who expected the same answer got Buddy Hield, to general delight. Both coaches return to two larger themes. The AI is an assistant, not a replacement; if Bill overrules its lineup suggestion, he wants a good reason, but the call stays his. And they argue that AI of this kind gets kids off screens, sending players back to the court with a direction to practice, while democratizing expertise that used to require hiring a specialist coach.</p>
+<p>The closing segment belongs to Claire&#x27;s nine-year-old son, Henry, in his first appearance on the show. Henry saves the stats from his own games, asks Claude to analyze them, then turns the analysis into a Gamma presentation with per-player notes on what each teammate does well and what each can learn from the others. He prints it and hands it to his coach before practice, telling him, in his words, &quot;Coach Ray, I made this to help us win.&quot; Bill notes that Henry&#x27;s report drew on one of Hoopsalytics&#x27; own in-depth game-flow reports.</p>
+<p>In a lightning round, Bill describes asking Claude to design a practice drill for a half court and being surprised when it produced full diagrams rather than the ASCII art of earlier attempts, and the two coaches compare prompting styles: Bill is invariably polite to Claude, while Mike treats a wrong scouting report the way he would a player, redirecting it and asking for another evaluation. The platform lives at hoopsalytics.com, with sister offerings for volleyball, soccer, and flag football, and the pair say coaches now use it from Iceland to Australia to a Hawaiian AAU program.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If the real product is expertise encoded into prompts, how defensible is that advantage once rival platforms and the model providers themselves start encoding the same coaching knowledge?</li>
+<li>Their model evaluation rests on a coach&#x27;s own judgment of a game he just coached. At what scale does that stop being a reliable check, and what would a real benchmark for sports analysis models even measure?</li>
+<li>Henry&#x27;s report worked because a nine-year-old did the human work of translating analysis into language his teammates could use. How much of this workflow&#x27;s value depends on that kind of human mediation, and how much survives when nobody does it?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary is grounded on the video&#x27;s full English caption track, fetched through the YouTube player API (Android 21.02.35 client). Both the json3 and srv3 format requests returned srv3 XML, so the srv3 track is the grounding artifact, saved verbatim in the build directory as a transcript of about 8,100 words covering the full 40:58 video. The player-served title, &quot;We built an AI basketball coach with Claude Code&quot;, was identical on the Android client that served it; the episode was listed elsewhere under the title &quot;AI Moneyball: From Stats to an AI Coach with Claude&quot;, which is the variant Simon saw, and the player-served title governs. Speaker names and roles come from the video&#x27;s own description: Bill Dettering and Mike Murphy are the coaches and co-founders of Hoopsalytics, and host Claire Vo&#x27;s son Henry appears as a guest. The captions garble several names and terms, rendering Claude Code as &quot;Cloud Code&quot;, Hoopsalytics in several forms, and Claire as &quot;Flair&quot;; the description&#x27;s spellings govern. Figures such as the 120 box-score data points and the platform&#x27;s reach are the speakers&#x27; own claims, reported as they presented them.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#sourcery-2027-defense-outlook" data-route="article">&larr; Sourcery with Molly O'Shea</a>
+        <a class="to-index" href="2026-12-07.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -572,7 +620,8 @@
       const TITLES = {
       "a16z-innovators-dillma-alex-danco": "The Innovator’s DiLLMa",
       "ycombinator-robotics-hype-vs-reality": "Robotics Hype vs. Reality | YC Paper Club",
-      "sourcery-2027-defense-outlook": "Inside America’s New Arms Race | a16z, Saronic, Planet, Booz Allen, Apex, & more.."
+      "sourcery-2027-defense-outlook": "Inside America’s New Arms Race | a16z, Saronic, Planet, Booz Allen, Apex, & more..",
+      "howiai-ai-moneyball-ai-coach-claude": "We built an AI basketball coach with Claude Code"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
