@@ -1,6 +1,6 @@
 {
- "total": 1099,
- "playable": 1086,
+ "total": 1100,
+ "playable": 1087,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-open-weight-models-enterprise-alex-francoeur.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-open-weight-models-enterprise-alex-francoeur",
    "source_url": "https://www.youtube.com/watch?v=Uk2K5ByZxAA"
+  },
+  {
+   "slug": "xamualexander-quantifying-the-mathocalypse",
+   "title": "Quantifying the Mathocalypse: Just how fast is mathematics getting revolutionized?",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-07",
+   "duration": "6:10",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-quantifying-the-mathocalypse.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#xamualexander-quantifying-the-mathocalypse",
+   "source_url": "https://www.youtube.com/watch?v=KD6BXdhGcIU"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
