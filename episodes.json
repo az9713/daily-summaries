@@ -1,6 +1,6 @@
 {
- "total": 1091,
- "playable": 1078,
+ "total": 1092,
+ "playable": 1079,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-innovators-dillma-alex-danco.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#a16z-innovators-dillma-alex-danco",
    "source_url": "https://www.a16z.news/p/the-innovators-dillma"
+  },
+  {
+   "slug": "ycombinator-robotics-hype-vs-reality",
+   "title": "Robotics Hype vs. Reality | YC Paper Club",
+   "channel": "Y Combinator",
+   "date": "2026-12-07",
+   "duration": "7:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-robotics-hype-vs-reality.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#ycombinator-robotics-hype-vs-reality",
+   "source_url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
