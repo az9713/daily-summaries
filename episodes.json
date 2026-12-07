@@ -1,6 +1,6 @@
 {
- "total": 1097,
- "playable": 1084,
+ "total": 1098,
+ "playable": 1085,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-ai-researchers-primer-charlie-oneill.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#ryanpeterman-ai-researchers-primer-charlie-oneill",
    "source_url": "https://www.youtube.com/watch?v=dyeea15BcH8"
+  },
+  {
+   "slug": "gregisenberg-how-to-go-viral",
+   "title": "How to go viral (without getting lucky)",
+   "channel": "Greg Isenberg",
+   "date": "2026-12-07",
+   "duration": "7:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/gregisenberg-how-to-go-viral.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#gregisenberg-how-to-go-viral",
+   "source_url": "https://www.youtube.com/watch?v=_EoL9DN3Bx8"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
