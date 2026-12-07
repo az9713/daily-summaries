@@ -1,6 +1,6 @@
 {
- "total": 1087,
- "playable": 1074,
+ "total": 1088,
+ "playable": 1075,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/zappable-scott-aaronson-complexity-cryptography-abridged.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#zappable-scott-aaronson-complexity-cryptography-abridged",
    "source_url": "https://www.youtube.com/watch?v=P4FNZNYs4v0"
+  },
+  {
+   "slug": "mts-drone-warfare-jan-havranek",
+   "title": "Why Drone Warfare Won’t Replace Jets or Carriers | Jan Havránek",
+   "channel": "MTS",
+   "date": "2026-12-06",
+   "duration": "4:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-drone-warfare-jan-havranek.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#mts-drone-warfare-jan-havranek",
+   "source_url": "https://www.youtube.com/watch?v=96fXkVPHqXE"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
