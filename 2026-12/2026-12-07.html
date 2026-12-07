@@ -402,13 +402,14 @@
     <header class="masthead">
       <div>
         <p class="date">Monday &middot; December 7, 2026</p>
-        <h1>1 summary, distilled.</h1>
+        <h1>2 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
       <nav aria-label="Summaries">
         <div class="cards">
         <a class="card" href="#a16z-innovators-dillma-alex-danco"><span class="num">01</span><span><span class="card-title">The Innovator’s DiLLMa</span><span class="card-byline">a16z News · Alex Danco</span></span><span class="card-dur">6:05</span><span class="listen-state" data-slug="a16z-innovators-dillma-alex-danco"></span></a>
+        <a class="card" href="#ycombinator-robotics-hype-vs-reality"><span class="num">02</span><span><span class="card-title">Robotics Hype vs. Reality | YC Paper Club</span><span class="card-byline">Y Combinator</span></span><span class="card-dur">7:14</span><span class="listen-state" data-slug="ycombinator-robotics-hype-vs-reality"></span></a>
         </div>
       </nav>
     </section>
@@ -463,6 +464,53 @@
       <nav class="article-nav" aria-label="More summaries">
         <span class="spacer"></span>
         <a class="to-index" href="2026-12-07.html" data-route="index">All summaries</a>
+        <a class="next" href="#ycombinator-robotics-hype-vs-reality" data-route="article">Y Combinator &middot; Robotics Hype vs. Reality | YC Paper Club &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="ycombinator-robotics-hype-vs-reality" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-07.html" data-route="index">&larr; December 7, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Robotics Hype vs. Reality | YC Paper Club &mdash; December 7, 2026 <span class="dur">&middot; 7:14</span></p>
+        <audio controls preload="none" src="../podcasts/ycombinator-robotics-hype-vs-reality.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/ycombinator-robotics-hype-vs-reality.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="ycombinator-robotics-hype-vs-reality" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="ycombinator-robotics-hype-vs-reality"></div>
+        <div class="episode-download"><a href="../podcasts/ycombinator-robotics-hype-vs-reality.mp3" download>Download ycombinator-robotics-hype-vs-reality.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Y Combinator</dd></div>
+        <div><dt>Published</dt><dd>December 7, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=JPt21ArQ8Ec" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Y Combinator &middot; The first YC Paper Club in Cambridge, on robotics hype versus reality</p>
+        <h2>Robotics Hype vs. Reality | YC Paper Club</h2>
+        <div>
+<p>On Y Combinator, &quot;Robotics Hype vs. Reality | YC Paper Club&quot; records the first YC Paper Club held in Cambridge, a session built around a sobering piece of history. About a decade ago, a dozen robotics companies raised hundreds of millions of dollars, and nearly all of them shut down. Robotics is now in another wave of excitement, driven by better hardware, better software, and language models that can already do a subset of robot tasks out of the box. To separate hype from reality this time, the host brought together four speakers from academia and industry.</p>
+<p>Yilun Du, a researcher at Harvard, presented his lab&#x27;s work on building intelligent robot agents through online exploration. The system departs from imitation learning: instead of collecting large demonstration datasets, a coding agent is dropped into a physical environment and writes code from scratch to perceive the world, model it, and act in it, with almost no human engineering and no templates. As it interacts, the agent builds a persistent memory of notes about how the world works and a library of verified skills, and it gradually compiles its own behavior into static programs that no longer need the agent in the loop.</p>
+<p>The results Du reported were striking. The system reaches around 78 percent performance on a variety of hard robotics tasks, well above models trained on those domains, and it works across single-arm, dual-arm, dexterous, mobile, and humanoid robots because the whole action space is code calling generic low-level tools. On one task, opening an air fryer, the system went from 72 minutes of agent-driven trial to an 18-second program. It needs no reward signal and almost no supervision: the agent proposes its own subgoals and judges success from its own knowledge. Its limits, Du said, are cluttered scenes that overload the memory system and dexterous tasks where a tighter bridge between memory and low-level control would help.</p>
+<p>Hanming Ye and Vincent Song, the founders of Waddle Labs and recent Harvard dropouts, gave a year&#x27;s worth of lessons from trying to control robots with LLMs. Their current approach has LLMs act as planners over low-level policies, and they reported strong results on the RoboDojo benchmark, with the robot improvising adaptive strategies in real time. Their talk was mostly about what did not work: agents writing machine learning code to train vision-language-action models, brittle state machines, and multi-agent setups all disappointed in their first year.</p>
+<p>Their sharpest lesson concerned skills. Summarizing experience into reusable skill scripts sounds right, but simple skills saved little reasoning, because a coding agent could just rewrite the code, and complex skills were hard to apply correctly in new environments. Feeding the agent raw context from past rollouts worked better, because the agent can choose at runtime which level of abstraction to reuse. Looking ahead, they argued for systems that move along a curve between general models and fast distilled policies: small policies should know when they are out of distribution and escalate to a larger model, using uncertainty estimates. Their closing claim was that there is nothing inherently special about agents in robotics; agents are simply a good prior over all the field&#x27;s methods, and an orchestrating layer above them.</p>
+<p>Josh Gruenstein, co-founder and CEO of Tutor Intelligence, described the industry side of the problem: robots that are deployed to paying customers have to work. Tutor trains frontier robot foundation models for dexterous manipulation, including a 4 billion parameter vision-language-action model, and its bet is that the best data comes from deploying robots in the real world. Its facility Data Factory 1 runs 100 robots, the largest real-world robot data collection facility in the western hemisphere, he said, staffed remotely by teleoperators who work through a VR recreation of the scene so that network delay does not ruin dexterity.</p>
+<p>Gruenstein explained how Tutor cleans that data: making demonstrations uniformly fast so the model is not confused by different operator speeds, and building large human labeling pipelines that grade rollouts and train reward models. Almost all of the company&#x27;s data, 99.99 percent, is teleoperation. He then described TRACE, a family of techniques in which agents reconstruct a deployed site in simulation from the robot&#x27;s own telemetry, fitting visual and physical parameters such as friction and mass, train policies there with reinforcement learning on large GPU clusters, and deploy the improved policies back to the robot. The point, he said, is that every dollar of GPU spend should come back as robots creating value in the real world, and fleet utilization has risen sharply since agents took over running the facility.</p>
+<p>Nolan Fey, a PhD student at MIT CSAIL working with Pulkit Agrawal, closed with Jogo, his lab&#x27;s project teaching a Unitree G1 humanoid to play soccer. Soccer, he argued, is a way to push sim-to-real reinforcement learning to its limits. Reinforcement learning finds natural behaviors in simulation easily; the challenge is that perception errors and actuation errors keep those behaviors from surviving contact with the real world. Domain randomization alone makes behaviors conservative, and online adaptation can miss physical effects that were never modeled.</p>
+<p>Fey&#x27;s answer is real-to-sim. His team collects a small amount of hardware data, about ten minutes per model, and learns alignment models: a perception model that reproduces the bias and noise of the robot&#x27;s ball detection, and a whole-body actuator network that corrects the simulator&#x27;s dynamics, including the G1&#x27;s coupled ankle motors. Policies fine-tuned in the aligned simulator transferred far better, and the team chained skills together by fine-tuning shooting and passing from states the dribbling policy actually reaches. Fey&#x27;s open problem is marrying real-to-sim with in-context adaptation, since a robot&#x27;s dynamics drift as it runs and heats up.</p>
+<p>Across the four talks, the pattern was consistent. The speakers kept returning to the gap between a demo and a deployment, and to agents and learned models doing the engineering labor around the robot: writing its control code, curating its experience, rebuilding its world in simulation, and correcting the simulator against reality. Whether that is enough to make this robotics wave different from the last one is the question the session leaves hanging.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If coding agents can learn robot tasks by exploration with no demonstrations and no reward signal, what happens to the large teleoperation data factories that companies like Tutor are spending heavily to build?</li>
+<li>Can small, fast robot policies reliably know when they are out of distribution and escalate to a larger model, or will the monitoring problem keep general models in the loop and slow deployed robots down?</li>
+<li>A decade ago nearly every well-funded robotics company shut down. Which of the approaches in this session most changes the economics that killed them, and which is most exposed to the same failure?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary is grounded on the video&#x27;s full English caption track, fetched through the YouTube player API (Android client). Both the json3 and srv3 format requests returned srv3 XML, so the srv3 track is the grounding artifact, saved verbatim in the build directory as a transcript of about 12,100 words covering the full 1:03:51 video. The player-served title, &quot;Robotics Hype vs. Reality | YC Paper Club&quot;, was identical across the Android and iOS player clients and matches the yt-dlp metadata title; there were no title variants. Speaker names and affiliations come from the video&#x27;s own description and chapter list and from the speakers&#x27; introductions: Yilun Du of Harvard, Hanming Ye and Vincent Song of Waddle Labs, Josh Gruenstein of Tutor Intelligence, and Nolan Fey of MIT CSAIL. The captions garble several names, rendering Yilun as &quot;Yilan&quot; and Gruenstein as &quot;Grunstein&quot;; the description&#x27;s spellings govern. The captions also render the name of Du&#x27;s system inconsistently (as RAGs, REX, and Rax), so the summary refers to it descriptively rather than by name. The host is thanked by the first name Anca only; no surname is given in the episode or its description, so none is used. Figures such as the 78 percent task performance, the 100-robot facility, and the 99.99 percent teleoperation share are the speakers&#x27; own claims, reported as they presented them.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#a16z-innovators-dillma-alex-danco" data-route="article">&larr; a16z News</a>
+        <a class="to-index" href="2026-12-07.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -474,7 +522,8 @@
   <script>
     (() => {
       const TITLES = {
-      "a16z-innovators-dillma-alex-danco": "The Innovator’s DiLLMa"
+      "a16z-innovators-dillma-alex-danco": "The Innovator’s DiLLMa",
+      "ycombinator-robotics-hype-vs-reality": "Robotics Hype vs. Reality | YC Paper Club"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
