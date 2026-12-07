@@ -1,6 +1,6 @@
 {
- "total": 1103,
- "playable": 1090,
+ "total": 1104,
+ "playable": 1091,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/interconnects-rsis-human-factors.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#interconnects-rsis-human-factors",
    "source_url": "https://www.interconnects.ai/p/rsis-human-factors"
+  },
+  {
+   "slug": "mts-nsa-post-quantum-switch-low-level",
+   "title": "Why the NSA Wants an Immediate Post-Quantum Switch | Low Level",
+   "channel": "MTS",
+   "date": "2026-12-07",
+   "duration": "5:49",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-nsa-post-quantum-switch-low-level.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-nsa-post-quantum-switch-low-level",
+   "source_url": "https://www.youtube.com/watch?v=YVrGHocZ_Lw"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
