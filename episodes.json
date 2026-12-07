@@ -1,7 +1,19 @@
 {
- "total": 1090,
- "playable": 1077,
+ "total": 1091,
+ "playable": 1078,
  "episodes": [
+  {
+   "slug": "a16z-innovators-dillma-alex-danco",
+   "title": "The Innovator’s DiLLMa",
+   "channel": "a16z News",
+   "date": "2026-12-07",
+   "duration": "6:05",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-innovators-dillma-alex-danco.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#a16z-innovators-dillma-alex-danco",
+   "source_url": "https://www.a16z.news/p/the-innovators-dillma"
+  },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
