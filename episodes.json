@@ -1,6 +1,6 @@
 {
- "total": 1088,
- "playable": 1075,
+ "total": 1089,
+ "playable": 1076,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-drone-warfare-jan-havranek.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#mts-drone-warfare-jan-havranek",
    "source_url": "https://www.youtube.com/watch?v=96fXkVPHqXE"
+  },
+  {
+   "slug": "airevolution-google-broke-math-again",
+   "title": "Google Just Broke Math Again... (40x Bigger Than OpenAI's)",
+   "channel": "AI Revolution",
+   "date": "2026-12-06",
+   "duration": "5:57",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/airevolution-google-broke-math-again.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#airevolution-google-broke-math-again",
+   "source_url": "https://www.youtube.com/watch?v=4wyAFbGtCZ0"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
