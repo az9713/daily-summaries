@@ -1,6 +1,6 @@
 {
- "total": 1089,
- "playable": 1076,
+ "total": 1090,
+ "playable": 1077,
  "episodes": [
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/airevolution-google-broke-math-again.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#airevolution-google-broke-math-again",
    "source_url": "https://www.youtube.com/watch?v=4wyAFbGtCZ0"
+  },
+  {
+   "slug": "xamualexander-hiring-mathematics-post-ai",
+   "title": "Hiring in Mathematics Post-AI: Recommendations by the Association for Human Mathematics",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-06",
+   "duration": "7:26",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-hiring-mathematics-post-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-06.html#xamualexander-hiring-mathematics-post-ai",
+   "source_url": "https://www.youtube.com/watch?v=N4x7WekEjuc"
   },
   {
    "slug": "axios-blackstone-ai-reshape-white-collar-work-2027",
