@@ -1,6 +1,6 @@
 {
- "total": 1096,
- "playable": 1083,
+ "total": 1097,
+ "playable": 1084,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-openai-may-not-survive-jurvetson.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#20vc-openai-may-not-survive-jurvetson",
    "source_url": "https://www.youtube.com/watch?v=PJl4T1vZ-nI"
+  },
+  {
+   "slug": "ryanpeterman-ai-researchers-primer-charlie-oneill",
+   "title": "Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill",
+   "channel": "Ryan Peterman",
+   "date": "2026-12-07",
+   "duration": "9:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-ai-researchers-primer-charlie-oneill.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#ryanpeterman-ai-researchers-primer-charlie-oneill",
+   "source_url": "https://www.youtube.com/watch?v=dyeea15BcH8"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
