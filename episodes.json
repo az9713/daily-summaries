@@ -1,6 +1,6 @@
 {
- "total": 1115,
- "playable": 1102,
+ "total": 1116,
+ "playable": 1103,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/summation-larry-summers-ai-debt-productivity-boom.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#summation-larry-summers-ai-debt-productivity-boom",
    "source_url": "https://www.youtube.com/watch?v=11pG9FgbobA"
+  },
+  {
+   "slug": "harvardscience-terence-tao-six-math-essentials",
+   "title": "Terence Tao, Six Math Essentials",
+   "channel": "Harvard Science Book Talks and Research Lectures",
+   "date": "2026-12-08",
+   "duration": "10:22",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/harvardscience-terence-tao-six-math-essentials.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#harvardscience-terence-tao-six-math-essentials",
+   "source_url": "https://www.youtube.com/watch?v=uJ9DCl6gAgE"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
