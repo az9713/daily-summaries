@@ -1,6 +1,6 @@
 {
- "total": 1107,
- "playable": 1094,
+ "total": 1108,
+ "playable": 1095,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -205,6 +205,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mit-tech-review-openai-chief-scientist-stopping-point.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mit-tech-review-openai-chief-scientist-stopping-point",
    "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
+   "slug": "mts-encryption-break-sooner-sridhar-ramaswamy",
+   "title": "Encryption Could Break Sooner Than We Think | Snowflake CEO",
+   "channel": "MTS",
+   "date": "2026-12-07",
+   "duration": "3:54",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-encryption-break-sooner-sridhar-ramaswamy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-encryption-break-sooner-sridhar-ramaswamy",
+   "source_url": "https://www.youtube.com/watch?v=ehfnj9EqsPc"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
