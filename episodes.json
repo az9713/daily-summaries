@@ -1,6 +1,6 @@
 {
- "total": 1113,
- "playable": 1100,
+ "total": 1114,
+ "playable": 1101,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycrootaccess-ai-helping-homebuilders-build-faster.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#ycrootaccess-ai-helping-homebuilders-build-faster",
    "source_url": "https://www.youtube.com/watch?v=GIVoUb5nvVI"
+  },
+  {
+   "slug": "a16z-jeffrey-katzenberg-fight-to-make-toy-story",
+   "title": "Jeffrey Katzenberg on the Fight to Make Toy Story",
+   "channel": "a16z",
+   "date": "2026-12-08",
+   "duration": "4:20",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-jeffrey-katzenberg-fight-to-make-toy-story.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#a16z-jeffrey-katzenberg-fight-to-make-toy-story",
+   "source_url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
