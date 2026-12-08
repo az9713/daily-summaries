@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Tuesday &middot; December 8, 2026</p>
-        <h1>14 summaries, distilled.</h1>
+        <h1>15 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -422,6 +422,7 @@
         <a class="card" href="#latentspace-who-owns-tool-layer-ai-jan-curn-apify"><span class="num">12</span><span><span class="card-title">⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</span><span class="card-byline">Latent Space</span></span><span class="card-dur">6:15</span><span class="listen-state" data-slug="latentspace-who-owns-tool-layer-ai-jan-curn-apify"></span></a>
         <a class="card" href="#mts-no-single-frontier-model-win-every-task-legora"><span class="num">13</span><span><span class="card-title">Why No Single Frontier Model Can Win Every Task | Legora</span><span class="card-byline">MTS</span></span><span class="card-dur">4:11</span><span class="listen-state" data-slug="mts-no-single-frontier-model-win-every-task-legora"></span></a>
         <a class="card" href="#semidoped-akash-systems-diamonds-cool-gpus"><span class="num">14</span><span><span class="card-title">Why Akash Systems Uses Diamonds to Cool GPUs</span><span class="card-byline">Semi Doped</span></span><span class="card-dur">5:28</span><span class="listen-state" data-slug="semidoped-akash-systems-diamonds-cool-gpus"></span></a>
+        <a class="card" href="#semianalysis-ep046-amazon-sram-chip-fast-tokens"><span class="num">15</span><span><span class="card-title">Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)</span><span class="card-byline">SemiAnalysis</span></span><span class="card-dur">8:15</span><span class="listen-state" data-slug="semianalysis-ep046-amazon-sram-chip-fast-tokens"></span></a>
         </div>
       </nav>
     </section>
@@ -1077,6 +1078,54 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#mts-no-single-frontier-model-win-every-task-legora" data-route="article">&larr; MTS</a>
         <a class="to-index" href="2026-12-08.html" data-route="index">All summaries</a>
+        <a class="next" href="#semianalysis-ep046-amazon-sram-chip-fast-tokens" data-route="article">SemiAnalysis &middot; Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent) &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="semianalysis-ep046-amazon-sram-chip-fast-tokens" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-08.html" data-route="index">&larr; December 8, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent) &mdash; December 8, 2026 <span class="dur">&middot; 8:15</span></p>
+        <audio controls preload="none" src="../podcasts/semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="semianalysis-ep046-amazon-sram-chip-fast-tokens" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="semianalysis-ep046-amazon-sram-chip-fast-tokens"></div>
+        <div class="episode-download"><a href="../podcasts/semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3" download>Download semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>SemiAnalysis</dd></div>
+        <div><dt>Published</dt><dd>December 8, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=D3dB9OAHXSE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">SemiAnalysis · Amazon’s SRAM chip to sell fast tokens</p>
+        <h2>Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)</h2>
+        <div>
+<p>On SemiAnalysis, &quot;Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)&quot; is a conversation between host Jordan Nanos and analysts Myron Xie and Clara Ee about the hardware Amazon unveiled at AWS re:Invent 2026. The headline announcement is Trainium3SR, an SRAM-based chip Amazon built for the decode stage of AI inference, the phase where a model generates tokens one at a time and speed is limited by how fast weights can be read from memory.</p>
+<p>Trainium3SR packs 4 gigabytes of SRAM into each package. That is almost ten times the 500 megabytes on NVIDIA&#x27;s Groq LP30, and the panel stresses that capacity is the point: the more of a model fits in SRAM, the less the model has to be pipelined across chips, and the lower the latency stays. Cerebras holds far more, 44 gigabytes, but only by using an entire wafer for one device. Until now, Amazon paired its Trainium chips, which handled the prefill stage, with Cerebras systems for decode. Trainium3SR gives Amazon its own decode chip, and it runs air-cooled inside racks that largely reuse the Trainium3 design, with eight chips per sled adding up to 32 gigabytes of SRAM per sled.</p>
+<p>The chip itself is a four-die package on a plain substrate, with no need for advanced CoWoS packaging. Much of its silicon area goes to SRAM, and compute is deliberately sacrificed, which the panel says is fine because decode is not compute heavy. Amazon is not alone in chasing this design: NVIDIA bought Groq to get one, Google is exploring an SRAM-based ASIC of its own, and AMD has not moved yet. What sets Amazon apart, in the panel&#x27;s telling, is pragmatism. The new rack reuses Trainium3 head nodes and NeuronLink switch trays, so little has to be requalified, which speeds up deployment.</p>
+<p>Decode on Trainium3SR runs in two ways. It can work in a disaggregated mode beside a Trainium prefill node, much like the way NVIDIA wants customers to pair Rubin with Groq, or it can run a model end to end on its own. Either way the model is pipelined layer by layer across the chips of a sled, and user requests move through the stages as micro-batches. The KV cache, the stored context that grows as a model works, sits in a pool of DDR5 memory attached over CXL, a few terabytes per sled. Cache entries wait in that pool and swap into SRAM when a slot frees up, so the scarce SRAM is never spent holding context for idle requests.</p>
+<p>Networking gets its own tour. Inside the rack, NeuronLink runs over PCIe switches from Astera Labs, and AWS designs each Trainium generation around the switch chip it can get, matching the link counts on the processor to the link counts on the switch. Trainium3 uses PCIe 6, and Trainium4 moves to PCIe 7, doubling the bandwidth per lane to 128 gigabits. Between racks, traffic rides EFA, built on the SRD protocol AWS designed in 2020 to replace InfiniBand with something that tolerates the irregular traffic of a multi-tenant cloud.</p>
+<p>Set against Groq and Cerebras, the panel gives Trainium3SR three edges beyond raw capacity. Its KV cache can spill into DRAM, which Cerebras cannot do at all, while Groq avoids the problem by leaving attention work to a partner GPU in its disaggregated mode. It is far cheaper to deploy than Cerebras, where a one-trillion-parameter model needs about twenty wafers, and Amazon has room to price below NVIDIA&#x27;s margins on Groq. And because it is air-cooled, it can be installed in ordinary existing data centers rather than waiting for liquid cooling build-outs. Its main limitation is that, for now, it only works paired with Trainium.</p>
+<p>The middle of the episode argues about whether fast tokens are worth paying for at all. Nanos opens by admitting he has said on the podcast many times that he does not believe in fast tokens, and notes that SemiAnalysis, a heavy buyer of AI tokens that happily pays for frontier models, does not allow its own analysts to use fast tiers. Xie agrees the premium makes sense only in niches such as quantitative trading, where latency is money. Ee takes the other side: running ten or twenty agents against her models does the work of two or three analysts, and she would gladly pay up. The panel puts numbers on the tiers: standard service runs near 50 tokens per second, fast near 100, ultra fast near 200, while SRAM chips promise 500 to 4,000. Trainium3SR itself is still early, with a few test systems running beside Trainium2; real production is expected in the second quarter of 2027.</p>
+<p>Trainium4, the next training chip, had its headline number revised upward: ten times the compute of Trainium3, up from the six times promised a year earlier. The panel credits AI-assisted design, saying the Annapurna team optimized circuits with Anthropic&#x27;s Opus and gained about 30 percent in energy efficiency. Other targets include roughly five times the memory bandwidth, twice the power efficiency, and twice the scale-up bandwidth. One open detail is memory: the announced 288 gigabytes assumes 12-high HBM4, but Amazon has also been asking suppliers for 8-high HBM4E at 256 gigabytes, which fits its timelines better, so the shipping part may carry less memory than the headline.</p>
+<p>Scale-up is where the episode makes its biggest claim. Trainium4 systems can link 1,152 chips across 16 racks, and the larger configurations run on near-packaged optics, or NPO, rather than the co-packaged optics, or CPO, that NVIDIA favors. The copper version, in racks called Teton Big Max, comes first; the NPO version, Teton Big Max Plus, follows once the optical supply chain ramps, with capacity expected by the end of 2027 and a long qualification process after that. The panel argues CPO is delayed by limited, low-yield capacity at TSMC that NVIDIA will absorb first, while NPO modules can be sourced from a deep bench of suppliers including InnoLight, Eoptolink, and Lumilens. The optical design is unusual: trays carry two chips instead of four to leave room for roughly four optical modules per chip, and a dual-plane network built on very high-radix 576-lane switches ties the planes together into one coherent system.</p>
+<p>Graviton5, Amazon&#x27;s fifth-generation Arm server CPU, gets a cooler reception. Built on TSMC&#x27;s N3 process, it will not match AMD&#x27;s upcoming Venice core for core, and the panel is blunt about that gap. But AMD charges large margins, and Amazon can price Graviton5 cores cheaply enough that cost per core, not peak speed, is the selling point. Meta has announced a large deal to rent Graviton5 cores, which the panel links to workloads like reinforcement learning sandboxes that need many cores more than fast ones.</p>
+<p>The strategic shift underneath everything is that Annapurna, Amazon&#x27;s chip group, is becoming a merchant seller. Amazon&#x27;s CEO has confirmed Trainium3 will be sold to customers outside AWS, and Graviton will follow, which opens the door to Trainium and Graviton neoclouds run by other companies. The episode closes on why the panel thinks Amazon&#x27;s silicon has started beating expectations: relentless cost engineering, down to replacing layers of active switching with passive shuffle boxes that halve the number of switch chips a network needs, and a software gap that AI coding tools have largely closed. Less than a year ago, Jensen Huang argued on another podcast that custom ASICs never show up in the InferenceX benchmark; Trainium3 now does, and in some cases beats Blackwell there.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Will buyers pay a lasting premium for tokens generated at 500 to 4,000 per second once Trainium3SR reaches production in 2027, or does the ultra-fast tier stay a niche for trading firms and a few latency-sensitive workloads?</li>
+<li>Does Trainium4 ship with 288 gigabytes of 12-high HBM4 as announced, or with 256 gigabytes of 8-high HBM4E, and how much does that choice matter against NVIDIA and AMD?</li>
+<li>When Annapurna sells Trainium and Graviton outside AWS, do independent neoclouds actually form around Amazon silicon, and can they raise the financing to build at scale?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary and episode are grounded in the full creator-provided English caption track (en-US) of this video, served by the YouTube player API through the Android client, app version 20.10.38, after the 21.02.35 client returned a sign-in wall. The caption endpoint returned an srv3 XML document for both the json3 and srv3 format requests, so the srv3 file is the grounding artifact. The parsed transcript runs 6,358 words across the full 2,684-second video, and its contents match the published description and chapter list. An auto-generated English ASR track was also available; the creator-provided track was preferred, and its spellings govern. The player-served title is identical to the listing title. Host Jordan Nanos and guests Myron Xie and Clara Ee are identified in the episode description, and Nanos is also addressed by name in the conversation. Ship dates, lane counts, and cost figures in this episode are the speakers&#x27; own estimates, as the episode description itself notes.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#semidoped-akash-systems-diamonds-cool-gpus" data-route="article">&larr; Semi Doped</a>
+        <a class="to-index" href="2026-12-08.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1101,7 +1150,8 @@
       "nyclean-justin-asher-formalize-all-of-mathematics": "Justin Asher - How to Formalize All of Mathematics",
       "latentspace-who-owns-tool-layer-ai-jan-curn-apify": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "mts-no-single-frontier-model-win-every-task-legora": "Why No Single Frontier Model Can Win Every Task | Legora",
-      "semidoped-akash-systems-diamonds-cool-gpus": "Why Akash Systems Uses Diamonds to Cool GPUs"
+      "semidoped-akash-systems-diamonds-cool-gpus": "Why Akash Systems Uses Diamonds to Cool GPUs",
+      "semianalysis-ep046-amazon-sram-chip-fast-tokens": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
