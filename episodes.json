@@ -1,6 +1,6 @@
 {
- "total": 1123,
- "playable": 1110,
+ "total": 1124,
+ "playable": 1111,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -181,6 +181,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#semianalysis-ep046-amazon-sram-chip-fast-tokens",
    "source_url": "https://www.youtube.com/watch?v=D3dB9OAHXSE"
+  },
+  {
+   "slug": "ycombinator-ollama-16-person-team-10-million-developers",
+   "title": "Ollama: How A 16 Person Team Serves 10 Million Developers",
+   "channel": "Y Combinator",
+   "date": "2026-12-08",
+   "duration": "4:54",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-ollama-16-person-team-10-million-developers.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#ycombinator-ollama-16-person-team-10-million-developers",
+   "source_url": "https://www.youtube.com/watch?v=kVrbqGu1NQM"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
