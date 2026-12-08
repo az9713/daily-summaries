@@ -1,6 +1,6 @@
 {
- "total": 1105,
- "playable": 1092,
+ "total": 1106,
+ "playable": 1093,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -181,6 +181,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-steer-recursive-self-improvement-reid-hoffman.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-steer-recursive-self-improvement-reid-hoffman",
    "source_url": "https://www.youtube.com/watch?v=2vRecYqASwY"
+  },
+  {
+   "slug": "latentspace-robot-learn-task-10-videos-parietti",
+   "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+   "channel": "Latent Space",
+   "date": "2026-12-07",
+   "duration": "9:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-robot-learn-task-10-videos-parietti.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#latentspace-robot-learn-task-10-videos-parietti",
+   "source_url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
