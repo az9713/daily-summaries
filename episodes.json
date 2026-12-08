@@ -1,6 +1,6 @@
 {
- "total": 1120,
- "playable": 1107,
+ "total": 1121,
+ "playable": 1108,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-who-owns-tool-layer-ai-jan-curn-apify.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#latentspace-who-owns-tool-layer-ai-jan-curn-apify",
    "source_url": "https://www.youtube.com/watch?v=RgKcyG61-3Y"
+  },
+  {
+   "slug": "mts-no-single-frontier-model-win-every-task-legora",
+   "title": "Why No Single Frontier Model Can Win Every Task | Legora",
+   "channel": "MTS",
+   "date": "2026-12-08",
+   "duration": "4:11",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-no-single-frontier-model-win-every-task-legora.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#mts-no-single-frontier-model-win-every-task-legora",
+   "source_url": "https://www.youtube.com/watch?v=6vQCGPSy8eM"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
