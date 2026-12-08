@@ -1,6 +1,6 @@
 {
- "total": 1111,
- "playable": 1098,
+ "total": 1112,
+ "playable": 1099,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigthinkclips-sean-carroll-einstein-quantum-mechanics.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#bigthinkclips-sean-carroll-einstein-quantum-mechanics",
    "source_url": "https://www.youtube.com/watch?v=tgPtV0SSfV4"
+  },
+  {
+   "slug": "natebjones-7-ai-predictions-for-2027",
+   "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-08",
+   "duration": "7:49",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-7-ai-predictions-for-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#natebjones-7-ai-predictions-for-2027",
+   "source_url": "https://www.youtube.com/watch?v=CbH_hTv5xfc"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
