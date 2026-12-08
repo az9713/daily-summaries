@@ -1,6 +1,6 @@
 {
- "total": 1109,
- "playable": 1096,
+ "total": 1110,
+ "playable": 1097,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-levent-huge-batch-math-breakthroughs.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#xamualexander-levent-huge-batch-math-breakthroughs",
    "source_url": "https://www.youtube.com/watch?v=zmN0YvTKmHs"
+  },
+  {
+   "slug": "siliconvalleygirl-google-head-of-research-two-skills",
+   "title": "Google's Head of Research: AI Makes These 2 Skills Worth More",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-08",
+   "duration": "6:13",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-google-head-of-research-two-skills.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#siliconvalleygirl-google-head-of-research-two-skills",
+   "source_url": "https://www.youtube.com/watch?v=W4TATlqBD0A"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
