@@ -1,6 +1,6 @@
 {
- "total": 1117,
- "playable": 1104,
+ "total": 1118,
+ "playable": 1105,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nmpodcast-quantum-error-correction-victor-albert.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#632nmpodcast-quantum-error-correction-victor-albert",
    "source_url": "https://www.youtube.com/watch?v=IJj2OKLYZNc"
+  },
+  {
+   "slug": "mts-software-engineering-collapsing-into-agents-christine-yen",
+   "title": "Software Engineering Is Collapsing Into Agents | Christine Yen",
+   "channel": "MTS",
+   "date": "2026-12-08",
+   "duration": "3:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-software-engineering-collapsing-into-agents-christine-yen.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#mts-software-engineering-collapsing-into-agents-christine-yen",
+   "source_url": "https://www.youtube.com/watch?v=qUPQXLLbTfc"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
