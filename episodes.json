@@ -1,6 +1,6 @@
 {
- "total": 1104,
- "playable": 1091,
+ "total": 1105,
+ "playable": 1092,
  "episodes": [
   {
    "slug": "a16z-innovators-dillma-alex-danco",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-nsa-post-quantum-switch-low-level.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-nsa-post-quantum-switch-low-level",
    "source_url": "https://www.youtube.com/watch?v=YVrGHocZ_Lw"
+  },
+  {
+   "slug": "mts-steer-recursive-self-improvement-reid-hoffman",
+   "title": "Steer Recursive Self-Improvement, Don’t Pause AI | Reid Hoffman",
+   "channel": "MTS",
+   "date": "2026-12-07",
+   "duration": "7:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-steer-recursive-self-improvement-reid-hoffman.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-07.html#mts-steer-recursive-self-improvement-reid-hoffman",
+   "source_url": "https://www.youtube.com/watch?v=2vRecYqASwY"
   },
   {
    "slug": "lennyspodcast-forward-deployed-engineers",
