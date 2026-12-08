@@ -1,6 +1,6 @@
 {
- "total": 1114,
- "playable": 1101,
+ "total": 1115,
+ "playable": 1102,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-jeffrey-katzenberg-fight-to-make-toy-story.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#a16z-jeffrey-katzenberg-fight-to-make-toy-story",
    "source_url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y"
+  },
+  {
+   "slug": "summation-larry-summers-ai-debt-productivity-boom",
+   "title": "Larry Summers: AI, debt, and the next productivity boom",
+   "channel": "Summation with Auren Hoffman",
+   "date": "2026-12-08",
+   "duration": "10:00",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/summation-larry-summers-ai-debt-productivity-boom.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#summation-larry-summers-ai-debt-productivity-boom",
+   "source_url": "https://www.youtube.com/watch?v=11pG9FgbobA"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
