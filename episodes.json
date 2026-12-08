@@ -1,6 +1,6 @@
 {
- "total": 1110,
- "playable": 1097,
+ "total": 1111,
+ "playable": 1098,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-google-head-of-research-two-skills.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#siliconvalleygirl-google-head-of-research-two-skills",
    "source_url": "https://www.youtube.com/watch?v=W4TATlqBD0A"
+  },
+  {
+   "slug": "bigthinkclips-sean-carroll-einstein-quantum-mechanics",
+   "title": "Sean Carroll: Einstein was right about quantum mechanics after all",
+   "channel": "Big Think Clips",
+   "date": "2026-12-08",
+   "duration": "5:51",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigthinkclips-sean-carroll-einstein-quantum-mechanics.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#bigthinkclips-sean-carroll-einstein-quantum-mechanics",
+   "source_url": "https://www.youtube.com/watch?v=tgPtV0SSfV4"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
