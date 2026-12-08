@@ -1,7 +1,19 @@
 {
- "total": 1108,
- "playable": 1095,
+ "total": 1109,
+ "playable": 1096,
  "episodes": [
+  {
+   "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
+   "title": "Levent announces a HUGE batch of math breakthroughs including ABC conjecture, Extended RH, & more!",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-08",
+   "duration": "5:46",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-levent-huge-batch-math-breakthroughs.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#xamualexander-levent-huge-batch-math-breakthroughs",
+   "source_url": "https://www.youtube.com/watch?v=zmN0YvTKmHs"
+  },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
    "title": "The Innovator’s DiLLMa",
