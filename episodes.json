@@ -1,6 +1,6 @@
 {
- "total": 1121,
- "playable": 1108,
+ "total": 1122,
+ "playable": 1109,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-no-single-frontier-model-win-every-task-legora.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#mts-no-single-frontier-model-win-every-task-legora",
    "source_url": "https://www.youtube.com/watch?v=6vQCGPSy8eM"
+  },
+  {
+   "slug": "semidoped-akash-systems-diamonds-cool-gpus",
+   "title": "Why Akash Systems Uses Diamonds to Cool GPUs",
+   "channel": "Semi Doped",
+   "date": "2026-12-08",
+   "duration": "5:28",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semidoped-akash-systems-diamonds-cool-gpus.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#semidoped-akash-systems-diamonds-cool-gpus",
+   "source_url": "https://www.youtube.com/watch?v=ikyeKKU0AGo"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
