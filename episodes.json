@@ -1,6 +1,6 @@
 {
- "total": 1116,
- "playable": 1103,
+ "total": 1117,
+ "playable": 1104,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/harvardscience-terence-tao-six-math-essentials.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#harvardscience-terence-tao-six-math-essentials",
    "source_url": "https://www.youtube.com/watch?v=uJ9DCl6gAgE"
+  },
+  {
+   "slug": "632nmpodcast-quantum-error-correction-victor-albert",
+   "title": "Quantum Error Correction in the AI Era | Victor Albert on the Error Correction Zoo",
+   "channel": "632nm",
+   "date": "2026-12-08",
+   "duration": "8:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nmpodcast-quantum-error-correction-victor-albert.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#632nmpodcast-quantum-error-correction-victor-albert",
+   "source_url": "https://www.youtube.com/watch?v=IJj2OKLYZNc"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
