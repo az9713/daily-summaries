@@ -1,6 +1,6 @@
 {
- "total": 1122,
- "playable": 1109,
+ "total": 1123,
+ "playable": 1110,
  "episodes": [
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semidoped-akash-systems-diamonds-cool-gpus.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#semidoped-akash-systems-diamonds-cool-gpus",
    "source_url": "https://www.youtube.com/watch?v=ikyeKKU0AGo"
+  },
+  {
+   "slug": "semianalysis-ep046-amazon-sram-chip-fast-tokens",
+   "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
+   "channel": "SemiAnalysis",
+   "date": "2026-12-08",
+   "duration": "8:15",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semianalysis-ep046-amazon-sram-chip-fast-tokens.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-08.html#semianalysis-ep046-amazon-sram-chip-fast-tokens",
+   "source_url": "https://www.youtube.com/watch?v=D3dB9OAHXSE"
   },
   {
    "slug": "a16z-innovators-dillma-alex-danco",
