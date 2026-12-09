@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Wednesday &middot; December 9, 2026</p>
-        <h1>2 summaries, distilled.</h1>
+        <h1>3 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -410,6 +410,7 @@
         <div class="cards">
         <a class="card" href="#mts-ai-math-breakthroughs-theoretical-physics-factory"><span class="num">01</span><span><span class="card-title">Why AI Math Breakthroughs Haven’t Hit Theoretical Physics | Factory</span><span class="card-byline">MTS · Matan Grinberg</span></span><span class="card-dur">4:39</span><span class="listen-state" data-slug="mts-ai-math-breakthroughs-theoretical-physics-factory"></span></a>
         <a class="card" href="#zenvanriel-4-levels-to-reach-senior-engineer"><span class="num">02</span><span><span class="card-title">How I&#x27;d Reach Senior Engineer If I Started Over</span><span class="card-byline">Zen van Riel</span></span><span class="card-dur">6:11</span><span class="listen-state" data-slug="zenvanriel-4-levels-to-reach-senior-engineer"></span></a>
+        <a class="card" href="#howiai-startup-90-percent-claude-adoption-cost"><span class="num">03</span><span><span class="card-title">This startup hit 90% Claude adoption. Here’s what it really cost.</span><span class="card-byline">How I AI · Nick Mayhew</span></span><span class="card-dur">7:39</span><span class="listen-state" data-slug="howiai-startup-90-percent-claude-adoption-cost"></span></a>
         </div>
       </nav>
     </section>
@@ -504,6 +505,51 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#mts-ai-math-breakthroughs-theoretical-physics-factory" data-route="article">&larr; MTS</a>
         <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
+        <a class="next" href="#howiai-startup-90-percent-claude-adoption-cost" data-route="article">How I AI &middot; This startup hit 90% Claude adoption. Here’s what it really cost. &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="howiai-startup-90-percent-claude-adoption-cost" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-09.html" data-route="index">&larr; December 9, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">This startup hit 90% Claude adoption. Here’s what it really cost. &mdash; December 9, 2026 <span class="dur">&middot; 7:39</span></p>
+        <audio controls preload="none" src="../podcasts/howiai-startup-90-percent-claude-adoption-cost.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/howiai-startup-90-percent-claude-adoption-cost.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="howiai-startup-90-percent-claude-adoption-cost" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="howiai-startup-90-percent-claude-adoption-cost"></div>
+        <div class="episode-download"><a href="../podcasts/howiai-startup-90-percent-claude-adoption-cost.mp3" download>Download howiai-startup-90-percent-claude-adoption-cost.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>How I AI</dd></div>
+        <div><dt>Published</dt><dd>December 9, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=keqwPfcIDgU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">How I AI · How Metaview measured and drove Claude adoption to 90 percent, and what it cost</p>
+        <h2>This startup hit 90% Claude adoption. Here’s what it really cost.</h2>
+        <div>
+<p>On How I AI, &quot;This startup hit 90% Claude adoption. Here’s what it really cost.&quot; follows Nick Mayhew, the chief technology officer of Metaview, as he shows host Claire Vo how the company went from under 20 percent AI adoption at the start of 2026 to 88 percent of employees using at least one AI tool in a single week. The route there was not a mandate from the top. Metaview&#x27;s operations team and its head of finance used Claude Code to rebuild the company&#x27;s data plumbing so usage could be measured person by person and tool by tool, and the company built its own internal coding agent, Rook, inside Slack.</p>
+<p>The starting problem was a spreadsheet. When Mayhew joined Metaview about two years ago, all internal tracking lived in one master spreadsheet that only one person really understood, full of SQL and patches nobody else dared touch. The fix was to move the data out of spreadsheets and into a database, pulling in sources such as Salesforce, Claude, and ChatGPT, and to wrap that database in an MCP so anyone can ask questions in plain English. The striking part is who built it. The migration was done almost entirely by non-engineers, the ops team and the head of finance, using Claude Code, with engineers consulting and setting guardrails rather than writing the thing themselves.</p>
+<p>Mayhew&#x27;s argument is that spreadsheet veterans already think like data engineers. They understand clean data and a single source of truth, just in different vocabulary, and a model like Opus can act as the translator that turns that expertise into working code. The example he keeps returning to is Taylor, the head of finance hired about four months ago, who pushed for the database approach and now ships pull requests himself. There were guardrails and there was bad SQL along the way, Mayhew admits, but the company&#x27;s philosophy is to build a playground, let people explore, and have engineers design the system so that anyone can succeed in it.</p>
+<p>The payoff is visibility. In a live demo, Mayhew asks the analytics connector for AI adoption by team and by tool, and it answers that 88 percent of Metaview used at least one AI tool in the last week, with engineering at 93 percent and heavy use across SDRs, operations, talent, and sales. The data comes from Anthropic&#x27;s usage APIs, broken down by surface, so the company can see who is using Claude Chat, who is using Claude Code, and who is using Cowork, and finance can see spend per person and per task. Because the data sits behind a conversational connector rather than a static dashboard, he can immediately ask follow-ups, such as which SDRs, mostly in the UK, are using a coding tool, and then go and learn from them.</p>
+<p>A week-by-week dashboard tells the adoption story over time. Claude Chat carried the company to roughly half the workforce by April and May, and then came a sharp inflection in October and November, which both speakers attribute to the arrival of Opus 5.5. Vo&#x27;s gloss is that adoption can be driven aggressively if a company puts focused effort on it, and that per-person leaderboards are not really about the spend. They are a way to start conversations with people who are getting leverage from the tools, and with people who have not figured out how to put compute to work yet.</p>
+<p>Then there is Rook, Metaview&#x27;s internal Slack coding agent, built by one of its engineers and launched in January. It has logged over 3,500 sessions and 1,600 merged pull requests, and Mayhew jokes that he texts it more than he texts his girlfriend. Because Rook lives in Slack and runs in the cloud, work continues when a laptop closes, which he credits for its near-total adoption. It has also drifted beyond code into producing PDFs and answering analytics questions. Building it, rather than buying an off-the-shelf agent, taught Metaview how to build agents well, and that matters commercially, because agents for recruiters are the company&#x27;s actual product.</p>
+<p>The bill, though, is real. Mayhew highlights a day in November when he accidentally spent 6,000 dollars on LLMs, and both speakers agree the frontier phase is expensive. His prediction is that 2027 becomes the year of agent cost optimization: routing requests to cheaper models, with Kimi and DeepSeek closing in on the frontier, instead of defaulting everything to the most expensive model. Vo notes that some teams discover 40 to 50 percent of their spend going to a top-tier model for work like CSS and email. The pattern they both cite, from Coinbase and Bending Spoons, is a curve: drive adoption and spend up first, then optimize the spend down while adoption keeps rising. Mayhew insists you cannot skip the frontier phase and jump straight to the optimized version.</p>
+<p>The conversation closes on a quieter note. Mayhew uses AI to write more, pairing with Opus on blog posts instead of facing a blank page, and to buy and print piano sheet music, which gets him playing more piano. His theory is that the tools earn their keep by removing small frictions, so time goes to the activity rather than the errand. Asked what he does when Claude will not cooperate, he admits he swears at it, prolifically, and that Rook reports his swearing to the engineer who built it, who texts to ask whether he is okay.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>When Metaview starts routing work to cheaper models in 2027, how much of the quality that powered the adoption jump survives, and who inside a company should get to decide which models each person may use?</li>
+<li>Can a company without data-savvy ops and finance veterans copy this playbook, or does it depend on spreadsheet people who already think in single sources of truth?</li>
+<li>Does per-person adoption tracking stay a coaching tool once finance starts asking what each person&#x27;s token spend is worth, or does measurement curdle into surveillance?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary is grounded in the full auto-generated English caption track of the YouTube video, fetched through the YouTube player API with the Android client, version 21.02.35. The json3 request returned an srv3 XML document, so the srv3 file is the grounding artifact, with 7,152 words spanning the full 38 minutes 44 seconds. The player-served title governs: &quot;This startup hit 90% Claude adoption. Here’s what it really cost.&quot; The commissioning screenshot showed an earlier title beginning &quot;Who&#x27;s actually using AI at work? Ask Clau&quot;, cut off on screen, which the channel appears to have replaced within the video&#x27;s first hour; the channel uploads playlist carried the same title as the player. The auto captions render several names loosely, including Claude as &quot;clawed&quot;, Metaview in places as &quot;Medavview&quot;, Opus 5.5 as &quot;Opus 55&quot;, and Kimi as &quot;Kimmy&quot;; published spellings from the episode title and description govern throughout. Host Claire Vo and guest Nick Mayhew, chief technology officer of Metaview, are identified from the episode description and the spoken introduction. Figures such as the 88 percent adoption rate, the 3,500 Rook sessions, and the 6,000 dollar day are Metaview&#x27;s own numbers as presented in the episode.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#zenvanriel-4-levels-to-reach-senior-engineer" data-route="article">&larr; Zen van Riel</a>
+        <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -516,7 +562,8 @@
     (() => {
       const TITLES = {
       "mts-ai-math-breakthroughs-theoretical-physics-factory": "Why AI Math Breakthroughs Haven’t Hit Theoretical Physics | Factory",
-      "zenvanriel-4-levels-to-reach-senior-engineer": "How I'd Reach Senior Engineer If I Started Over"
+      "zenvanriel-4-levels-to-reach-senior-engineer": "How I'd Reach Senior Engineer If I Started Over",
+      "howiai-startup-90-percent-claude-adoption-cost": "This startup hit 90% Claude adoption. Here’s what it really cost."
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
