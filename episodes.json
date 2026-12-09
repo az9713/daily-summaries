@@ -1,6 +1,6 @@
 {
- "total": 1128,
- "playable": 1115,
+ "total": 1129,
+ "playable": 1116,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-ai-math-breakthroughs-theoretical-physics-factory.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#mts-ai-math-breakthroughs-theoretical-physics-factory",
    "source_url": "https://www.youtube.com/watch?v=2TPeSyaVC3o"
+  },
+  {
+   "slug": "zenvanriel-4-levels-to-reach-senior-engineer",
+   "title": "How I'd Reach Senior Engineer If I Started Over",
+   "channel": "Zen van Riel",
+   "date": "2026-12-09",
+   "duration": "6:11",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/zenvanriel-4-levels-to-reach-senior-engineer.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#zenvanriel-4-levels-to-reach-senior-engineer",
+   "source_url": "https://www.youtube.com/watch?v=Nq9hPVuRWvY"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
