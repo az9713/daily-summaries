@@ -1,6 +1,6 @@
 {
- "total": 1139,
- "playable": 1126,
+ "total": 1140,
+ "playable": 1127,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/speedrun-turn-first-user-into-team.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#speedrun-turn-first-user-into-team",
    "source_url": "https://speedrun.substack.com/p/how-to-turn-your-first-user-into-a-team"
+  },
+  {
+   "slug": "pragmaticengineer-bare-metal-cloud-railway",
+   "title": "Building a bare-metal cloud provider with 48 people: Railway",
+   "channel": "The Pragmatic Engineer",
+   "date": "2026-12-09",
+   "duration": "7:43",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-bare-metal-cloud-railway.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#pragmaticengineer-bare-metal-cloud-railway",
+   "source_url": "https://www.youtube.com/watch?v=S6r0rjsbcGg"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
