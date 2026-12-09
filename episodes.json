@@ -1,6 +1,6 @@
 {
- "total": 1140,
- "playable": 1127,
+ "total": 1141,
+ "playable": 1128,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-bare-metal-cloud-railway.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#pragmaticengineer-bare-metal-cloud-railway",
    "source_url": "https://www.youtube.com/watch?v=S6r0rjsbcGg"
+  },
+  {
+   "slug": "bigtechnology-aws-ceo-open-source-ai-debate",
+   "title": "AWS CEO: Open-Source AI Debate, Competing With Nvidia, AI Boom's Sustainability",
+   "channel": "Alex Kantrowitz",
+   "date": "2026-12-09",
+   "duration": "8:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigtechnology-aws-ceo-open-source-ai-debate.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#bigtechnology-aws-ceo-open-source-ai-debate",
+   "source_url": "https://www.youtube.com/watch?v=k9XDB2aTPvU"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
