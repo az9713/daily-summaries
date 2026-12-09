@@ -1,6 +1,6 @@
 {
- "total": 1138,
- "playable": 1125,
+ "total": 1139,
+ "playable": 1126,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16znews-whose-revenue-tokens-credits-recognition.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#a16znews-whose-revenue-tokens-credits-recognition",
    "source_url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits"
+  },
+  {
+   "slug": "speedrun-turn-first-user-into-team",
+   "title": "How to turn your first user into a team",
+   "channel": "speedrun",
+   "date": "2026-12-09",
+   "duration": "5:19",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/speedrun-turn-first-user-into-team.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#speedrun-turn-first-user-into-team",
+   "source_url": "https://speedrun.substack.com/p/how-to-turn-your-first-user-into-a-team"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
