@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Wednesday &middot; December 9, 2026</p>
-        <h1>12 summaries, distilled.</h1>
+        <h1>13 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -420,6 +420,7 @@
         <a class="card" href="#a16z-spacex-playbook-american-manufacturing"><span class="num">10</span><span><span class="card-title">How Amca Is Bringing the SpaceX Playbook to American Manufacturing</span><span class="card-byline">a16z · Elena Burger, Connor Love, Jai Malik</span></span><span class="card-dur">7:56</span><span class="listen-state" data-slug="a16z-spacex-playbook-american-manufacturing"></span></a>
         <a class="card" href="#a16znews-whose-revenue-tokens-credits-recognition"><span class="num">11</span><span><span class="card-title">Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI</span><span class="card-byline">a16z News · Ivan Makarov, David Borecky</span></span><span class="card-dur">9:21</span><span class="listen-state" data-slug="a16znews-whose-revenue-tokens-credits-recognition"></span></a>
         <a class="card" href="#speedrun-turn-first-user-into-team"><span class="num">12</span><span><span class="card-title">How to turn your first user into a team</span><span class="card-byline">speedrun · Fareed Mosavat</span></span><span class="card-dur">5:19</span><span class="listen-state" data-slug="speedrun-turn-first-user-into-team"></span></a>
+        <a class="card" href="#pragmaticengineer-bare-metal-cloud-railway"><span class="num">13</span><span><span class="card-title">Building a bare-metal cloud provider with 48 people: Railway</span><span class="card-byline">The Pragmatic Engineer · Jake Cooper</span></span><span class="card-dur">7:43</span><span class="listen-state" data-slug="pragmaticengineer-bare-metal-cloud-railway"></span></a>
         </div>
       </nav>
     </section>
@@ -983,6 +984,54 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#a16znews-whose-revenue-tokens-credits-recognition" data-route="article">&larr; a16z News</a>
         <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
+        <a class="next" href="#pragmaticengineer-bare-metal-cloud-railway" data-route="article">The Pragmatic Engineer &middot; Building a bare-metal cloud provider with 48 people: Railway &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="pragmaticengineer-bare-metal-cloud-railway" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-09.html" data-route="index">&larr; December 9, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Building a bare-metal cloud provider with 48 people: Railway &mdash; December 9, 2026 <span class="dur">&middot; 7:43</span></p>
+        <audio controls preload="none" src="../podcasts/pragmaticengineer-bare-metal-cloud-railway.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/pragmaticengineer-bare-metal-cloud-railway.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="pragmaticengineer-bare-metal-cloud-railway" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="pragmaticengineer-bare-metal-cloud-railway"></div>
+        <div class="episode-download"><a href="../podcasts/pragmaticengineer-bare-metal-cloud-railway.mp3" download>Download pragmaticengineer-bare-metal-cloud-railway.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>The Pragmatic Engineer</dd></div>
+        <div><dt>Published</dt><dd>December 9, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=S6r0rjsbcGg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">The Pragmatic Engineer · Jake Cooper on building Railway as a bare-metal cloud provider</p>
+        <h2>Building a bare-metal cloud provider with 48 people: Railway</h2>
+        <div>
+<p>On The Pragmatic Engineer, &quot;Building a bare-metal cloud provider with 48 people: Railway&quot; is a conversation with Jake Cooper, the founder and chief executive of Railway, hosted by Gergely Orosz. Railway, founded in 2020, is a cloud provider that designs its own server racks and runs its own data centers instead of building on top of the big public clouds, and it does this, Cooper says, with a team of 48 people.</p>
+<p>The scale he describes is not small. Railway serves about 5 million users and roughly 20 million services, handles around 250 million deploys a month and some 350 billion requests a month on its own edge network, and manages more than a trillion logs for its users. Orosz cites more than 100 million dollars in revenue, and Cooper says the company runs about eight data centers, including sites in US West, US East and Ashburn, plus Amsterdam and Singapore, fronted by edge points of presence around the world that can absorb denial of service floods of 30 million requests per second.</p>
+<p>Cooper&#x27;s path ran through console modding forums, Wolfram Research and Bloomberg, and then Uber, where he worked on the Jump bikes and scooters business and used Cadence, the workflow engine that later became Temporal. Railway began as a reaction against provisioning friction: the promise was a Postgres or Redis instance in about five seconds, and one consistent slice of production that stays in sync, instead of development, staging and production environments that drift apart and have to be reconciled in the engineer&#x27;s head.</p>
+<p>The technical core is the orchestrator, the system that seats and reseats workloads on the bare metal fleet. It solves a large optimization problem: how much compute and memory a workload needs, which server can hold it, and which legal constraints, such as data residency rules, apply. It began on Temporal, which gave Railway a reliable way to model state and avoid running two copies of the same database, and it has since been rebuilt on Railway&#x27;s own machinery and sharded across regions. Cooper says the point of owning it is movement: when a workload outgrows its machine or a server dies, Railway live migrates the workload, network, compute and storage together, instead of forcing a redeploy, and that freedom lets the company pack machines much more tightly.</p>
+<p>The move to bare metal was driven by frustration. Google Cloud outages a few years ago, with no useful status information while Railway&#x27;s own customers were hurting, convinced Cooper that Railway had to control its own destiny and be able to tell customers what was actually happening. His board, he says, thought the idea sounded psychotic: Uber had needed hundreds of people just to run its metal. But the napkin math worked. The big clouds, he argues, earn their fattest margins on storage and networking rather than raw compute, and Railway&#x27;s first calculations showed the hardware paying for itself in about two and a half months. That payback period has stretched to about eight months as hardware prices have risen, but he says the machines can then run four to six years, moving to batch work as they age, and that Railway runs gross margins of about 60 percent on metal. The company designs its own racks for dual or triple redundancy, and when an engineer challenged him to pull a cable out of a rack carrying production traffic, everything kept running.</p>
+<p>Running the fleet takes almost nobody on site. Railway has built tooling that treats a new data center almost like something you print: an internal tool pulls the bill of materials from suppliers such as Supermicro, prices a build (one example came to about 18 million dollars), and generates both the orders and the cabling matrices. Interconnects of 100 to 400 gigabits link Railway&#x27;s metal to its virtual networks on Google Cloud and AWS in the same metros, and the company still rents cloud capacity when demand outruns the hardware it can buy. Buying that hardware has become its own problem: Cooper describes a quarterly cycle in which the order comes back 20 to 30 percent more expensive than expected because CPUs are in shortage, and he asks to buy more anyway.</p>
+<p>Growth, lately, has come from AI. At the start of the year, Cooper says, under 5 percent of users arrived through AI native routes such as MCP; now it is about 70 percent, with people deploying through tools like Claude and Cursor. He says this was partly engineered: Railway made its support forums fully public, more like Stack Overflow than a ticket system, so hundreds of thousands of solved problems sit in the open where models ingest them, which keeps Railway close to queries like how to fix a broken Postgres instance. Transparency is a deliberate posture: the company posts openly during its own outages rather than, as he puts it, gaslighting customers.</p>
+<p>The engineering culture is built for autonomy. Railway builds with its own cloud agents product, running agents in the VM level sandboxes it has operated since 2021, on top of a custom filesystem that versions storage in blocks and packs. AI spending has no cap, and Cooper&#x27;s view is that writing code by hand is now the mistake: the differentiated skills are taste, structure and agency, because software development can be compressed into a 200 line skill file while software engineering remains the art of trade offs. A well structured codebase, he argues, is what stops agents from producing garbage. He also insists engineers should almost never work weekends, that weekend work signals bad planning, and that managing personal energy matters more than hours.</p>
+<p>Onboarding is a six week arc designed to produce that autonomy. New hires get a handful of straightforward tasks in the first two weeks, then two open ended problems with multiple defensible solutions in weeks three and four, then time on call, and by the final weeks they are asked what they think the company needs. The plan is rebuilt around the person: one hire who wanted to own the edge network was laddered up to rebuilding its control plane.</p>
+<p>The hardest test of the transparency posture was the October security incident. Attackers, Cooper says, are now using safeguard stripped open models at very high speed to hunt for customers&#x27; AI provider keys, which they want for distillation attacks, and Railway first noticed elevated latency on an internal service. Railway responded with a broad disclosure, told all customers to rotate their keys, and paused builds while it did so, which meant customers who rotated credentials could not immediately redeploy. Enterprise customers were restored first, then Pro users, then hobby users, over a matter of hours. His defense doctrine is to fight fire with fire: run frontier and even safeguard stripped models continuously against your own codebase, and treat fast, broad disclosure as the responsible default.</p>
+<p>His closing advice to engineers is to keep the pre AI fundamentals, crisp documents and sound trade offs, because code is now free and code is a liability. The engineers who steer many agents in parallel, he says, are not 10 times as effective but more like 10,000 times. His book recommendation is Getting to Yes, on negotiation, a skill he says leadership constantly demands.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Railway&#x27;s economics rest on hardware payback periods that have already stretched from about two and a half months to about eight as CPU prices rose: at what price point does owning metal stop beating renting cloud?</li>
+<li>Cooper argues a 48 person team can run a cloud because the engineers are exceptionally autonomous: can that model survive the hiring growth he says is now under way?</li>
+<li>If attackers are using safeguard stripped models to hunt API keys at machine speed, can broad disclosure and key rotation stay ahead of them, or does the defense have to change in kind?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary is grounded in the full caption transcript of the video, fetched through the YouTube player API via the Android client (app version 21.02.35); the English auto-generated track was retrieved in both json3 and srv3 form, and the srv3 document was parsed into the working transcript. The transcript runs 23,842 words and spans 0.0 to 5,922.0 seconds of the 5,923-second video, matching the chapter list in the video description. The player-served title, &quot;Building a bare-metal cloud provider with 48 people: Railway&quot;, matches the title on the channel uploads listing and the start of the title shown when the video was commissioned. The served channel name is &quot;The Pragmatic Engineer&quot;. The guest, Jake Cooper, founder and chief executive of Railway, is identified by the episode description and by the host&#x27;s spoken introduction; the host is Gergely Orosz, the host of The Pragmatic Engineer, who speaks throughout and refers to his own time at Uber. The captions are auto-generated, and published spellings govern where they differ: the captions render the sponsor turbopuffer as &quot;Turbo Buffer&quot;, and Postgres appears in the captions in phonetic forms such as &quot;post rest&quot;. All figures for users, deploys, requests, revenue, margins and payback periods are Cooper&#x27;s or Orosz&#x27;s own statements in the conversation, reported here as their framing rather than independently verified.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#speedrun-turn-first-user-into-team" data-route="article">&larr; speedrun</a>
+        <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -1005,7 +1054,8 @@
       "ycrootaccess-formal-security-layer-ai-agents": "Formal: Building The Security Layer For AI Agents",
       "a16z-spacex-playbook-american-manufacturing": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
       "a16znews-whose-revenue-tokens-credits-recognition": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
-      "speedrun-turn-first-user-into-team": "How to turn your first user into a team"
+      "speedrun-turn-first-user-into-team": "How to turn your first user into a team",
+      "pragmaticengineer-bare-metal-cloud-railway": "Building a bare-metal cloud provider with 48 people: Railway"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
