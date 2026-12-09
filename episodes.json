@@ -1,6 +1,6 @@
 {
- "total": 1131,
- "playable": 1118,
+ "total": 1132,
+ "playable": 1119,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cowenconvos-kevin-roose-ai-lab-rivalries-doomers.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#cowenconvos-kevin-roose-ai-lab-rivalries-doomers",
    "source_url": "https://www.youtube.com/watch?v=yXDQ3dKVqxc"
+  },
+  {
+   "slug": "theo-addicted-to-neon",
+   "title": "I think I'm addicted to Neon",
+   "channel": "Theo - t3.gg",
+   "date": "2026-12-09",
+   "duration": "5:07",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theo-addicted-to-neon.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#theo-addicted-to-neon",
+   "source_url": "https://www.youtube.com/watch?v=fpjDwg-1ATA"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
