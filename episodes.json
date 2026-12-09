@@ -1,6 +1,6 @@
 {
- "total": 1130,
- "playable": 1117,
+ "total": 1131,
+ "playable": 1118,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/howiai-startup-90-percent-claude-adoption-cost.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#howiai-startup-90-percent-claude-adoption-cost",
    "source_url": "https://www.youtube.com/watch?v=keqwPfcIDgU"
+  },
+  {
+   "slug": "cowenconvos-kevin-roose-ai-lab-rivalries-doomers",
+   "title": "Kevin Roose on AI Lab Rivalries, the Doomers, and the Future of Work",
+   "channel": "Conversations with Tyler",
+   "date": "2026-12-09",
+   "duration": "9:54",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cowenconvos-kevin-roose-ai-lab-rivalries-doomers.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#cowenconvos-kevin-roose-ai-lab-rivalries-doomers",
+   "source_url": "https://www.youtube.com/watch?v=yXDQ3dKVqxc"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
