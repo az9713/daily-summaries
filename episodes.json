@@ -1,6 +1,6 @@
 {
- "total": 1136,
- "playable": 1123,
+ "total": 1137,
+ "playable": 1124,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycrootaccess-formal-security-layer-ai-agents.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#ycrootaccess-formal-security-layer-ai-agents",
    "source_url": "https://www.youtube.com/watch?v=wdxQsiol1Os"
+  },
+  {
+   "slug": "a16z-spacex-playbook-american-manufacturing",
+   "title": "How Amca Is Bringing the SpaceX Playbook to American Manufacturing",
+   "channel": "a16z",
+   "date": "2026-12-09",
+   "duration": "7:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-spacex-playbook-american-manufacturing.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#a16z-spacex-playbook-american-manufacturing",
+   "source_url": "https://www.youtube.com/watch?v=Hctv7c0tqoc"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
