@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Wednesday &middot; December 9, 2026</p>
-        <h1>8 summaries, distilled.</h1>
+        <h1>9 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -416,6 +416,7 @@
         <a class="card" href="#goldmansachs-scale-matters-uncertain-economy-allison-nathan"><span class="num">06</span><span><span class="card-title">Why Scale Matters More in an Uncertain Economy</span><span class="card-byline">Goldman Sachs · Allison Nathan, George Lee, Tim Ingrassia</span></span><span class="card-dur">6:02</span><span class="listen-state" data-slug="goldmansachs-scale-matters-uncertain-economy-allison-nathan"></span></a>
         <a class="card" href="#davidsenra-problem-solver-elon-musk-jay-z-tom-brady-alex-spiro"><span class="num">07</span><span><span class="card-title">The Problem Solver for Elon Musk, Jay-Z &amp; Tom Brady | Alex Spiro</span><span class="card-byline">David Senra · Alex Spiro</span></span><span class="card-dur">7:04</span><span class="listen-state" data-slug="davidsenra-problem-solver-elon-musk-jay-z-tom-brady-alex-spiro"></span></a>
         <a class="card" href="#sourcery-exa-hits-7b-series-d-will-bryk"><span class="num">08</span><span><span class="card-title">Exa Hits $7B on $500M Series D</span><span class="card-byline">Sourcery with Molly O'Shea · Will Bryk</span></span><span class="card-dur">8:38</span><span class="listen-state" data-slug="sourcery-exa-hits-7b-series-d-will-bryk"></span></a>
+        <a class="card" href="#ycrootaccess-formal-security-layer-ai-agents"><span class="num">09</span><span><span class="card-title">Formal: Building The Security Layer For AI Agents</span><span class="card-byline">YC Root Access · Mokhtar Bacha</span></span><span class="card-dur">7:44</span><span class="listen-state" data-slug="ycrootaccess-formal-security-layer-ai-agents"></span></a>
         </div>
       </nav>
     </section>
@@ -791,6 +792,52 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#davidsenra-problem-solver-elon-musk-jay-z-tom-brady-alex-spiro" data-route="article">&larr; David Senra</a>
         <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
+        <a class="next" href="#ycrootaccess-formal-security-layer-ai-agents" data-route="article">YC Root Access &middot; Formal: Building The Security Layer For AI Agents &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="ycrootaccess-formal-security-layer-ai-agents" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-09.html" data-route="index">&larr; December 9, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Formal: Building The Security Layer For AI Agents &mdash; December 9, 2026 <span class="dur">&middot; 7:44</span></p>
+        <audio controls preload="none" src="../podcasts/ycrootaccess-formal-security-layer-ai-agents.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/ycrootaccess-formal-security-layer-ai-agents.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="ycrootaccess-formal-security-layer-ai-agents" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="ycrootaccess-formal-security-layer-ai-agents"></div>
+        <div class="episode-download"><a href="../podcasts/ycrootaccess-formal-security-layer-ai-agents.mp3" download>Download ycrootaccess-formal-security-layer-ai-agents.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>YC Root Access</dd></div>
+        <div><dt>Published</dt><dd>December 9, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=wdxQsiol1Os" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">YC Root Access · Mokhtar Bacha on Formal, the network-layer security platform for AI agents</p>
+        <h2>Formal: Building The Security Layer For AI Agents</h2>
+        <div>
+<p>On YC Root Access, &quot;Formal: Building The Security Layer For AI Agents&quot; is a Founder Firesides conversation between host Garry Tan and Mokhtar Bacha, the solo founder of Formal, a San Francisco cybersecurity company from Y Combinator&#x27;s Summer 2020 batch. Formal enforces least privilege, the principle that a system or an identity should have access to no more than it needs to do its job, for humans and for AI agents alike. It does this from the network layer, with a pair of proxies, rather than by asking every application to fix its own permissions.</p>
+<p>The problem, as Bacha frames it, is that useful agents need a dangerous combination. A customer support agent has to read private data, take in untrusted content from whoever writes in, and make network calls and take actions on the company&#x27;s behalf. Security practitioners call that combination the lethal trifecta, and it is exactly what makes agents worth deploying. Not adopting agents is not an option either, he argues, because a competitor producing ten times more will take the market. What companies need instead are guardrails, strict and deterministic controls on what an agent can never do, such as sending a payment request a hundred times larger than a normal order.</p>
+<p>Formal&#x27;s answer sits on the wire. A reverse proxy acts as a gate in front of the most sensitive data, and a forward proxy watches and analyzes what agents send out, and together they control how bytes move. Bacha&#x27;s core claim is that the network is the one abstraction every system shares, since every computer speaks TCP and IP, while each application&#x27;s own authorization system speaks a different language and lacks context. His example is a GitHub access token: a token created to comment on a pull request also carries the ability to merge it, and no setting inside GitHub can separate the two. A protocol aware proxy can, because it can inspect the request itself, and it can fetch extra context before deciding, such as whether the repository in question is a throwaway test project where merging on its own is fine.</p>
+<p>The episode also announces Formal&#x27;s 35 million dollar funding round led by Andreessen Horowitz. Bacha says he was never eager to raise, but the firm had been tracking the company, reached out as AI sharply accelerated adoption of the product, and produced a term sheet the day after their meeting, having already done its diligence by talking to Formal&#x27;s customers. The conversation names Cursor, Notion, Mercury, Decagon, Datadog, and Asana among the companies using Formal, and Bacha says the new capital will go toward serving more customers and more AI use cases.</p>
+<p>His route to this company ran through crypto. He met one of Ethereum&#x27;s founders at sixteen and was hired as a software engineer, worked at ConsenSys, built an NFT project in 2019, and spun out with his own company on March 13, 2020, entering Y Combinator that summer, though the pandemic slowed his move to the United States. He soured on crypto as the NFT wave grew, and concluded his background in distributed systems, cryptography, and cloud infrastructure fit cybersecurity better. He recalls trying an early version of GPT through a feedback form Sam Altman posted for YC founders, and says he saw early that agents would make the least privilege problem much bigger, because most authorization systems were never built for AI.</p>
+<p>That bet now runs in both directions, because AI also writes the defenses. Bacha says about 90 percent of the policies enforced in Formal are generated by AI, a bet he made by designing the policy engine around code that language models can write. A backtesting feature lets a Formal agent study logs of past network requests, generate new policy code, and replay the logs against it to check the outcome before anything ships. The team is also working on more dynamic policies using smaller models that run on the device. With Cursor, Formal built a feature using OIDC tokens so that the policies governing Cursor&#x27;s cloud agents can follow the identity of the human who asked the agent to act, not only the agent itself. Bacha&#x27;s larger conviction is that the future of agents is in the cloud rather than on laptops, and Formal aims to be the platform that secures those cloud agents, though it sells an endpoint product as well.</p>
+<p>Getting security teams to put a young company&#x27;s proxy in front of their most critical systems took patience. Formal had its first customer within a few months of building the first version, but Bacha kept the company heads down, working with early customers as design partners until the product was stable, because proxies carried a poor reputation and trust had to be earned. He built the company as a solo founder and says he would do it again, having never felt the need for a co-founder to complete his skills or for support. On the build versus buy question, he points to the depth of his team, which includes physics PhDs and people who work at the Internet Engineering Task Force, and to Cursor itself: the person who brought Formal in had built a similar system at a previous job and did not want to build it again, and Cursor replaced its own internal proxies with Formal.</p>
+<p>Much of the back half is a catalog of what enterprises cannot see. Bacha says many companies deploy agents with access to everything and no logging at all, and that many CISOs cannot say what is running in their environment, who has access to what, or which API keys are exposed. Formal&#x27;s vantage point has surfaced agents quietly using MCP servers that were never approved, vendors whose implementations do not match their own specifications, and sensitive data leaking into models and other systems. Asked whether Formal would have caught the recent Hugging Face hack, he declines to claim it, saying security requires humility, but notes that an egress proxy would have seen the suspicious call to the artifact repository, and a policy could have blocked it and left the agent with no internet access at all. Because Formal inspects traffic at layer seven, the application layer, rather than stopping at layer four like most network controls, he says it can reason about what the traffic means and raise an alert, or block the next call, when something looks wrong.</p>
+<p>He is dismissive of the older industry&#x27;s category thinking, where vendors compete to win boxes like data loss prevention or privileged access management, and of the rush to build endpoint security products just for AI, arguing that writing software on a laptop is itself the problem, since agents there inherit the user&#x27;s own permissions and tokens. Looking five years out, he argues that trust is the main blocker to AI adoption and that Formal&#x27;s job is to give enterprises a paved, secure way to use agents. He expects the number of access requests to sensitive systems to grow enormously, describing engineers who already run about twenty-five cloud agents at a time, perhaps ten times that next year, with layers of agents managing other agents beneath them. His closing advice to his younger self is about money: do not be afraid to spend it, because in security you have to invest to grow, the founder&#x27;s real job is allocating capital and making bets, and in an environment where capital is comparatively available, the binding constraint is speed of execution, and the willingness to fail forward.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If roughly 90 percent of Formal&#x27;s policies are already written and backtested by AI, what assurance process catches a flawed generated policy before it is enforced, and who answers for it when one fails?</li>
+<li>Bacha&#x27;s thesis is that agents belong in the cloud, where a network proxy can see and govern them; how much of the riskiest agent activity will actually move there, and what covers the agents that stay on laptops in the meantime?</li>
+<li>Formal&#x27;s visibility depends on inspecting traffic that Bacha acknowledges is often end to end encrypted for enterprise customers; as encryption spreads, does the layer seven advantage narrow to the traffic customers choose to route through it?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> This summary is grounded in the full automatically generated English caption track of the video, fetched through the YouTube player API using the Android client, version 21.02.35; the caption endpoint returned the srv3 document for both the json3 and srv3 format requests (the two responses are byte-identical), and that srv3 document is the grounding artifact (5,921 words, spanning the full 1,896 seconds of the video). The player-served title, &quot;Formal: Building The Security Layer For AI Agents&quot;, is identical on the Android and iOS player responses and matches the channel listing and the commissioning screenshot. The player-served channel name is YC Root Access. Host Garry Tan and guest Mokhtar Bacha are identified by the episode description, which presents the episode as Garry sitting down with Mokhtar Bacha, the solo founder of Formal (S20), and Tan addresses him by name throughout; the byline follows this archive&#x27;s convention for the show of naming the guest. The funding round, the customer names, the policy and product details, and the growth figures are the speakers&#x27; own statements in the episode and its description, and are reported as such. The captions occasionally garble terms, rendering Facebook as Bookface, forward proxy as fall proxy, and Task Force as Test Force; the published spellings govern.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#sourcery-exa-hits-7b-series-d-will-bryk" data-route="article">&larr; Sourcery with Molly O'Shea</a>
+        <a class="to-index" href="2026-12-09.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -809,7 +856,8 @@
       "theo-addicted-to-neon": "I think I'm addicted to Neon",
       "goldmansachs-scale-matters-uncertain-economy-allison-nathan": "Why Scale Matters More in an Uncertain Economy",
       "davidsenra-problem-solver-elon-musk-jay-z-tom-brady-alex-spiro": "The Problem Solver for Elon Musk, Jay-Z & Tom Brady | Alex Spiro",
-      "sourcery-exa-hits-7b-series-d-will-bryk": "Exa Hits $7B on $500M Series D"
+      "sourcery-exa-hits-7b-series-d-will-bryk": "Exa Hits $7B on $500M Series D",
+      "ycrootaccess-formal-security-layer-ai-agents": "Formal: Building The Security Layer For AI Agents"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
