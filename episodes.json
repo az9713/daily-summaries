@@ -1,6 +1,6 @@
 {
- "total": 1149,
- "playable": 1136,
+ "total": 1150,
+ "playable": 1137,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-openai-burns-45bn-cognition-78bn-tesla-spacex.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#20vc-openai-burns-45bn-cognition-78bn-tesla-spacex",
    "source_url": "https://www.youtube.com/watch?v=Ygv9N0p7CL8"
+  },
+  {
+   "slug": "madpodcast-ai-break-encryption-software-factories-matan-grinberg",
+   "title": "Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)",
+   "channel": "The MAD Podcast with Matt Turck",
+   "date": "2026-12-10",
+   "duration": "4:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/madpodcast-ai-break-encryption-software-factories-matan-grinberg.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#madpodcast-ai-break-encryption-software-factories-matan-grinberg",
+   "source_url": "https://www.youtube.com/watch?v=6X2Hd64_9Ks"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
