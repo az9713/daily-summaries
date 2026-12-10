@@ -1,6 +1,6 @@
 {
- "total": 1143,
- "playable": 1130,
+ "total": 1144,
+ "playable": 1131,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -193,6 +193,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/kleinerperkins-aaron-katz-build-tech-company-clickhouse.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#kleinerperkins-aaron-katz-build-tech-company-clickhouse",
    "source_url": "https://www.youtube.com/watch?v=Z9QNwTZRVPc"
+  },
+  {
+   "slug": "citi-legends-live-bill-ackman-leon-kalvaria",
+   "title": "Legends Live @Citi, featuring Bill Ackman and Leon Kalvaria",
+   "channel": "Citi",
+   "date": "2026-12-09",
+   "duration": "6:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/citi-legends-live-bill-ackman-leon-kalvaria.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#citi-legends-live-bill-ackman-leon-kalvaria",
+   "source_url": "https://www.youtube.com/watch?v=IeIobjuVgbQ"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
