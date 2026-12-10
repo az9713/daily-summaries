@@ -1,6 +1,6 @@
 {
- "total": 1146,
- "playable": 1133,
+ "total": 1147,
+ "playable": 1134,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-boss-wants-ai-swarm-anthropic-16-agents-compiler.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#natebjones-boss-wants-ai-swarm-anthropic-16-agents-compiler",
    "source_url": "https://www.youtube.com/watch?v=E-4eMhOksto"
+  },
+  {
+   "slug": "arena-anthropic-lead-kimi-upset-google-2026-ai-race",
+   "title": "Anthropic’s Lead, Kimi’s Upset and Google’s Late Push | The 2026 AI Race",
+   "channel": "Arena",
+   "date": "2026-12-10",
+   "duration": "3:32",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/arena-anthropic-lead-kimi-upset-google-2026-ai-race.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#arena-anthropic-lead-kimi-upset-google-2026-ai-race",
+   "source_url": "https://www.youtube.com/watch?v=Bv6rpXXABTU"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
