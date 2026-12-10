@@ -1,7 +1,19 @@
 {
- "total": 1144,
- "playable": 1131,
+ "total": 1145,
+ "playable": 1132,
  "episodes": [
+  {
+   "slug": "a16z-ai-more-biotech-companies",
+   "title": "Why AI Could Create More Biotech Companies Than Ever",
+   "channel": "a16z",
+   "date": "2026-12-10",
+   "duration": "5:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-ai-more-biotech-companies.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#a16z-ai-more-biotech-companies",
+   "source_url": "https://www.youtube.com/watch?v=MlasZDbo5YQ"
+  },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
    "title": "Why AI Math Breakthroughs Haven’t Hit Theoretical Physics | Factory",
