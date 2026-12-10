@@ -1,6 +1,6 @@
 {
- "total": 1142,
- "playable": 1129,
+ "total": 1143,
+ "playable": 1130,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -181,6 +181,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidbessis-beyond-the-theorem-economy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#davidbessis-beyond-the-theorem-economy",
    "source_url": "https://substack.com/@davidbessis/p-225901078"
+  },
+  {
+   "slug": "kleinerperkins-aaron-katz-build-tech-company-clickhouse",
+   "title": "Can You Build a Tech Company Without Being an Engineer? | Aaron Katz on ClickHouse",
+   "channel": "Kleiner Perkins",
+   "date": "2026-12-09",
+   "duration": "8:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/kleinerperkins-aaron-katz-build-tech-company-clickhouse.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#kleinerperkins-aaron-katz-build-tech-company-clickhouse",
+   "source_url": "https://www.youtube.com/watch?v=Z9QNwTZRVPc"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
