@@ -1,6 +1,6 @@
 {
- "total": 1156,
- "playable": 1143,
+ "total": 1157,
+ "playable": 1144,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/investlikethebest-every-gpu-wasting-more-flapping-airplanes.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#investlikethebest-every-gpu-wasting-more-flapping-airplanes",
    "source_url": "https://www.youtube.com/watch?v=IMz8Y8AfAt8"
+  },
+  {
+   "slug": "latentspace-inside-lovable-vibe-coding-machine",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+   "channel": "Latent Space",
+   "date": "2026-12-10",
+   "duration": "2:46",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-inside-lovable-vibe-coding-machine.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#latentspace-inside-lovable-vibe-coding-machine",
+   "source_url": "https://www.youtube.com/watch?v=BSh9_j5MtOA"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
