@@ -1,6 +1,6 @@
 {
- "total": 1155,
- "playable": 1142,
+ "total": 1156,
+ "playable": 1143,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-anthropic-grew-8x-still-lost-market-share-harpreet-arora.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#mts-anthropic-grew-8x-still-lost-market-share-harpreet-arora",
    "source_url": "https://www.youtube.com/watch?v=WoNg4vJzUHM"
+  },
+  {
+   "slug": "investlikethebest-every-gpu-wasting-more-flapping-airplanes",
+   "title": "Why Every GPU Is Wasting More Than You Think",
+   "channel": "Invest Like The Best",
+   "date": "2026-12-10",
+   "duration": "3:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/investlikethebest-every-gpu-wasting-more-flapping-airplanes.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#investlikethebest-every-gpu-wasting-more-flapping-airplanes",
+   "source_url": "https://www.youtube.com/watch?v=IMz8Y8AfAt8"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
