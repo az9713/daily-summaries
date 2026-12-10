@@ -1,6 +1,6 @@
 {
- "total": 1150,
- "playable": 1137,
+ "total": 1151,
+ "playable": 1138,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/madpodcast-ai-break-encryption-software-factories-matan-grinberg.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#madpodcast-ai-break-encryption-software-factories-matan-grinberg",
    "source_url": "https://www.youtube.com/watch?v=6X2Hd64_9Ks"
+  },
+  {
+   "slug": "mitshass-ai-and-society-future-of-math",
+   "title": "AI and Society: The Future of Math",
+   "channel": "MIT SHASS",
+   "date": "2026-12-10",
+   "duration": "5:04",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mitshass-ai-and-society-future-of-math.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#mitshass-ai-and-society-future-of-math",
+   "source_url": "https://www.youtube.com/watch?v=Iqva7fBrpzo"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
