@@ -1,6 +1,6 @@
 {
- "total": 1152,
- "playable": 1139,
+ "total": 1153,
+ "playable": 1140,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mastra-can-you-trust-ai-benchmarks-peter-gostev.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#mastra-can-you-trust-ai-benchmarks-peter-gostev",
    "source_url": "https://www.youtube.com/watch?v=wAnbYlAiRy4"
+  },
+  {
+   "slug": "thisweekinai-gemini-4-neon-google-back-ai-race",
+   "title": "Gemini 4 Neon Just Put Google Back in the AI Race",
+   "channel": "This Week in AI",
+   "date": "2026-12-10",
+   "duration": "3:25",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinai-gemini-4-neon-google-back-ai-race.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#thisweekinai-gemini-4-neon-google-back-ai-race",
+   "source_url": "https://www.youtube.com/watch?v=Mim2RU7zMqo"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
