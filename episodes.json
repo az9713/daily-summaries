@@ -1,6 +1,6 @@
 {
- "total": 1151,
- "playable": 1138,
+ "total": 1152,
+ "playable": 1139,
  "episodes": [
   {
    "slug": "a16z-ai-more-biotech-companies",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mitshass-ai-and-society-future-of-math.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#mitshass-ai-and-society-future-of-math",
    "source_url": "https://www.youtube.com/watch?v=Iqva7fBrpzo"
+  },
+  {
+   "slug": "mastra-can-you-trust-ai-benchmarks-peter-gostev",
+   "title": "Can You Trust AI Benchmarks? - Peter Gostev, Arena",
+   "channel": "Mastra",
+   "date": "2026-12-10",
+   "duration": "3:35",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mastra-can-you-trust-ai-benchmarks-peter-gostev.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-10.html#mastra-can-you-trust-ai-benchmarks-peter-gostev",
+   "source_url": "https://www.youtube.com/watch?v=wAnbYlAiRy4"
   },
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
