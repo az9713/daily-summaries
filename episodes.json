@@ -1,6 +1,6 @@
 {
- "total": 1141,
- "playable": 1128,
+ "total": 1142,
+ "playable": 1129,
  "episodes": [
   {
    "slug": "mts-ai-math-breakthroughs-theoretical-physics-factory",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigtechnology-aws-ceo-open-source-ai-debate.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#bigtechnology-aws-ceo-open-source-ai-debate",
    "source_url": "https://www.youtube.com/watch?v=k9XDB2aTPvU"
+  },
+  {
+   "slug": "davidbessis-beyond-the-theorem-economy",
+   "title": "Beyond the theorem economy",
+   "channel": "David Bessis",
+   "date": "2026-12-09",
+   "duration": "10:44",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidbessis-beyond-the-theorem-economy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-09.html#davidbessis-beyond-the-theorem-economy",
+   "source_url": "https://substack.com/@davidbessis/p-225901078"
   },
   {
    "slug": "xamualexander-levent-huge-batch-math-breakthroughs",
