@@ -1,6 +1,6 @@
 {
- "total": 1171,
- "playable": 1158,
+ "total": 1172,
+ "playable": 1159,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -169,6 +169,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/londoninstitute-ken-ono-future-mathematical-discovery.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#londoninstitute-ken-ono-future-mathematical-discovery",
    "source_url": "https://www.youtube.com/watch?v=7xzu-YHGjUA"
+  },
+  {
+   "slug": "mts-fight-open-superintelligence-vincent-weisser",
+   "title": "The Fight for Open Superintelligence",
+   "channel": "MTS",
+   "date": "2026-12-11",
+   "duration": "3:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-fight-open-superintelligence-vincent-weisser.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#mts-fight-open-superintelligence-vincent-weisser",
+   "source_url": "https://www.youtube.com/watch?v=znPgj1tPjzI"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
