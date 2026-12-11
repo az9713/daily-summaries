@@ -1,6 +1,6 @@
 {
- "total": 1170,
- "playable": 1157,
+ "total": 1171,
+ "playable": 1158,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/anthropic-what-could-ai-help-us-discover.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#anthropic-what-could-ai-help-us-discover",
    "source_url": "https://www.youtube.com/watch?v=eog15BLdmh4"
+  },
+  {
+   "slug": "londoninstitute-ken-ono-future-mathematical-discovery",
+   "title": "Ken Ono explores what AI means for the future of mathematical discovery, proof and human insight",
+   "channel": "London Institute for Mathematical Sciences",
+   "date": "2026-12-11",
+   "duration": "4:43",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/londoninstitute-ken-ono-future-mathematical-discovery.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#londoninstitute-ken-ono-future-mathematical-discovery",
+   "source_url": "https://www.youtube.com/watch?v=7xzu-YHGjUA"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
