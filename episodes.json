@@ -1,6 +1,6 @@
 {
- "total": 1163,
- "playable": 1150,
+ "total": 1164,
+ "playable": 1151,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-ai-agents-wont-replace-scientists-trevin-chow.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#mts-ai-agents-wont-replace-scientists-trevin-chow",
    "source_url": "https://www.youtube.com/watch?v=kARUG-mX0_A"
+  },
+  {
+   "slug": "a16z-charts-of-the-week-agents-pay-in-cache",
+   "title": "Charts of the Week: Agents Pay In Cache",
+   "channel": "a16z News",
+   "date": "2026-12-11",
+   "duration": "6:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-charts-of-the-week-agents-pay-in-cache.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#a16z-charts-of-the-week-agents-pay-in-cache",
+   "source_url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
