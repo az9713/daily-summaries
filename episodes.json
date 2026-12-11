@@ -1,7 +1,19 @@
 {
- "total": 1157,
- "playable": 1144,
+ "total": 1158,
+ "playable": 1145,
  "episodes": [
+  {
+   "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
+   "title": "“A's Hire A's”: Palo Alto Networks CEO Nikesh Arora on Building Elite Teams at Scale",
+   "channel": "ICONIQ",
+   "date": "2026-12-11",
+   "duration": "5:37",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/iconiq-as-hire-as-nikesh-arora-elite-teams.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#iconiq-as-hire-as-nikesh-arora-elite-teams",
+   "source_url": "https://www.youtube.com/watch?v=eL2oZj-GqJM"
+  },
   {
    "slug": "a16z-ai-more-biotech-companies",
    "title": "Why AI Could Create More Biotech Companies Than Ever",
