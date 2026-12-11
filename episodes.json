@@ -1,6 +1,6 @@
 {
- "total": 1168,
- "playable": 1155,
+ "total": 1169,
+ "playable": 1156,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/southparkcommons-future-robotics-starts-laundry-tony-zhao.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#southparkcommons-future-robotics-starts-laundry-tony-zhao",
    "source_url": "https://www.youtube.com/watch?v=15veevmbVAM"
+  },
+  {
+   "slug": "anthropic-welcome-to-anthropic-jack-clark",
+   "title": "Welcome to Anthropic",
+   "channel": "Anthropic",
+   "date": "2026-12-11",
+   "duration": "3:10",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/anthropic-welcome-to-anthropic-jack-clark.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#anthropic-welcome-to-anthropic-jack-clark",
+   "source_url": "https://www.youtube.com/watch?v=RgXOg5SzkWM"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
