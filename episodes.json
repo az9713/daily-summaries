@@ -1,6 +1,6 @@
 {
- "total": 1164,
- "playable": 1151,
+ "total": 1165,
+ "playable": 1152,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-charts-of-the-week-agents-pay-in-cache.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#a16z-charts-of-the-week-agents-pay-in-cache",
    "source_url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+  },
+  {
+   "slug": "interconnects-advice-for-new-people-in-ml",
+   "title": "Advice for new people in ML",
+   "channel": "Interconnects",
+   "date": "2026-12-11",
+   "duration": "3:02",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/interconnects-advice-for-new-people-in-ml.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#interconnects-advice-for-new-people-in-ml",
+   "source_url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
