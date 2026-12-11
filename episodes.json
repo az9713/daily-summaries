@@ -1,6 +1,6 @@
 {
- "total": 1173,
- "playable": 1160,
+ "total": 1174,
+ "playable": 1161,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -193,6 +193,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/stanford-del-rsi-implications-ai-changing-economy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#stanford-del-rsi-implications-ai-changing-economy",
    "source_url": "https://www.youtube.com/watch?v=HB6NyM_AlNU"
+  },
+  {
+   "slug": "a16z-ai-speeding-shift-post-quantum-cryptography",
+   "title": "Why AI is speeding up the shift to post-quantum cryptography",
+   "channel": "a16z",
+   "date": "2026-12-11",
+   "duration": "3:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-ai-speeding-shift-post-quantum-cryptography.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#a16z-ai-speeding-shift-post-quantum-cryptography",
+   "source_url": "https://www.youtube.com/watch?v=3tajzL4NnkE"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
