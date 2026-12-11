@@ -1,6 +1,6 @@
 {
- "total": 1158,
- "playable": 1145,
+ "total": 1159,
+ "playable": 1146,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/iconiq-as-hire-as-nikesh-arora-elite-teams.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#iconiq-as-hire-as-nikesh-arora-elite-teams",
    "source_url": "https://www.youtube.com/watch?v=eL2oZj-GqJM"
+  },
+  {
+   "slug": "ethzurich-frontier-ai-navigating-next-challenge-jared-kaplan",
+   "title": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
+   "channel": "ETH Zürich",
+   "date": "2026-12-11",
+   "duration": "4:47",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ethzurich-frontier-ai-navigating-next-challenge-jared-kaplan.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#ethzurich-frontier-ai-navigating-next-challenge-jared-kaplan",
+   "source_url": "https://www.youtube.com/watch?v=s0Pu4pS1v-I"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
