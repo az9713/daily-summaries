@@ -1,6 +1,6 @@
 {
- "total": 1159,
- "playable": 1146,
+ "total": 1160,
+ "playable": 1147,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ethzurich-frontier-ai-navigating-next-challenge-jared-kaplan.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#ethzurich-frontier-ai-navigating-next-challenge-jared-kaplan",
    "source_url": "https://www.youtube.com/watch?v=s0Pu4pS1v-I"
+  },
+  {
+   "slug": "nicholasthompson-palantir-joe-lonsdale-ai-war-society",
+   "title": "Palantir Co-Founder Joe Lonsdale on How AI Will Change War and Society",
+   "channel": "Nicholas Thompson",
+   "date": "2026-12-11",
+   "duration": "4:46",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nicholasthompson-palantir-joe-lonsdale-ai-war-society.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#nicholasthompson-palantir-joe-lonsdale-ai-war-society",
+   "source_url": "https://www.youtube.com/watch?v=M6U5lMw2N8Y"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
