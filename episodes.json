@@ -1,6 +1,6 @@
 {
- "total": 1166,
- "playable": 1153,
+ "total": 1167,
+ "playable": 1154,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-ai-fast-try-slow-adopt-benedict-evans-sinofsky.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#a16z-ai-fast-try-slow-adopt-benedict-evans-sinofsky",
    "source_url": "https://www.youtube.com/watch?v=RN0RgOeBXNE"
+  },
+  {
+   "slug": "bigtechnology-real-path-ai-roi-raul-fernandez",
+   "title": "The Real Path To AI ROI — With Raul Fernandez",
+   "channel": "Alex Kantrowitz",
+   "date": "2026-12-11",
+   "duration": "3:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigtechnology-real-path-ai-roi-raul-fernandez.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#bigtechnology-real-path-ai-roi-raul-fernandez",
+   "source_url": "https://www.youtube.com/watch?v=OzaC17OhT10"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
