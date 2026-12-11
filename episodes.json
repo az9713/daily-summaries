@@ -1,6 +1,6 @@
 {
- "total": 1167,
- "playable": 1154,
+ "total": 1168,
+ "playable": 1155,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigtechnology-real-path-ai-roi-raul-fernandez.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#bigtechnology-real-path-ai-roi-raul-fernandez",
    "source_url": "https://www.youtube.com/watch?v=OzaC17OhT10"
+  },
+  {
+   "slug": "southparkcommons-future-robotics-starts-laundry-tony-zhao",
+   "title": "Why the Future of Robotics Starts With Laundry | Tony Zhao, Sunday Robotics",
+   "channel": "South Park Commons",
+   "date": "2026-12-11",
+   "duration": "4:46",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/southparkcommons-future-robotics-starts-laundry-tony-zhao.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#southparkcommons-future-robotics-starts-laundry-tony-zhao",
+   "source_url": "https://www.youtube.com/watch?v=15veevmbVAM"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
