@@ -1,6 +1,6 @@
 {
- "total": 1176,
- "playable": 1163,
+ "total": 1177,
+ "playable": 1164,
  "episodes": [
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
@@ -229,6 +229,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-too-defensive-mathematics-ai-karlsson.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#xamualexander-too-defensive-mathematics-ai-karlsson",
    "source_url": "https://www.youtube.com/watch?v=NKix5iD7YEs"
+  },
+  {
+   "slug": "worldsciencefestival-human-mind-ceding-center-stage",
+   "title": "Is the Human Mind Ceding Center Stage? | World Science Festival",
+   "channel": "World Science Festival",
+   "date": "2026-12-11",
+   "duration": "4:12",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/worldsciencefestival-human-mind-ceding-center-stage.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-11.html#worldsciencefestival-human-mind-ceding-center-stage",
+   "source_url": "https://www.youtube.com/watch?v=yANot0ZsjvQ"
   },
   {
    "slug": "a16z-ai-more-biotech-companies",
