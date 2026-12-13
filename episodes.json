@@ -1,6 +1,6 @@
 {
- "total": 1179,
- "playable": 1166,
+ "total": 1180,
+ "playable": 1167,
  "episodes": [
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/willphillips-24h-bain-capital-ventures-kevin-zhang.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-12.html#willphillips-24h-bain-capital-ventures-kevin-zhang",
    "source_url": "https://www.youtube.com/watch?v=ef4T2VMXhAo"
+  },
+  {
+   "slug": "mts-po-shen-loh-mathematician-theo-sofia",
+   "title": "Po Shen Loh Mathematician w  Theo & Sofia",
+   "channel": "MTS",
+   "date": "2026-12-12",
+   "duration": "3:34",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-po-shen-loh-mathematician-theo-sofia.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-12.html#mts-po-shen-loh-mathematician-theo-sofia",
+   "source_url": "https://www.youtube.com/watch?v=yt1PEdyz1f8"
   },
   {
    "slug": "iconiq-as-hire-as-nikesh-arora-elite-teams",
