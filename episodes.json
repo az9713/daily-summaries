@@ -1,6 +1,6 @@
 {
- "total": 1186,
- "playable": 1173,
+ "total": 1187,
+ "playable": 1174,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-one-person-ai-unicorns-bad-idea-karri-saarinen.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#mts-one-person-ai-unicorns-bad-idea-karri-saarinen",
    "source_url": "https://www.youtube.com/watch?v=cjCYb14lsxw"
+  },
+  {
+   "slug": "matthewberman-nobody-knew-anthropic-far-ahead",
+   "title": "Nobody Knew Anthropic Was This Far Ahead",
+   "channel": "Matthew Berman",
+   "date": "2026-12-13",
+   "duration": "2:30",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-nobody-knew-anthropic-far-ahead.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#matthewberman-nobody-knew-anthropic-far-ahead",
+   "source_url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
