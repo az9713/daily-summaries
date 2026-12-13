@@ -1,6 +1,6 @@
 {
- "total": 1183,
- "playable": 1170,
+ "total": 1184,
+ "playable": 1171,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/peteryang-linear-ceo-software-factories-karri-saarinen.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#peteryang-linear-ceo-software-factories-karri-saarinen",
    "source_url": "https://www.youtube.com/watch?v=i2dEwBIu6-E"
+  },
+  {
+   "slug": "turing-father-son-demaine-mathematics-partnership",
+   "title": "This Father-Son Are Most Unusual & Successful Partnership in Mathematics",
+   "channel": "Turing",
+   "date": "2026-12-13",
+   "duration": "2:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turing-father-son-demaine-mathematics-partnership.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#turing-father-son-demaine-mathematics-partnership",
+   "source_url": "https://www.youtube.com/watch?v=KO5hmXEx48I"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
