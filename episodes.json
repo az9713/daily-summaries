@@ -1,6 +1,6 @@
 {
- "total": 1182,
- "playable": 1169,
+ "total": 1183,
+ "playable": 1170,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-case-ai-optimism-dhh-tobi-lutke.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#davidsenra-case-ai-optimism-dhh-tobi-lutke",
    "source_url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
+  },
+  {
+   "slug": "peteryang-linear-ceo-software-factories-karri-saarinen",
+   "title": "Linear CEO on Why Software Factories Miss the Point | Karri Saarinen",
+   "channel": "Peter Yang",
+   "date": "2026-12-13",
+   "duration": "2:58",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/peteryang-linear-ceo-software-factories-karri-saarinen.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#peteryang-linear-ceo-software-factories-karri-saarinen",
+   "source_url": "https://www.youtube.com/watch?v=i2dEwBIu6-E"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
