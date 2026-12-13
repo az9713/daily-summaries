@@ -1,6 +1,6 @@
 {
- "total": 1184,
- "playable": 1171,
+ "total": 1185,
+ "playable": 1172,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turing-father-son-demaine-mathematics-partnership.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#turing-father-son-demaine-mathematics-partnership",
    "source_url": "https://www.youtube.com/watch?v=KO5hmXEx48I"
+  },
+  {
+   "slug": "natebjones-cant-vibe-code-business-rules-lean",
+   "title": "You Can't Vibe Code Your Business Rules Into Lean",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-13",
+   "duration": "2:45",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-cant-vibe-code-business-rules-lean.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#natebjones-cant-vibe-code-business-rules-lean",
+   "source_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
