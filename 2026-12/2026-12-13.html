@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 13, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Sunday &middot; December 13, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#lennyspodcast-jeff-patton-dumb-things-faster"><span class="num">01</span><span><span class="card-title">Why AI is letting us do dumb things faster | Jeff Patton</span><span class="card-byline">Lenny's Podcast · Jeff Patton</span></span><span class="card-dur">4:05</span><span class="listen-state" data-slug="lennyspodcast-jeff-patton-dumb-things-faster"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="lennyspodcast-jeff-patton-dumb-things-faster" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-13.html" data-route="index">&larr; December 13, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Why AI is letting us do dumb things faster | Jeff Patton &mdash; December 13, 2026 <span class="dur">&middot; 4:05</span></p>
+        <audio controls preload="none" src="../podcasts/lennyspodcast-jeff-patton-dumb-things-faster.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/lennyspodcast-jeff-patton-dumb-things-faster.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="lennyspodcast-jeff-patton-dumb-things-faster" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="lennyspodcast-jeff-patton-dumb-things-faster"></div>
+        <div class="episode-download"><a href="../podcasts/lennyspodcast-jeff-patton-dumb-things-faster.mp3" download>Download lennyspodcast-jeff-patton-dumb-things-faster.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Lenny's Podcast</dd></div>
+        <div><dt>Published</dt><dd>December 13, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=asPA1ke_c8c" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Lenny's Podcast · Jeff Patton on product outcomes, story mapping, and AI</p>
+        <h2>Why AI is letting us do dumb things faster | Jeff Patton</h2>
+        <div>
+<p>On Lenny&#x27;s Podcast, &quot;Why AI is letting us do dumb things faster | Jeff Patton&quot; is a deliberate break from novelty. Host Lenny Rachitsky asks Jeff Patton, author of User Story Mapping and a product coach since the early Agile years, what is not changing. Patton&#x27;s answer is that AI has made building easy without making teams better at knowing what deserves to be built.</p>
+<p>The foundation, he says, is an old value exchange. A product succeeds when people with a need see it, try it, use it, keep using it, and say good things about it. Only then does the company earn money.</p>
+<p>Customers do not want a company&#x27;s earnings, market share, or promoter score to rise. Those are the company&#x27;s wishes. Teams forget that they can get what they want only by finding people who want something else and genuinely helping them.</p>
+<p>AI does not repair that omission. It will build a cool idea as quickly as asked, Patton says, but it does not ensure the idea solves a problem, or even that anyone measures whether the result was used.</p>
+<p>Much of his coaching life is far from the elite teams usually featured on the show. Many product managers are caught between stakeholders and developers, told what to build, and aware that refusing can be career limiting. He calls that a third-world product culture, as opposed to the first-world problems of teams with real agency.</p>
+<p>Lenny agrees that listeners often say the practices of famous AI companies bear no resemblance to their own workplaces. Patton&#x27;s metaphor for the needed shift is doctor rather than waiter. A waiter brings what was ordered. A doctor asks where it hurts, because the obligation is to the outcome.</p>
+<p>Changing such a culture is harder than teaching bedside manner. Patton recalls a product transformation at Target that was championed by its technology chief and, in his account, accompanied improvements before leadership changed and things backslid. Process can be installed. Culture needs leaders, and even good leaders slip when boards and growth targets make them afraid.</p>
+<p>His central vocabulary separates output, outcome, and impact. Output is what a team ships. Outcome is the benefit people using the product receive. Impact is the benefit the organization gets as a consequence.</p>
+<p>That order matters because business benefit is a lagging indicator. Focusing first on making the organization succeed can make people forget that it cannot succeed for long unless somebody&#x27;s problem is solved. Patton knows the point sounds obvious, and says he is still shocked by how often he must repeat it.</p>
+<p>He looks for two things in a good product team. Its members spend time with the people who use the product and understand their problems themselves. Then, when they deliver a change, they pay attention to whether it helped.</p>
+<p>Many teams do neither. Some product managers are forbidden to talk with customers because that belongs to sales or requires permission. Others proudly describe a release, then go blank when asked whether anyone used it or liked it.</p>
+<p>Business measures such as revenue and retention are usually present. Evidence about the last thing shipped often is not. Patton thinks getting those basics right motivates much other good behavior.</p>
+<p>Enough customer contact cannot be reduced to a quota, although he expects conversations at least weekly. Better tests are predicting problems before they reach support tickets, and seeing what was learned from users actually shape strategy. Companies often win by perceiving a problem before competitors, not because it appeared in a strategic plan.</p>
+<p>Patton admits his own hubris. He recently built a Claude plugin for story mapping from what he thought people should do, without first talking with its users. Working with people afterward exposed much he had not considered, and the ease of changing it briefly gave him the same AI mania he criticizes.</p>
+<p>Tools that synthesize reviews, tickets, and public mentions get a qualified welcome. He compares product work with the clinical note process that combines subjective and objective data, makes an assessment, tries a treatment, and loops back. Relying on either kind of evidence alone is bad practice.</p>
+<p>An agent may spot trends, but Patton says Claude does not feel as strongly as a person watching a customer struggle. Judgment has to remain in the process, or the team risks what he jokingly calls product malpractice.</p>
+<p>His cautionary story concerns an unnamed company with 2.65 million daily users, by his account. Internal teams said a large new service could not be finished by year&#x27;s end. Leadership insisted, cut people, and hired an outside firm that built it with Claude. Users hated the release, and Patton was brought in afterward to rethink vision and strategy.</p>
+<p>He borrows Alan Cooper&#x27;s phrase dancing bearware for much vibe-coded software. A circus bear is not a good dancer. The shock is that it dances at all. Builders are often excited that a little instruction produced working software, then ready to ship without evidence that it is good, wanted, or even usable by themselves.</p>
+<p>A strong product person, in Patton&#x27;s view, is defined less by current technical skills than by motivation. He looks for someone who cares about the product and the business, understands that not everyone can be made happy, and can lead and inspire a team whose members do not report to them.</p>
+<p>Such people will learn the tools because falling behind would stop them helping anyone. Nobody stays current for long. Patton is candid that his own hiring judgments have often been wrong, so he offers the list as experience rather than a formula.</p>
+<p>The same tension shapes his response to the Makers Manifesto. Building things that matter is right, but an organization must also earn enough to sustain itself. Even nonprofits must show a difference to keep support. Product work lives in the balance between usefulness and survival.</p>
+<p>Asked whether cheap coding means a return to waterfall planning, Patton rejects both labels as usually understood. The Agile Manifesto, written near his Utah home in 2001, characterized what smart people had long done: collaborate, build a little, learn, and improve. Sprints, points, and ceremonies are not the foundation.</p>
+<p>He also notes that, by his count, most of its authors were consultants, and that Agile focused more on building fast than on whether what was built was valuable. That missing value question is where he has been both proponent and opponent from the beginning.</p>
+<p>Winston Royce&#x27;s original paper gets the same rescue. The famous staggered diagram was followed, Patton says, by warnings that the simple application was risky, then by feedback cycles between stages and between release and requirements. Waterfall never worked in the form later attributed to Royce, and Royce was explaining why.</p>
+<p>Patterns recur and get new names. The person who identifies and names one first wins, but the underlying fight is with human nature. A tidy sequence looks right to the brain even when the author is showing why it is not.</p>
+<p>Story mapping is Patton&#x27;s own named pattern. A feature is usually too big to build, so a team tells who uses it and what happens step by step. Left to right, the map tells the story. Top to bottom, each step breaks into smaller options.</p>
+<p>Playing good, better, best across those options reveals a release strategy and the smallest successful release. Writers&#x27; rooms used cards in much the same way long before software teams did. Patton cheerfully says the concept was not his, but he popularized the term.</p>
+<p>Claude does not make the exercise obsolete. To build his plugin, he still had to tell the story of how people would use it, and a friend mapping a product found forgotten pieces and better approaches. Thinking things through need not take months. A few minutes can straighten out a vision before building.</p>
+<p>His beginner exercise is to map a morning from waking to sitting down to work, note where it was awful or great, then rearrange the cards into a better morning. A journey map shows today and its problems. A story map imagines the future.</p>
+<p>Community questions push the method into the agentic era. The real product of stories is shared understanding, and agents need it too. Several agents can share a concept while defining it differently, so they reproduce a familiar human problem at machine speed.</p>
+<p>Well-written stories are not the goal. Patton&#x27;s vacation photo effect says a document mainly triggers what collaborators remember from talking together. Perfecting the artifact can become the old requirements mistake in new clothing. If polished prose is wanted, he adds, Claude can write it.</p>
+<p>He is bluntest about the familiar user-story template. It can teach beginners to ask who, what, and why, much as a snowplow teaches skiers. Years later, it signals that the person never learned. There is no Olympic snowplow event, and a template does not generate energy, interest, or vision.</p>
+<p>Personal agents belong on maps as another kind of user. They have steps, concerns, and jobs in a journey, and Patton says his plugin surprised him by surfacing them well. The visualization remains imperfect when everything happens at once.</p>
+<p>He closes by asking for stories from organizations that have genuinely adopted a product model, because he still lacks good answers about cultural transition. The lightning round favors fun books over product books, security cameras that track visitors, Astoria in Oregon, and two rules: do not cause trouble for other people, and have fun.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If AI makes prototypes nearly free, what evidence should a team require before a dancing bear becomes a release, and who in a feature factory has the authority to demand it?</li>
+<li>Can agents that define shared concepts differently be given durable shared understanding, or will story maps merely move the old alignment problem into prompts and context files?</li>
+<li>What actually lets an organization keep a product culture after its champion leaves or growth falters, the transition Patton says he still cannot explain?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full English auto-generated caption track from the YouTube player API, Android 21.02.35 client, one of 20 tracks served. Android 20.10.38 and iOS 20.10.4 agreed on the title and author, and the web-embedded client errored. A json3 request returned srv3 XML, parsed into a transcript of 14,492 words in 2,193 segments spanning 0.079 to 4644.642 seconds of the 4648 second video. It was the newest upload on the channel, with 426 player views when checked, against the screenshot&#x27;s 299 views and 23 minutes old, and the opening captions match the screenshot line about dumb things faster. The exact player title governs. The screenshot title was truncated before Jeff Patton&#x27;s name, and the uploads listing instead served &quot;A grounding conversation on what AI is not changing | Jeff Patton&quot;, which also matches the description&#x27;s transcript link. The description identifies Patton as the author of User Story Mapping, says the episode was recorded on December 2, 2026, and notes that Lenny may be an investor in the companies discussed. Captions garble some names and terms, so uncertain phrases are paraphrased and published spellings from the description are used. The video includes paid promotion, with sponsor reads for WorkOS and DX; Patton also discusses his own book and Claude story-mapping plugin. Sponsor material is disclosed here and not summarized as content. Company stories, figures, and historical claims are the speakers&#x27; own statements, not independently verified facts.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-13.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 13, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "lennyspodcast-jeff-patton-dumb-things-faster": "Why AI is letting us do dumb things faster | Jeff Patton"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
