@@ -1,6 +1,6 @@
 {
- "total": 1181,
- "playable": 1168,
+ "total": 1182,
+ "playable": 1169,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lennyspodcast-jeff-patton-dumb-things-faster.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#lennyspodcast-jeff-patton-dumb-things-faster",
    "source_url": "https://www.youtube.com/watch?v=asPA1ke_c8c"
+  },
+  {
+   "slug": "davidsenra-case-ai-optimism-dhh-tobi-lutke",
+   "title": "The Case for AI Optimism | DHH & Tobi Lütke",
+   "channel": "David Senra",
+   "date": "2026-12-13",
+   "duration": "3:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-case-ai-optimism-dhh-tobi-lutke.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#davidsenra-case-ai-optimism-dhh-tobi-lutke",
+   "source_url": "https://www.youtube.com/watch?v=AabK-NTWK5s"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
