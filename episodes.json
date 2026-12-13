@@ -1,6 +1,6 @@
 {
- "total": 1185,
- "playable": 1172,
+ "total": 1186,
+ "playable": 1173,
  "episodes": [
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-cant-vibe-code-business-rules-lean.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#natebjones-cant-vibe-code-business-rules-lean",
    "source_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0"
+  },
+  {
+   "slug": "mts-one-person-ai-unicorns-bad-idea-karri-saarinen",
+   "title": "Why One-Person AI Unicorns Are a Bad Idea | Karri Saarinen",
+   "channel": "MTS",
+   "date": "2026-12-13",
+   "duration": "2:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-one-person-ai-unicorns-bad-idea-karri-saarinen.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-13.html#mts-one-person-ai-unicorns-bad-idea-karri-saarinen",
+   "source_url": "https://www.youtube.com/watch?v=cjCYb14lsxw"
   },
   {
    "slug": "willphillips-24h-bain-capital-ventures-kevin-zhang",
