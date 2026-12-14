@@ -1,6 +1,6 @@
 {
- "total": 1192,
- "playable": 1179,
+ "total": 1193,
+ "playable": 1180,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-hundreds-scientists-fabricating-random-numbers.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#xamualexander-hundreds-scientists-fabricating-random-numbers",
    "source_url": "https://www.youtube.com/watch?v=GI7tmRa6DNM"
+  },
+  {
+   "slug": "a16z-reid-hoffman-ai-reach-rest-economy",
+   "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+   "channel": "a16z",
+   "date": "2026-12-14",
+   "duration": "2:48",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-reid-hoffman-ai-reach-rest-economy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#a16z-reid-hoffman-ai-reach-rest-economy",
+   "source_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
