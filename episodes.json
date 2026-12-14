@@ -1,7 +1,19 @@
 {
- "total": 1188,
- "playable": 1175,
+ "total": 1189,
+ "playable": 1176,
  "episodes": [
+  {
+   "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
+   "title": "25 Companies to Watch in 2027 | Brex CEO",
+   "channel": "Sourcery with Molly O'Shea",
+   "date": "2026-12-14",
+   "duration": "3:09",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourcery-25-companies-watch-2027-brex-pedro-franceschi.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#sourcery-25-companies-watch-2027-brex-pedro-franceschi",
+   "source_url": "https://www.youtube.com/watch?v=Dh1M1ropkjg"
+  },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
    "title": "Why AI is letting us do dumb things faster | Jeff Patton",
