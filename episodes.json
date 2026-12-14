@@ -1,6 +1,6 @@
 {
- "total": 1196,
- "playable": 1183,
+ "total": 1197,
+ "playable": 1184,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-tripling-revenue-tranched-rounds-peter-specht.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#20vc-tripling-revenue-tranched-rounds-peter-specht",
    "source_url": "https://www.youtube.com/watch?v=6j05Rs-XxrA"
+  },
+  {
+   "slug": "fal-who-owns-ai-safety-cinder",
+   "title": "Who Owns AI Safety? | fal × Cinder",
+   "channel": "fal",
+   "date": "2026-12-14",
+   "duration": "1:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/fal-who-owns-ai-safety-cinder.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#fal-who-owns-ai-safety-cinder",
+   "source_url": "https://www.youtube.com/watch?v=xp1RxzDq1QY"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
