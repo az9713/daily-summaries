@@ -1,6 +1,6 @@
 {
- "total": 1193,
- "playable": 1180,
+ "total": 1194,
+ "playable": 1181,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-reid-hoffman-ai-reach-rest-economy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#a16z-reid-hoffman-ai-reach-rest-economy",
    "source_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0"
+  },
+  {
+   "slug": "openai-lvmh-bringing-ai-every-maison",
+   "title": "LVMH and OpenAI | Bringing AI to every Maison",
+   "channel": "OpenAI",
+   "date": "2026-12-14",
+   "duration": "2:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/openai-lvmh-bringing-ai-every-maison.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#openai-lvmh-bringing-ai-every-maison",
+   "source_url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
