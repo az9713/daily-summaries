@@ -1,6 +1,6 @@
 {
- "total": 1197,
- "playable": 1184,
+ "total": 1198,
+ "playable": 1185,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/fal-who-owns-ai-safety-cinder.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#fal-who-owns-ai-safety-cinder",
    "source_url": "https://www.youtube.com/watch?v=xp1RxzDq1QY"
+  },
+  {
+   "slug": "nate-herk-ai-business-start-2027-zero",
+   "title": "The AI Business I'd Start in 2027 With $0",
+   "channel": "Nate Herk | AI Automation",
+   "date": "2026-12-14",
+   "duration": "1:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nate-herk-ai-business-start-2027-zero.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#nate-herk-ai-business-start-2027-zero",
+   "source_url": "https://www.youtube.com/watch?v=A7vPE_5yWxE"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
