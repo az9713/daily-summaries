@@ -1,6 +1,6 @@
 {
- "total": 1190,
- "playable": 1177,
+ "total": 1191,
+ "playable": 1178,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/inside-architects-twenty-percent-designing-jimmy-cheng.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#inside-architects-twenty-percent-designing-jimmy-cheng",
    "source_url": "https://www.youtube.com/watch?v=kYEwW3RQBAk"
+  },
+  {
+   "slug": "ryanpeterman-great-engineer-ai-era-mitchell-hashimoto",
+   "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+   "channel": "Ryan Peterman",
+   "date": "2026-12-14",
+   "duration": "2:35",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-great-engineer-ai-era-mitchell-hashimoto.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#ryanpeterman-great-engineer-ai-era-mitchell-hashimoto",
+   "source_url": "https://www.youtube.com/watch?v=qHrXR1KYVjg"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
