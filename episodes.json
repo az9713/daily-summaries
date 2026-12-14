@@ -1,6 +1,6 @@
 {
- "total": 1195,
- "playable": 1182,
+ "total": 1196,
+ "playable": 1183,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-recursive-ai-break-tsmc-chip-moat-daniel-painter.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#mts-recursive-ai-break-tsmc-chip-moat-daniel-painter",
    "source_url": "https://www.youtube.com/watch?v=JTDLyXe7Ph4"
+  },
+  {
+   "slug": "20vc-tripling-revenue-tranched-rounds-peter-specht",
+   "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
+   "channel": "20VC with Harry Stebbings",
+   "date": "2026-12-14",
+   "duration": "2:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-tripling-revenue-tranched-rounds-peter-specht.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#20vc-tripling-revenue-tranched-rounds-peter-specht",
+   "source_url": "https://www.youtube.com/watch?v=6j05Rs-XxrA"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
