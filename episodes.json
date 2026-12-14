@@ -1,6 +1,6 @@
 {
- "total": 1194,
- "playable": 1181,
+ "total": 1195,
+ "playable": 1182,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/openai-lvmh-bringing-ai-every-maison.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#openai-lvmh-bringing-ai-every-maison",
    "source_url": "https://www.youtube.com/watch?v=dl9dNV0OlAs"
+  },
+  {
+   "slug": "mts-recursive-ai-break-tsmc-chip-moat-daniel-painter",
+   "title": "Recursive AI Could Break TSMC’s Chip Moat | Daniel Painter",
+   "channel": "MTS",
+   "date": "2026-12-14",
+   "duration": "2:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-recursive-ai-break-tsmc-chip-moat-daniel-painter.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#mts-recursive-ai-break-tsmc-chip-moat-daniel-painter",
+   "source_url": "https://www.youtube.com/watch?v=JTDLyXe7Ph4"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
