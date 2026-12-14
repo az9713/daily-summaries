@@ -1,6 +1,6 @@
 {
- "total": 1189,
- "playable": 1176,
+ "total": 1190,
+ "playable": 1177,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourcery-25-companies-watch-2027-brex-pedro-franceschi.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#sourcery-25-companies-watch-2027-brex-pedro-franceschi",
    "source_url": "https://www.youtube.com/watch?v=Dh1M1ropkjg"
+  },
+  {
+   "slug": "inside-architects-twenty-percent-designing-jimmy-cheng",
+   "title": "Architects Spend Only 20% of Their Time Designing: AI Makes Drawing Faster, but People Still Bottleneck the Industry | Carnegie Mellon Computational Design Professor Jimmy, Side Chat E436",
+   "channel": "INSIDE",
+   "date": "2026-12-14",
+   "duration": "3:29",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/inside-architects-twenty-percent-designing-jimmy-cheng.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#inside-architects-twenty-percent-designing-jimmy-cheng",
+   "source_url": "https://www.youtube.com/watch?v=kYEwW3RQBAk"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
