@@ -1,6 +1,6 @@
 {
- "total": 1203,
- "playable": 1190,
+ "total": 1204,
+ "playable": 1191,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lennyspodcast-melvin-johnson-google-ai-lead.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#lennyspodcast-melvin-johnson-google-ai-lead",
    "source_url": "https://www.youtube.com/watch?v=fWtz2rP38vs"
+  },
+  {
+   "slug": "theo-this-might-change-computers-forever",
+   "title": "This Might Change Computers Forever",
+   "channel": "Theo - t3.gg",
+   "date": "2026-12-15",
+   "duration": "2:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theo-this-might-change-computers-forever.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#theo-this-might-change-computers-forever",
+   "source_url": "https://www.youtube.com/watch?v=UJMrCTgJi0I"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
