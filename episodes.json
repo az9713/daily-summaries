@@ -1,6 +1,6 @@
 {
- "total": 1207,
- "playable": 1194,
+ "total": 1208,
+ "playable": 1195,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-alan-waxman-power-chips-capital-ai-boom.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#a16z-alan-waxman-power-chips-capital-ai-boom",
    "source_url": "https://www.youtube.com/watch?v=1VSE7szTivg"
+  },
+  {
+   "slug": "natebjones-ai-company-gave-you-feels-bad",
+   "title": "Why The AI Your Company Gave You Feels So Bad.",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-15",
+   "duration": "2:09",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-ai-company-gave-you-feels-bad.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#natebjones-ai-company-gave-you-feels-bad",
+   "source_url": "https://www.youtube.com/watch?v=oFqTwZolwws"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
