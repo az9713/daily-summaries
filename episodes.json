@@ -1,6 +1,6 @@
 {
- "total": 1201,
- "playable": 1188,
+ "total": 1202,
+ "playable": 1189,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-anthropic-levent-lean-proofs-openai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#xamualexander-anthropic-levent-lean-proofs-openai",
    "source_url": "https://www.youtube.com/watch?v=GwWfENkyscA"
+  },
+  {
+   "slug": "matthewberman-what-xqc-gets-right-ai",
+   "title": "What xQc Gets Right About AI",
+   "channel": "Matthew Berman",
+   "date": "2026-12-14",
+   "duration": "2:31",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-what-xqc-gets-right-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#matthewberman-what-xqc-gets-right-ai",
+   "source_url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
