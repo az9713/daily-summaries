@@ -1,6 +1,6 @@
 {
- "total": 1204,
- "playable": 1191,
+ "total": 1205,
+ "playable": 1192,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theo-this-might-change-computers-forever.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#theo-this-might-change-computers-forever",
    "source_url": "https://www.youtube.com/watch?v=UJMrCTgJi0I"
+  },
+  {
+   "slug": "ycombinator-andy-fang-product-market-fit-quarter",
+   "title": "AI Startups Need To Find Product Market Fit Every Quarter",
+   "channel": "Y Combinator",
+   "date": "2026-12-15",
+   "duration": "2:53",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-andy-fang-product-market-fit-quarter.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#ycombinator-andy-fang-product-market-fit-quarter",
+   "source_url": "https://www.youtube.com/watch?v=cg-hhrSNXtg"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
