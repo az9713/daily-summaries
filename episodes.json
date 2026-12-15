@@ -1,6 +1,6 @@
 {
- "total": 1208,
- "playable": 1195,
+ "total": 1209,
+ "playable": 1196,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-ai-company-gave-you-feels-bad.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#natebjones-ai-company-gave-you-feels-bad",
    "source_url": "https://www.youtube.com/watch?v=oFqTwZolwws"
+  },
+  {
+   "slug": "632nm-inside-quantum-hardware-ibm-jay-gambetta",
+   "title": "How IBM is Building Scalable Quantum Computers | Jay Gambetta on Nighthawk R3",
+   "channel": "632nm",
+   "date": "2026-12-15",
+   "duration": "2:38",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nm-inside-quantum-hardware-ibm-jay-gambetta.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#632nm-inside-quantum-hardware-ibm-jay-gambetta",
+   "source_url": "https://www.youtube.com/watch?v=_bAjdW2jGsw"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
