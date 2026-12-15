@@ -1,6 +1,6 @@
 {
- "total": 1205,
- "playable": 1192,
+ "total": 1206,
+ "playable": 1193,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-andy-fang-product-market-fit-quarter.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#ycombinator-andy-fang-product-market-fit-quarter",
    "source_url": "https://www.youtube.com/watch?v=cg-hhrSNXtg"
+  },
+  {
+   "slug": "siliconvalleygirl-marissa-mayer-next-big-ai-idea",
+   "title": "Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-15",
+   "duration": "2:58",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-marissa-mayer-next-big-ai-idea.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#siliconvalleygirl-marissa-mayer-next-big-ai-idea",
+   "source_url": "https://www.youtube.com/watch?v=wUjO8qWBHeg"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
