@@ -1,6 +1,6 @@
 {
- "total": 1200,
- "playable": 1187,
+ "total": 1201,
+ "playable": 1188,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-platos-key-platonic-jepa.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#turingpost-platos-key-platonic-jepa",
    "source_url": "https://www.youtube.com/watch?v=kSrX9w-1wCg"
+  },
+  {
+   "slug": "xamualexander-anthropic-levent-lean-proofs-openai",
+   "title": "Anthropic Strikes Back: Levent's lean proofs are out (after OpenAI scooped him)",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-14",
+   "duration": "2:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-anthropic-levent-lean-proofs-openai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#xamualexander-anthropic-levent-lean-proofs-openai",
+   "source_url": "https://www.youtube.com/watch?v=GwWfENkyscA"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
