@@ -1,6 +1,6 @@
 {
- "total": 1199,
- "playable": 1186,
+ "total": 1200,
+ "playable": 1187,
  "episodes": [
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-firing-seven-vps-ro-zach-reitano.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#twist-firing-seven-vps-ro-zach-reitano",
    "source_url": "https://www.youtube.com/watch?v=uRw1VZ7yu6k"
+  },
+  {
+   "slug": "turingpost-platos-key-platonic-jepa",
+   "title": "Do Different AIs Share One Hidden Map? (Plato's Key & Yann LeCun's Platonic JEPA)",
+   "channel": "Turing Post TV",
+   "date": "2026-12-14",
+   "duration": "4:40",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-platos-key-platonic-jepa.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-14.html#turingpost-platos-key-platonic-jepa",
+   "source_url": "https://www.youtube.com/watch?v=kSrX9w-1wCg"
   },
   {
    "slug": "lennyspodcast-jeff-patton-dumb-things-faster",
