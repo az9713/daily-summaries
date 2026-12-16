@@ -1,6 +1,6 @@
 {
- "total": 1215,
- "playable": 1202,
+ "total": 1216,
+ "playable": 1203,
  "episodes": [
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourcery-doug-leone-cyera-monster-company.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#sourcery-doug-leone-cyera-monster-company",
    "source_url": "https://www.youtube.com/watch?v=eWmMNjZKBiI"
+  },
+  {
+   "slug": "a16z-frontier-things-excited-2027",
+   "title": "A few of the things we’re excited about in 2027",
+   "channel": "a16z News",
+   "date": "2026-12-16",
+   "duration": "4:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-frontier-things-excited-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#a16z-frontier-things-excited-2027",
+   "source_url": "https://a16zfrontier.substack.com/p/a-few-of-the-things-were-excited"
   },
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
