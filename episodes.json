@@ -1,6 +1,6 @@
 {
- "total": 1216,
- "playable": 1203,
+ "total": 1217,
+ "playable": 1204,
  "episodes": [
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-frontier-things-excited-2027.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#a16z-frontier-things-excited-2027",
    "source_url": "https://a16zfrontier.substack.com/p/a-few-of-the-things-were-excited"
+  },
+  {
+   "slug": "davidsenra-good-ideas-die-companies-karim-atiyeh-ramp",
+   "title": "Why Good Ideas Die Inside Companies | Karim Atiyeh, Ramp",
+   "channel": "David Senra",
+   "date": "2026-12-16",
+   "duration": "1:57",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-good-ideas-die-companies-karim-atiyeh-ramp.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#davidsenra-good-ideas-die-companies-karim-atiyeh-ramp",
+   "source_url": "https://www.youtube.com/watch?v=LJUTdMoCBTo"
   },
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
