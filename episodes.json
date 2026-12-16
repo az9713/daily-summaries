@@ -1,6 +1,6 @@
 {
- "total": 1209,
- "playable": 1196,
+ "total": 1210,
+ "playable": 1197,
  "episodes": [
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/632nm-inside-quantum-hardware-ibm-jay-gambetta.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#632nm-inside-quantum-hardware-ibm-jay-gambetta",
    "source_url": "https://www.youtube.com/watch?v=_bAjdW2jGsw"
+  },
+  {
+   "slug": "latentspace-harbor-standard-ai-agent-evals-alex-shaw",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "channel": "Latent Space",
+   "date": "2026-12-15",
+   "duration": "2:25",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-harbor-standard-ai-agent-evals-alex-shaw.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-15.html#latentspace-harbor-standard-ai-agent-evals-alex-shaw",
+   "source_url": "https://www.youtube.com/watch?v=RCHv_id4yJU"
   },
   {
    "slug": "sourcery-25-companies-watch-2027-brex-pedro-franceschi",
