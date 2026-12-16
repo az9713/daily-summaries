@@ -1,6 +1,6 @@
 {
- "total": 1212,
- "playable": 1199,
+ "total": 1213,
+ "playable": 1200,
  "episodes": [
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-big-ideas-2027-part-1.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#a16z-big-ideas-2027-part-1",
    "source_url": "https://www.a16z.news/p/big-ideas-2027-part-1"
+  },
+  {
+   "slug": "natebjones-ai-hacking-second-wave-government-servers",
+   "title": "81 Government Servers In Under 13 Hours. This Is What AI Hacking Looks Like Now.",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-16",
+   "duration": "2:38",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-ai-hacking-second-wave-government-servers.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-16.html#natebjones-ai-hacking-second-wave-government-servers",
+   "source_url": "https://www.youtube.com/watch?v=YJRg0mnzS8k"
   },
   {
    "slug": "lennyspodcast-melvin-johnson-google-ai-lead",
