@@ -1,6 +1,6 @@
 {
- "total": 1230,
- "playable": 1217,
+ "total": 1231,
+ "playable": 1218,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twivc-ai-hiring-freeze-stripe-sequoia.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#twivc-ai-hiring-freeze-stripe-sequoia",
    "source_url": "https://www.youtube.com/watch?v=o-ZPcAcyGtc"
+  },
+  {
+   "slug": "madpodcast-kenneth-stanley-riemann-invent",
+   "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+   "channel": "The MAD Podcast with Matt Turck",
+   "date": "2026-12-17",
+   "duration": "2:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/madpodcast-kenneth-stanley-riemann-invent.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#madpodcast-kenneth-stanley-riemann-invent",
+   "source_url": "https://www.youtube.com/watch?v=iCjXAZuK9Zk"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
