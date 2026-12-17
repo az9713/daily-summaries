@@ -1,6 +1,6 @@
 {
- "total": 1224,
- "playable": 1211,
+ "total": 1225,
+ "playable": 1212,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/no-priors-whats-next-ai-2027-rsi-biology-robotics.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#no-priors-whats-next-ai-2027-rsi-biology-robotics",
    "source_url": "https://www.youtube.com/watch?v=mWmSEsssR9Y"
+  },
+  {
+   "slug": "latentspace-state-agent-engineering-langchain",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "channel": "Latent Space",
+   "date": "2026-12-17",
+   "duration": "1:51",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-state-agent-engineering-langchain.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#latentspace-state-agent-engineering-langchain",
+   "source_url": "https://www.youtube.com/watch?v=SX1e13JPYvA"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
