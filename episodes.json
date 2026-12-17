@@ -1,6 +1,6 @@
 {
- "total": 1228,
- "playable": 1215,
+ "total": 1229,
+ "playable": 1216,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/wes-roth-gemini-titanium-wild.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#wes-roth-gemini-titanium-wild",
    "source_url": "https://www.youtube.com/watch?v=gZdKl3qxFuo"
+  },
+  {
+   "slug": "pragmaticengineer-angie-jones-building-ai-agents",
+   "title": "Building AI agents with Angie Jones",
+   "channel": "The Pragmatic Engineer",
+   "date": "2026-12-17",
+   "duration": "3:00",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-angie-jones-building-ai-agents.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#pragmaticengineer-angie-jones-building-ai-agents",
+   "source_url": "https://www.youtube.com/watch?v=ASQOSHacnS8"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
