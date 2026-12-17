@@ -1,6 +1,6 @@
 {
- "total": 1233,
- "playable": 1220,
+ "total": 1234,
+ "playable": 1221,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cleoabram-dario-amodei-big-announcement.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#cleoabram-dario-amodei-big-announcement",
    "source_url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk"
+  },
+  {
+   "slug": "a16z-venture-capital-may-still-be-too-small",
+   "title": "Why Venture Capital May Still Be Too Small",
+   "channel": "a16z",
+   "date": "2026-12-17",
+   "duration": "2:43",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-venture-capital-may-still-be-too-small.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#a16z-venture-capital-may-still-be-too-small",
+   "source_url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
