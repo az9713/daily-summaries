@@ -1,6 +1,6 @@
 {
- "total": 1227,
- "playable": 1214,
+ "total": 1228,
+ "playable": 1215,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nathan-lambert-classical-rl-frontier-llms-modern-rl.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#nathan-lambert-classical-rl-frontier-llms-modern-rl",
    "source_url": "https://www.youtube.com/watch?v=viFNbE11cK8"
+  },
+  {
+   "slug": "wes-roth-gemini-titanium-wild",
+   "title": "Google's Gemini Titanium is WILD...",
+   "channel": "Wes Roth",
+   "date": "2026-12-17",
+   "duration": "3:44",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/wes-roth-gemini-titanium-wild.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#wes-roth-gemini-titanium-wild",
+   "source_url": "https://www.youtube.com/watch?v=gZdKl3qxFuo"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
