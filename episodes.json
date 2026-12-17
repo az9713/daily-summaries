@@ -1,6 +1,6 @@
 {
- "total": 1225,
- "playable": 1212,
+ "total": 1226,
+ "playable": 1213,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-state-agent-engineering-langchain.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#latentspace-state-agent-engineering-langchain",
    "source_url": "https://www.youtube.com/watch?v=SX1e13JPYvA"
+  },
+  {
+   "slug": "a16z-stripe-apis-future",
+   "title": "Stripe & the APIs of the Future",
+   "channel": "a16z News",
+   "date": "2026-12-17",
+   "duration": "2:05",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-stripe-apis-future.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#a16z-stripe-apis-future",
+   "source_url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
