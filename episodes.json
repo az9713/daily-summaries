@@ -1,6 +1,6 @@
 {
- "total": 1234,
- "playable": 1221,
+ "total": 1235,
+ "playable": 1222,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-venture-capital-may-still-be-too-small.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#a16z-venture-capital-may-still-be-too-small",
    "source_url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ"
+  },
+  {
+   "slug": "southparkcommons-building-robotics-company-harder-than-you-think-abhinav-gupta",
+   "title": "Building a Robotics Company Is Harder Than You Think | Abhinav Gupta, Skild AI",
+   "channel": "South Park Commons",
+   "date": "2026-12-17",
+   "duration": "2:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/southparkcommons-building-robotics-company-harder-than-you-think-abhinav-gupta.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#southparkcommons-building-robotics-company-harder-than-you-think-abhinav-gupta",
+   "source_url": "https://www.youtube.com/watch?v=SjRiS7S41HY"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
