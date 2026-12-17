@@ -1,6 +1,6 @@
 {
- "total": 1232,
- "playable": 1219,
+ "total": 1233,
+ "playable": 1220,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-meta-blocks-instinct-agent-wars-bitcoin-cyber-stocks.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#20vc-meta-blocks-instinct-agent-wars-bitcoin-cyber-stocks",
    "source_url": "https://www.youtube.com/watch?v=twwbpWMRvv8"
+  },
+  {
+   "slug": "cleoabram-dario-amodei-big-announcement",
+   "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+   "channel": "Cleo Abram",
+   "date": "2026-12-17",
+   "duration": "2:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cleoabram-dario-amodei-big-announcement.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#cleoabram-dario-amodei-big-announcement",
+   "source_url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
