@@ -1,6 +1,6 @@
 {
- "total": 1235,
- "playable": 1222,
+ "total": 1236,
+ "playable": 1223,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/southparkcommons-building-robotics-company-harder-than-you-think-abhinav-gupta.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#southparkcommons-building-robotics-company-harder-than-you-think-abhinav-gupta",
    "source_url": "https://www.youtube.com/watch?v=SjRiS7S41HY"
+  },
+  {
+   "slug": "thisweekinai-openai-boss-replace-you",
+   "title": "OpenAI Just Gave Your Boss A Way To REPLACE You",
+   "channel": "This Week in AI",
+   "date": "2026-12-17",
+   "duration": "5:17",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/thisweekinai-openai-boss-replace-you.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#thisweekinai-openai-boss-replace-you",
+   "source_url": "https://www.youtube.com/watch?v=RaN2rF_rV8A"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
