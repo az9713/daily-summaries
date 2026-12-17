@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Thursday &middot; December 17, 2026</p>
-        <h1>3 summaries, distilled.</h1>
+        <h1>4 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -411,6 +411,7 @@
         <a class="card" href="#no-priors-whats-next-ai-2027-rsi-biology-robotics"><span class="num">01</span><span><span class="card-title">What&#x27;s Next in AI for 2027? RSI, Biology, Robotics &amp; Cybersecurity</span><span class="card-byline">No Priors · Sarah Guo · Elad Gil</span></span><span class="card-dur">2:45</span><span class="listen-state" data-slug="no-priors-whats-next-ai-2027-rsi-biology-robotics"></span></a>
         <a class="card" href="#latentspace-state-agent-engineering-langchain"><span class="num">02</span><span><span class="card-title">The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</span><span class="card-byline">Latent Space · Harrison Chase · Julia Schottenstein</span></span><span class="card-dur">1:51</span><span class="listen-state" data-slug="latentspace-state-agent-engineering-langchain"></span></a>
         <a class="card" href="#a16z-stripe-apis-future"><span class="num">03</span><span><span class="card-title">Stripe &amp; the APIs of the Future</span><span class="card-byline">a16z News</span></span><span class="card-dur">2:05</span><span class="listen-state" data-slug="a16z-stripe-apis-future"></span></a>
+        <a class="card" href="#nathan-lambert-classical-rl-frontier-llms-modern-rl"><span class="num">04</span><span><span class="card-title">From Classical RL to Frontier LLMs: Async Systems, Score Centering, and &quot;Modern RL&quot;</span><span class="card-byline">Nathan Lambert</span></span><span class="card-dur">2:48</span><span class="listen-state" data-slug="nathan-lambert-classical-rl-frontier-llms-modern-rl"></span></a>
         </div>
       </nav>
     </section>
@@ -677,6 +678,108 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#latentspace-state-agent-engineering-langchain" data-route="article">&larr; Latent Space</a>
         <a class="to-index" href="2026-12-17.html" data-route="index">All summaries</a>
+        <a class="next" href="#nathan-lambert-classical-rl-frontier-llms-modern-rl" data-route="article">Nathan Lambert &middot; From Classical RL to Frontier LLMs: Async Systems, Score Centering, and &quot;Modern RL&quot; &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="nathan-lambert-classical-rl-frontier-llms-modern-rl" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-17.html" data-route="index">&larr; December 17, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">From Classical RL to Frontier LLMs: Async Systems, Score Centering, and &quot;Modern RL&quot; &mdash; December 17, 2026 <span class="dur">&middot; 2:48</span></p>
+        <audio controls preload="none" src="../podcasts/nathan-lambert-classical-rl-frontier-llms-modern-rl.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/nathan-lambert-classical-rl-frontier-llms-modern-rl.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="nathan-lambert-classical-rl-frontier-llms-modern-rl" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="nathan-lambert-classical-rl-frontier-llms-modern-rl"></div>
+        <div class="episode-download"><a href="../podcasts/nathan-lambert-classical-rl-frontier-llms-modern-rl.mp3" download>Download nathan-lambert-classical-rl-frontier-llms-modern-rl.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Nathan Lambert</dd></div>
+        <div><dt>Published</dt><dd>December 17, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=viFNbE11cK8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Nathan Lambert · Async systems, score centering, and modern RL</p>
+        <h2>From Classical RL to Frontier LLMs: Async Systems, Score Centering, and &quot;Modern RL&quot;</h2>
+        <div>
+<p>On Nathan Lambert, From Classical RL to Frontier LLMs: Async Systems, Score Centering, and &quot;Modern RL&quot; argues that frontier reinforcement learning is mostly an engineering, stability, and throughput problem. The core policy gradient math has changed little. What breaks it in practice is the machinery needed to keep large models learning without leaving GPUs idle.</p>
+<p>Lambert developed the lecture during the fall and gave it in person to introductory reinforcement learning classes at Cornell and MIT. His aim is to bridge a course textbook and the debates inside teams that actually train frontier language models.</p>
+<p>The opening overlaps material already in this archive. Lambert says the post-training introduction is similar to his November 28 lecture on post-training research directions, and the implementation section recaps Lecture 4 of his post-training course. The new lecture is distinct because it then derives asynchronous systems, training-inference mismatch, and score centering in detail.</p>
+<p>He defines post-training as the recipes that compose optimizers and data to turn a pretrained model into a useful one. Supervised or instruction fine-tuning and reinforcement learning are tools inside that recipe, not the whole job.</p>
+<p>Training now has three broad stages in his account. Pretraining uses next-token prediction on much of the internet, mid-training and supervised fine-tuning lay foundations, and reinforcement learning puts agents in environments and sandboxes that reward success.</p>
+<p>The outer stages may look most influential, but he warns against neglecting the middle. A good model requires the pieces to be stitched together well.</p>
+<p>InstructGPT supplied the canonical early recipe: supervised fine-tuning on human demonstrations, a reward model learned from preferences, then reinforcement learning against that model. Lambert says the basic infrastructure remains recognizable, while scale has made throughput far more important.</p>
+<p>DeepSeek R1 made large-scale reinforcement learning on verifiable math and coding rewards visible in a fairly open recipe. Rejection sampling, data filtering, supervised fine-tuning, and repetition surrounded the big run.</p>
+<p>Today he sees more complicated organization, including multi-teacher on-policy distillation. Teams build specialist models for areas such as writing, code, math, or agentic finance, use them as synthetic data engines, and combine their strengths into a final model.</p>
+<p>That is complexity at the org-chart level, he says, with only a few new algorithmic ideas. His own work ran from the RLHF era into the DeepSeek-style era, and he wants open research to understand modern agentic post-training better.</p>
+<p>A SemiAnalysis chart he shows has post-training rising from about 10 percent of frontier lab compute around the first quarter of 2025 to an estimated 55 to 60 percent by the first quarter of 2027. Absolute compute is rising at the same time.</p>
+<p>Compute allocation reveals where companies think they can move the needle, Lambert argues. Compute is fungible: it can become data, research agents, or model training.</p>
+<p>He is explicit about what the lecture omits. Data is messy and important, but this hour is about the gap between Sutton and Barto style theory and what practitioners do.</p>
+<p>Notation already shows the shift. In the chat and verifiable-reward era, a prompt went in and a completion was checked. In agentic reinforcement learning, the input is a growing context, and each token is an action taken from that context.</p>
+<p>Classical reinforcement learning has an agent acting in an environment, usually formalized as a Markov decision process. The environment returns a next state and a reward, and ideas such as discounting balance near and distant outcomes.</p>
+<p>Language model training suppressed much of that dynamics. The state is prompt and context, the action is a token, there is often no meaningful transition function, and discounting is usually absent.</p>
+<p>Reinforcement learning from verifiable rewards is prompt driven rather than trial and error in a world. A model generates completions, an answer key or unit tests check them, and the result drives an update.</p>
+<p>Agentic work brings some classical structure back. The model goes back and forth with tools and an environment, perhaps building software over many calls, and Lambert expects older ideas to matter more as agents approach robots and the real world.</p>
+<p>The policy gradient itself has two parts. One term maps parameters to how likely actions become, and a quality term says how good those actions were relative to expectation.</p>
+<p>Log probabilities make the math usable. A trajectory probability is a product over tokens, but in log space that product becomes a sum that a language modeling framework can differentiate.</p>
+<p>Code adds one level of abstraction. Engineers write a loss whose gradient, computed by automatic differentiation, is the policy gradient they want.</p>
+<p>Most implementation code is therefore data loading and manipulation of inputs and outputs to reach roughly one central line. That line combines summed log probabilities with advantages, the quality of each completion or token.</p>
+<p>Lambert calls moving between the math and the code most of the mental work. It is also, he says, a very good interview question.</p>
+<p>Distributed training is where simple ideas start to fail. Actor or inference GPUs generate completions quickly, learner GPUs take higher precision gradient steps, and prompt and results queues connect them under an orchestrator such as Ray.</p>
+<p>Alternating generation and training on one set of GPUs wastes time switching software configurations. Splitting the GPUs removes much of that switching, but a strictly on-policy split still leaves one side idle while the other works.</p>
+<p>The practical answer is to train slightly off policy. While learners update on one batch, generators keep producing data with the previous policy, so updates are often one step old and GPUs stay busy.</p>
+<p>That small scheduling choice breaks a central assumption of introductory policy gradient math. On-policy training requires gradients from exactly the policy that generated the data.</p>
+<p>Asynchronous reinforcement learning works, Lambert says, but it trades gradient accuracy against throughput. Numerical errors can make an update bad enough to crater a run.</p>
+<p>Long-tail rollouts make the problem worse inside each batch. Some problems take far longer than others, and in Olmo 3 his team estimated that about 50 percent of compute would be wasted if stragglers were not handled.</p>
+<p>Agentic training is harder still because tools, external servers, and sandboxes must be managed. Idle slots cannot simply be accepted at frontier scale.</p>
+<p>Inflight updates are the striking solution. Inference runs continuously, empty slots start new sequences, and when learners finish an update, new weights are piped into completions already in progress.</p>
+<p>A single answer can therefore be generated by several versions of the model. Lambert points to PipelineRL as the canonical reference and to the Olmo 3 paper for his team&#x27;s version.</p>
+<p>The interface between actor and learner creates more choices. Inference may run in engines the captions render as VLLM or SG Lang at lower precision, training in Megatron or Torch Titan at higher precision, with different kernels and parallelism.</p>
+<p>Teams can reuse actor probabilities and accept noise, or spend compute recomputing log probabilities in the training framework. Accuracy and speed conflict at many small boundaries.</p>
+<p>Even identical weights can produce different log probabilities in the two frameworks. Lambert&#x27;s point is that infrastructure numerics partly determine the quality of the learning signal.</p>
+<p>Training-inference mismatch names that gap. He uses P for the trainer distribution and Q for the inference or actor distribution.</p>
+<p>Two sources feed the mismatch. Numerics come from kernels, parallelism, and quantization, while staleness comes from asynchronous and inflight updates that leave some generated data behind the learner.</p>
+<p>The mismatch can collapse training. A plot from the score centering paper contrasts vanilla policy gradient, truncated importance sampling, and score centering under that pressure.</p>
+<p>MiniMax offered a simple systems fix in 2025. Comparing trainer and inference token probabilities showed scatter around the ideal diagonal, and running the final language modeling head in FP32 reduced the mismatch a lot.</p>
+<p>Lambert likes such tricks because one team finds them and industry keeps using them. They shrink the numerical gap without eliminating staleness or engine differences.</p>
+<p>Importance sampling is the classical mathematical fix for sampling from the wrong distribution. A ratio reweights data sampled from Q toward the trainer policy P, raising the weight where P was more likely and lowering it where Q was too likely.</p>
+<p>Perfect importance sampling is rarely practical for language models. Per-token noise accumulates, and dividing by a very small probability can make a correction explode.</p>
+<p>Truncated importance sampling caps the ratio. The cap bounds variance but leaves bias, so an identity that works in expectation becomes only a partial solution.</p>
+<p>In code, the correction is another weight in the loss. Token-level and sequence-level versions differ in whether ratios are formed per token or after summing log probabilities over a sequence.</p>
+<p>Mixture-of-experts models need a systems guard as well. If trainer and inference routers choose different experts for the same token, gradients diverge, so routing replay records the inference experts at every layer and reapplies them in training.</p>
+<p>No combination fully solves mismatch, Lambert stresses. Algorithmic and systems imperfections remain, which is why he turns to removing an unwanted term inside the gradient itself.</p>
+<p>The score is the gradient part of the policy gradient, a term from statistics. On policy, its expectation under P is zero: the algorithm has no built-in default direction.</p>
+<p>Under Q, that cancellation fails. The expectation mixes actor sampling with trainer log probabilities, leaving an extra term.</p>
+<p>Decomposing one token at a time shows the structure. On policy, the learning signal is the covariance between advantages and gradients. Off policy, the same signal arrives plus drift tied to the mean advantage.</p>
+<p>That drift is the problem because a mean does not provide the per-token attribution an accurate gradient needs. Score centering subtracts the expected score for each token, making the centered score have zero expectation by construction.</p>
+<p>The derivation then leaves the covariance signal without the drift term. Lambert calls the paper by Marek and Ryabinin elegant because familiar reinforcement learning math and basic algebra expose a modern systems failure.</p>
+<p>Exact centering is expensive. It would require averaging over a vocabulary that can contain as many as 200,000 tokens, in FP32, across many rollout tokens.</p>
+<p>Practice uses approximations. One keeps the top 10 or top 100 next tokens, which usually carry most probability mass. Another samples and stores several extra tokens at each step.</p>
+<p>Score centering and truncated importance sampling are complementary rather than substitutes. One acts inside the policy gradient, the other reweights after it, and Lambert admits he lacks a pithy one-sentence account of exactly how their jobs differ.</p>
+<p>Quantization and staleness do not respond equally. In the paper&#x27;s results as he describes them, either method can handle some quantization effects, while staleness is harder and score centering alone is not enough for stable learning.</p>
+<p>An appendix table summarizes where algorithm innovation now happens: clipping, token versus sequence corrections, and stability management between two systems. The underlying math changes far less than its implementation.</p>
+<p>Lambert is candid about one slide on what score centering really optimizes. He says he needs to relearn it, points to a linked blog post, and promises a description or comment rather than, in his words, spewing confusing things.</p>
+<p>Sampler Replay goes further in his telling. Instead of only correcting at the language modeling head and softmax, it changes gradients so the trainer matches the sampler and inference framework more fully.</p>
+<p>He learned of that paper partly because a past intern was an author. The reversal appeals to him: manipulate the trainer toward inference, rather than only forcing inference information to match the trainer.</p>
+<p>Industry adoption is why score centering gets so much time. Lambert says people told him everybody knew and used the idea, and some resented the paper&#x27;s authors receiving credit, an attitude toward closed science that he dislikes.</p>
+<p>Tinker, a post-training API, added StableReinforce soon after the paper without detailing the objective. A score centering author reverse engineered it using a rank-one LoRA trick that exposed model gradients.</p>
+<p>Comparing those gradients with REINFORCE plus score centering showed an exact match, Lambert says. The implementation used a token-based correction based on eight sampled tokens.</p>
+<p>He calls Tinker popular and useful for post-training big models, but not cheap, and advises getting a grant first. Score centering was also used, he says, in the final reinforcement learning run for the Ripple 65B dense preview model.</p>
+<p>His conclusion is anti-magical. There are very few algorithmic innovations, frontier labs mainly have faster and more stable infrastructure, and open source work is often very representative of frontier practice.</p>
+<p>That should encourage rather than discourage newcomers, he says. Learning the systems is a route to having more influence in AI.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>What precise, testable account separates the bias score centering removes from the bias truncated importance sampling leaves, especially under staleness?</li>
+<li>As agentic rollouts grow longer and more tool dependent, how much asynchrony can a run tolerate before throughput gains are outweighed by drift and collapse risk?</li>
+<li>Will labs publish stability tricks such as score centering earlier, or will open researchers keep having to reverse engineer methods already common in industry?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full English automatic caption track of the exact video itself, fetched through the YouTube player API with the Android 21.02.35 client. A json3 request returned srv3 XML, with 1,592 segments and 10,596 words spanning 0.180 to 3539.249 seconds. The player served the exact title used here, channel Nathan Lambert, and 3,538 seconds; Android 20.10.38 and iOS 20.10.4 agreed, and web-embedded errored. The commission reported a listing duration of 58:57, while the player length is 3,538 seconds. The video was resolved from the channel uploads feed, and its description chapters, Cornell and MIT lecture account, and linked papers match the transcript. Automatic captions contain errors, including garbled names and terms, so names supported by the description are used and uncertain details are not inferred. The introduction overlaps Lambert&#x27;s November 28, 2026 post-training research directions lecture and the implementation section recaps his course Lecture 4, both disclosed above; the asynchronous systems, mismatch, and score centering treatment is distinct. Before building, the live root index, Dec 17 day page, and episodes catalog were read without cloning at pinned main abec0b8e16fcb23868e822dcdebb3bccca1b27de, with 3 Dec 17 cards, root 1227, and 1226 episodes with 1213 playable, and no external card in those checked files. The video ID and title were absent from local entries and that checked live cache; transcript 8-gram overlap against prior local transcripts peaked at 0.0002, with 2 shared 8-grams. There was no separate sponsor read; Lambert promotes his course and book at the end, and the description promotes channel membership, merchandise, the RLHF Book, Interconnects, and Trillium Labs. Compute shares, Olmo 3 waste estimates, paper results, Tinker reverse engineering, Ripple use, and industry adoption claims are attributed to Lambert and the sources he cites and were not independently verified here.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#a16z-stripe-apis-future" data-route="article">&larr; a16z News</a>
+        <a class="to-index" href="2026-12-17.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -690,7 +793,8 @@
       const TITLES = {
       "no-priors-whats-next-ai-2027-rsi-biology-robotics": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
       "latentspace-state-agent-engineering-langchain": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "a16z-stripe-apis-future": "Stripe & the APIs of the Future"
+      "a16z-stripe-apis-future": "Stripe & the APIs of the Future",
+      "nathan-lambert-classical-rl-frontier-llms-modern-rl": "From Classical RL to Frontier LLMs: Async Systems, Score Centering, and \"Modern RL\""
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
