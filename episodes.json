@@ -1,6 +1,6 @@
 {
- "total": 1229,
- "playable": 1216,
+ "total": 1230,
+ "playable": 1217,
  "episodes": [
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-angie-jones-building-ai-agents.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#pragmaticengineer-angie-jones-building-ai-agents",
    "source_url": "https://www.youtube.com/watch?v=ASQOSHacnS8"
+  },
+  {
+   "slug": "twivc-ai-hiring-freeze-stripe-sequoia",
+   "title": "VCs React: AI Hiring Freeze, Vanta Layoffs & Stripe's IPO Standoff",
+   "channel": "This Week in VC",
+   "date": "2026-12-17",
+   "duration": "2:18",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twivc-ai-hiring-freeze-stripe-sequoia.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-17.html#twivc-ai-hiring-freeze-stripe-sequoia",
+   "source_url": "https://www.youtube.com/watch?v=o-ZPcAcyGtc"
   },
   {
    "slug": "a16z-11-investors-biggest-opportunities-ai",
