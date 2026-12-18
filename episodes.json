@@ -1,6 +1,6 @@
 {
- "total": 1242,
- "playable": 1229,
+ "total": 1243,
+ "playable": 1230,
  "episodes": [
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/claude-running-agents-across-uber.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#claude-running-agents-across-uber",
    "source_url": "https://www.youtube.com/watch?v=H7RaHot-U7s"
+  },
+  {
+   "slug": "chamath-starting-business-2027-watch-this",
+   "title": "If You're Starting a Business in 2027, Watch This",
+   "channel": "Chamath Palihapitiya",
+   "date": "2026-12-18",
+   "duration": "5:01",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/chamath-starting-business-2027-watch-this.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#chamath-starting-business-2027-watch-this",
+   "source_url": "https://www.youtube.com/watch?v=FuQXOnB-XUE"
   },
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
