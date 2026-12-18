@@ -1,6 +1,6 @@
 {
- "total": 1239,
- "playable": 1226,
+ "total": 1240,
+ "playable": 1227,
  "episodes": [
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
    "source_url": "https://www.youtube.com/watch?v=DjeNKby4peY"
+  },
+  {
+   "slug": "a16z-blue-owl-lending-to-data-centers-meta",
+   "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+   "channel": "a16z",
+   "date": "2026-12-18",
+   "duration": "4:58",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-blue-owl-lending-to-data-centers-meta.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#a16z-blue-owl-lending-to-data-centers-meta",
+   "source_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4"
   },
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
