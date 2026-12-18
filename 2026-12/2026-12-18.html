@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 18, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Friday &middot; December 18, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#nate-herk-n8n-founder-jan-oberhauser-why-n8n-died"><span class="num">01</span><span><span class="card-title">n8n Founder Explains: Why n8n &quot;Died&quot;</span><span class="card-byline">Nate Herk | AI Automation · Jan Oberhauser</span></span><span class="card-dur">6:01</span><span class="listen-state" data-slug="nate-herk-n8n-founder-jan-oberhauser-why-n8n-died"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="nate-herk-n8n-founder-jan-oberhauser-why-n8n-died" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-18.html" data-route="index">&larr; December 18, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">n8n Founder Explains: Why n8n &quot;Died&quot; &mdash; December 18, 2026 <span class="dur">&middot; 6:01</span></p>
+        <audio controls preload="none" src="../podcasts/nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="nate-herk-n8n-founder-jan-oberhauser-why-n8n-died" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="nate-herk-n8n-founder-jan-oberhauser-why-n8n-died"></div>
+        <div class="episode-download"><a href="../podcasts/nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3" download>Download nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Nate Herk | AI Automation</dd></div>
+        <div><dt>Published</dt><dd>December 18, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=DjeNKby4peY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Nate Herk · Jan Oberhauser on why n8n is not dead</p>
+        <h2>n8n Founder Explains: Why n8n &quot;Died&quot;</h2>
+        <div>
+<p>On Nate Herk | AI Automation, &quot;n8n Founder Explains: Why n8n &quot;Died&quot;&quot; is a sit-down interview with Jan Oberhauser, the founder and chief executive of n8n, the visual workflow automation tool. Herk opens with the question his audience keeps asking him: is n8n dead? Creators who once published n8n videos constantly, Herk included, have largely moved on to coding agents such as Claude Code and Codex, and the silence on YouTube has been easy to mistake for a decline. Oberhauser&#x27;s answer is that the company is doing well, and that what actually died was a particular kind of use case, not the product.</p>
+<p>Oberhauser backs that up with the company&#x27;s current scale, as he reports it. He says n8n has more than 80 community ambassadors, that a community event happens somewhere in the world almost every day, that the company&#x27;s last funding round, with SAP among the investors, valued it at 5.2 billion dollars, and that the team has grown to about 430 people. Organizations he names as users include Mercedes, Meta, and Vodafone. None of those figures, he suggests, belongs to a dying company.</p>
+<p>The real change, he says, is in what people build. The earlier wave was personal automation: hobby projects and individual agents, including his own personal briefing agent, which he admits no longer runs in n8n. The center of gravity has shifted to large organizations building business critical workflows, the kind where they need to be completely sure a process runs reliably, need to understand what it is doing, and need certain actions gated so the automation cannot do them. That kind of work, he notes, is simply not the kind of content that ends up on YouTube these days.</p>
+<p>Herk presses him on the moment the creator economy moved on. Oberhauser says the company noticed coding agents arriving at roughly the same time creators drifted away, and that the internal reaction was a genuine strategic question, much like the one AI itself had posed when it first appeared on their horizon. His view is that tool debates are wrongly framed as either or: in practice, people pick the best tool for each use case. Personal building use cases did move toward coding agents, and n8n decided to embrace that shift rather than fight it, doubling down on the use cases where its users were most successful and adjusting its roadmap accordingly.</p>
+<p>Herk describes his own version of that journey. What drew him to n8n was its visual nature: he could see an automation, find where it broke, and fix it in place. His first use of Claude Code was to help build n8n workflows that still lived inside n8n, but over time some of that work migrated to platforms such as Trigger.dev and Modal, which felt faster. Even so, he credits n8n with teaching him how deterministic flows and evaluations work, an education he needed before the code-first tools made sense to him.</p>
+<p>Asked whether n8n wants back into the creator economy, Oberhauser draws a distinction between the n8n product and n8n the company. The company is evolving from a single product organization into a multi-product one, under the n8n Labs umbrella, with some future products aimed at the community side and others at the enterprise. As an example, he says the company recently released an open source AI assistant that people can self-host, carrying the same ownership and trust advantages as the core product into a category where those qualities fit better.</p>
+<p>Much of the conversation turns on why n8n is self-hostable at all. Oberhauser says it began with ownership: he wanted a product people could genuinely own, with wide adoption and no need to build a cloud business first. Self-hosting turned out to matter far more than he expected, especially for enterprises. Companies care where their data resides and who can access it, and with sensitive data, a hosted product forces them either to poke a hole in their firewall or to hand over access. A self-hosted tool still runs on cloud infrastructure, usually in the customer&#x27;s own AWS account, so it keeps the scaling advantages of the cloud while the customer keeps control. In the AI era, he argues, that ownership matters even more, because users have to trust what a product does with their information, and a tool installed on their own server cannot quietly disappear or go down tomorrow.</p>
+<p>On who uses the product, Oberhauser says the audience is drifting slightly less technical. The visual interface always lowered the barrier, but building was still the hardest part, and now many users no longer build manually at all: they build through the AI assistant built into n8n, or through an MCP connection. That, he says, marries the simplicity of describing what you want, the way people use Claude Code, with the auditability, reliability, and self-hosting of n8n. It also matters for agencies and consultants: when something built for a client breaks, the client wants to open it up, understand it, and fix it themselves, rather than wait days for a developer, and a visual workflow makes that possible in a way a code solution does not.</p>
+<p>The moat question gets the longest answer. Herk asks what stops anyone from copying n8n now that features are so easy to clone. Oberhauser concedes that cloning is easier than ever, and easier still against open source code, since anyone can point a coding agent at the codebase; but closed source products are barely safer, because a competitor can describe what a product does and rebuild it. If building is no longer the hard part, he argues, the durable advantages are trust, community, and distribution. n8n has been around for years, has a large community that gets real value from it, holds enterprise relationships alongside its individual and small business users, and is, in his words, very well financed and profitable right now, which lets it think long term instead of lurching toward the next funding round. He says he would choose open source again if he started today, and advises others to do the same.</p>
+<p>Herk then asks the practical version of the question: what about someone who needs income this month and cannot afford to give a product away? Oberhauser answers with his own history. The first version of n8n took him a year and a half to two years to write; today, he says, a coding agent could produce it in about a week. He had a wife and a child to support and could not work on it full time, so he freelanced three days a week at another startup and built n8n on the side. His point is that the economics have flipped: a coding agent subscription within most people&#x27;s reach, plus cheap and capable open source models, means someone can keep a full time job and still build something substantial in the evenings, provided they are driven and accept a leaner lifestyle for a while. He is candid that his situation was lucky, since three days of developer work paid what others earn in seven.</p>
+<p>On what is next, Oberhauser is deliberately vague about specifics. He says the company&#x27;s bets are on the things that will not go away no matter how models develop: giving direction and conveying intent, controlling who can access what, and trust. n8n Labs is running multiple experiments, building more internally than it releases, killing most of them, and doubling down on whichever ones users get the most value from. He also describes the whole organization as builders, and says the company uses tools such as Claude Code heavily internally, choosing each tool where it makes sense so the team can move faster than before.</p>
+<p>The closing advice is about value before money. Oberhauser thanks creators like Herk, saying n8n would not have succeeded without them, and describes the relationship as a genuine win-win: creators built audiences, more people discovered and used the product, and the community got good content. His advice to people starting out is to think early about how to provide value for others rather than how to extract money from a product, because if people get value, monetization tends to follow, and plenty of people then have an interest in keeping the product alive. Build something you actually care about, he says, and make sure people succeed with what you build.</p>
+<p>Herk closes by agreeing that n8n is not dead, even if its moment in the YouTube sun has passed for now. A deterministic automation, he argues, should work the same wherever it is built; what n8n still offers, and code tools struggle to match, is the visual nature that lets a non-specialist see what an automation does and repair it when it breaks.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>As coding agents absorb more personal and small scale building, will the enterprise reliability niche Oberhauser describes stay large enough to carry n8n&#x27;s growth on its own?</li>
+<li>Can trust, community, and distribution really hold as a moat when a funded competitor can clone the product itself in weeks?</li>
+<li>Will n8n Labs&#x27; multi-product experiments produce a second hit, or will the core workflow tool remain the company&#x27;s only major product?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full English automatic captions of the exact 1,607 second video itself, fetched as json3 through yt-dlp (the en-orig automatic track), giving 854 segments and 5,946 words spanning 0.079 to 1609.269 seconds, saved verbatim to the build record and read in full before writing. The yt-dlp default and TV embedded clients agreed on the exact player served title used here, the channel name Nate Herk | AI Automation, and the 1,607 second duration, and YouTube&#x27;s oEmbed record agreed on the title and author; the Android and iOS clients returned no usable formats in yt-dlp for this fresh upload. This is the player title, not a retitle: the video was commissioned as a bare URL with no screenshot or listing title to differ from. The description names the guest as Jan Oberhauser, founder and CEO of n8n, and its chapter list matches the conversation&#x27;s structure. Automatic captions repeatedly garble the product name, rendering n8n as NaNoWriMo, NN, and similar, and render the guest&#x27;s first name as Yann; published spellings are used in this summary, so the product is n8n and the guest is Jan Oberhauser throughout. The captions also render the name of the company&#x27;s recently released self-hostable AI assistant unclearly, and Herk&#x27;s guesses at the Labs name differ, so this summary describes that product without naming it. Figures Oberhauser cites, including the 5.2 billion dollar valuation, about 430 employees, more than 80 ambassadors, and the named enterprise users, are his statements in the interview, not independently verified here, and one audience size figure in the captions was too garbled to report responsibly, so it is omitted. The video ID and title were absent from local entries, and transcript 8-gram overlap against all prior local transcripts peaked at 2 shared grams, about 0.034 percent, so this is a distinct video, not a repeat of any earlier Nate Herk episode or n8n coverage. The video&#x27;s description carries Herk&#x27;s own promotions, including his AI OS template, his Skool communities, and sponsor links for a voice to text tool and a hosting provider; there is no separate sponsor read inside the interview itself. This card is dated December 18, 2026, the day Simon commissioned it.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-18.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 18, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died": "n8n Founder Explains: Why n8n \"Died\""
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
