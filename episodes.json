@@ -1,7 +1,19 @@
 {
- "total": 1238,
- "playable": 1225,
+ "total": 1239,
+ "playable": 1226,
  "episodes": [
+  {
+   "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
+   "title": "n8n Founder Explains: Why n8n \"Died\"",
+   "channel": "Nate Herk | AI Automation",
+   "date": "2026-12-18",
+   "duration": "6:01",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nate-herk-n8n-founder-jan-oberhauser-why-n8n-died.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
+   "source_url": "https://www.youtube.com/watch?v=DjeNKby4peY"
+  },
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
    "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
