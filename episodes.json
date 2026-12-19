@@ -1,6 +1,6 @@
 {
- "total": 1253,
- "playable": 1240,
+ "total": 1254,
+ "playable": 1241,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/willphillips-24h-nuclear-fusion-startup-ai-boom.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#willphillips-24h-nuclear-fusion-startup-ai-boom",
    "source_url": "https://www.youtube.com/watch?v=pd-BCSNYurE"
+  },
+  {
+   "slug": "dave-blundin-army-ranger-to-ai-ceo-3x-headcount-brian-elliott-blitzy",
+   "title": "Army Ranger to AI CEO: 3x Headcount in 6 Months | w/ Dave Blundin & Brian Elliott of Blitzy",
+   "channel": "Dave Blundin",
+   "date": "2026-12-19",
+   "duration": "8:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/dave-blundin-army-ranger-to-ai-ceo-3x-headcount-brian-elliott-blitzy.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#dave-blundin-army-ranger-to-ai-ceo-3x-headcount-brian-elliott-blitzy",
+   "source_url": "https://www.youtube.com/watch?v=h-O1SQfJgy4"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
