@@ -1,6 +1,6 @@
 {
- "total": 1254,
- "playable": 1241,
+ "total": 1255,
+ "playable": 1242,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/dave-blundin-army-ranger-to-ai-ceo-3x-headcount-brian-elliott-blitzy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#dave-blundin-army-ranger-to-ai-ceo-3x-headcount-brian-elliott-blitzy",
    "source_url": "https://www.youtube.com/watch?v=h-O1SQfJgy4"
+  },
+  {
+   "slug": "quanta-year-mathematics-changed-forever",
+   "title": "The Year Mathematics Changed Forever",
+   "channel": "Quanta Magazine",
+   "date": "2026-12-19",
+   "duration": "8:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/quanta-year-mathematics-changed-forever.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#quanta-year-mathematics-changed-forever",
+   "source_url": "https://www.youtube.com/watch?v=PFJg8_-cTds"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
