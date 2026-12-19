@@ -1,6 +1,6 @@
 {
- "total": 1249,
- "playable": 1236,
+ "total": 1250,
+ "playable": 1237,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-scaling-discovery-requires-forgetting-resetting-research-agents.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#latentspace-scaling-discovery-requires-forgetting-resetting-research-agents",
    "source_url": "https://www.youtube.com/watch?v=Ucpm6iBgqHI"
+  },
+  {
+   "slug": "turingpost-370-jepa-papers-one-year",
+   "title": "370 JEPA Papers in One Year: \"Completely Solved\" or \"Just SVD\"?",
+   "channel": "Turing Post TV",
+   "date": "2026-12-19",
+   "duration": "7:18",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-370-jepa-papers-one-year.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#turingpost-370-jepa-papers-one-year",
+   "source_url": "https://www.youtube.com/watch?v=eVI9cKFtUjc"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
