@@ -1,6 +1,6 @@
 {
- "total": 1250,
- "playable": 1237,
+ "total": 1251,
+ "playable": 1238,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingpost-370-jepa-papers-one-year.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#turingpost-370-jepa-papers-one-year",
    "source_url": "https://www.youtube.com/watch?v=eVI9cKFtUjc"
+  },
+  {
+   "slug": "20vc-ed-lando-pre-seed-funds-dont-make-sense",
+   "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
+   "channel": "20VC with Harry Stebbings",
+   "date": "2026-12-19",
+   "duration": "11:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-ed-lando-pre-seed-funds-dont-make-sense.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#20vc-ed-lando-pre-seed-funds-dont-make-sense",
+   "source_url": "https://www.youtube.com/watch?v=JEXN5KyWSNk"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
