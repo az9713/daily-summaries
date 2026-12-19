@@ -1,6 +1,6 @@
 {
- "total": 1255,
- "playable": 1242,
+ "total": 1256,
+ "playable": 1243,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/quanta-year-mathematics-changed-forever.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#quanta-year-mathematics-changed-forever",
    "source_url": "https://www.youtube.com/watch?v=PFJg8_-cTds"
+  },
+  {
+   "slug": "rajshamani-santo-ficili-maserati-ceo-sports-cars",
+   "title": "Maserati CEO Reveals What It Takes To Win In The Car Industry | FO603 Raj Shamani",
+   "channel": "Raj Shamani",
+   "date": "2026-12-19",
+   "duration": "10:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/rajshamani-santo-ficili-maserati-ceo-sports-cars.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#rajshamani-santo-ficili-maserati-ceo-sports-cars",
+   "source_url": "https://www.youtube.com/watch?v=5H0IvIbBVx8"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
