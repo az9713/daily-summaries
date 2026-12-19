@@ -1,6 +1,6 @@
 {
- "total": 1243,
- "playable": 1230,
+ "total": 1244,
+ "playable": 1231,
  "episodes": [
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/chamath-starting-business-2027-watch-this.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#chamath-starting-business-2027-watch-this",
    "source_url": "https://www.youtube.com/watch?v=FuQXOnB-XUE"
+  },
+  {
+   "slug": "turing-worlds-best-young-mathematicians-age-ai-math",
+   "title": "They Are World's Best Young Mathematicians in Age of AI Math",
+   "channel": "Turing",
+   "date": "2026-12-18",
+   "duration": "6:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turing-worlds-best-young-mathematicians-age-ai-math.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#turing-worlds-best-young-mathematicians-age-ai-math",
+   "source_url": "https://www.youtube.com/watch?v=c1gIL_iCSRY"
   },
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
