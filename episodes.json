@@ -1,6 +1,6 @@
 {
- "total": 1251,
- "playable": 1238,
+ "total": 1252,
+ "playable": 1239,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-ed-lando-pre-seed-funds-dont-make-sense.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#20vc-ed-lando-pre-seed-funds-dont-make-sense",
    "source_url": "https://www.youtube.com/watch?v=JEXN5KyWSNk"
+  },
+  {
+   "slug": "mts-robotics-much-easier-next-year-matei-zaharia",
+   "title": "Robotics Gets Much Easier Next Year | Matei Zaharia",
+   "channel": "MTS",
+   "date": "2026-12-19",
+   "duration": "5:20",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-robotics-much-easier-next-year-matei-zaharia.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#mts-robotics-much-easier-next-year-matei-zaharia",
+   "source_url": "https://www.youtube.com/watch?v=UlRHLVPpkm8"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
