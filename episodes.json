@@ -1,6 +1,6 @@
 {
- "total": 1244,
- "playable": 1231,
+ "total": 1245,
+ "playable": 1232,
  "episodes": [
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turing-worlds-best-young-mathematicians-age-ai-math.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#turing-worlds-best-young-mathematicians-age-ai-math",
    "source_url": "https://www.youtube.com/watch?v=c1gIL_iCSRY"
+  },
+  {
+   "slug": "xamualexander-peer-review-broken-academic-conferences-overwhelmed",
+   "title": "Peer review is BROKEN and academic conferences are overwhelmed",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-18",
+   "duration": "9:01",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-peer-review-broken-academic-conferences-overwhelmed.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-18.html#xamualexander-peer-review-broken-academic-conferences-overwhelmed",
+   "source_url": "https://www.youtube.com/watch?v=vbWwmWNXgTc"
   },
   {
    "slug": "no-priors-whats-next-ai-2027-rsi-biology-robotics",
