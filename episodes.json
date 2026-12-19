@@ -1,6 +1,6 @@
 {
- "total": 1252,
- "playable": 1239,
+ "total": 1253,
+ "playable": 1240,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-robotics-much-easier-next-year-matei-zaharia.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#mts-robotics-much-easier-next-year-matei-zaharia",
    "source_url": "https://www.youtube.com/watch?v=UlRHLVPpkm8"
+  },
+  {
+   "slug": "willphillips-24h-nuclear-fusion-startup-ai-boom",
+   "title": "24h Inside a $1B-Backed Nuclear Fusion Startup Trying to Power the AI Boom",
+   "channel": "Will Phillips",
+   "date": "2026-12-19",
+   "duration": "6:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/willphillips-24h-nuclear-fusion-startup-ai-boom.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#willphillips-24h-nuclear-fusion-startup-ai-boom",
+   "source_url": "https://www.youtube.com/watch?v=pd-BCSNYurE"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
