@@ -1,6 +1,6 @@
 {
- "total": 1256,
- "playable": 1243,
+ "total": 1257,
+ "playable": 1244,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/rajshamani-santo-ficili-maserati-ceo-sports-cars.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#rajshamani-santo-ficili-maserati-ceo-sports-cars",
    "source_url": "https://www.youtube.com/watch?v=5H0IvIbBVx8"
+  },
+  {
+   "slug": "ycrootaccess-airtable-founder-building-ai-teams-small-businesses",
+   "title": "Airtable’s Founder Is Building AI Teams for Small Businesses",
+   "channel": "YC Root Access (Y Combinator)",
+   "date": "2026-12-19",
+   "duration": "8:36",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycrootaccess-airtable-founder-building-ai-teams-small-businesses.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#ycrootaccess-airtable-founder-building-ai-teams-small-businesses",
+   "source_url": "https://www.youtube.com/watch?v=Al3Qfuib04I"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
