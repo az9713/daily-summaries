@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 19, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Saturday &middot; December 19, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#a16z-frontier-p-vs-np-five-worlds"><span class="num">01</span><span><span class="card-title">P vs. NP and the five worlds</span><span class="card-byline">a16z Frontier · Tim Roughgarden · Robert Hackett</span></span><span class="card-dur">5:19</span><span class="listen-state" data-slug="a16z-frontier-p-vs-np-five-worlds"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="a16z-frontier-p-vs-np-five-worlds" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-19.html" data-route="index">&larr; December 19, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">P vs. NP and the five worlds &mdash; December 19, 2026 <span class="dur">&middot; 5:19</span></p>
+        <audio controls preload="none" src="../podcasts/a16z-frontier-p-vs-np-five-worlds.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/a16z-frontier-p-vs-np-five-worlds.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="a16z-frontier-p-vs-np-five-worlds" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="a16z-frontier-p-vs-np-five-worlds"></div>
+        <div class="episode-download"><a href="../podcasts/a16z-frontier-p-vs-np-five-worlds.mp3" download>Download a16z-frontier-p-vs-np-five-worlds.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Author</dt><dd>a16z Frontier</dd></div>
+        <div><dt>Published</dt><dd>December 19, 2026</dd></div>
+        <a class="watch" href="https://a16zfrontier.substack.com/p/are-we-living-in-a-computational" target="_blank" rel="noopener noreferrer">Read the piece</a>
+      </dl>
+      <article>
+        <p class="topic">a16z Frontier · Tim Roughgarden · Robert Hackett on P vs. NP, Impagliazzo's five worlds, and cryptography</p>
+        <h2>P vs. NP and the five worlds</h2>
+        <div>
+<p>On a16z Frontier, &quot;P vs. NP and the five worlds&quot; by Tim Roughgarden, Robert Hackett, and a16z Frontier is a short written tour of the oldest open question in computer science, organized around a 1995 thought experiment that splits the possible answers into five worlds. Its closing argument is that, at least by feel, we may already be living in two of them at once.</p>
+<p>The hero image sets the frame. Under a small green label reading &quot;P vs. NP&quot; and a large white title, &quot;The 5 worlds of computing,&quot; five wireframe globes overlap in a row on a dark brown field. The globes fill with bright green as the eye moves right, the first an empty outline and the last almost solid, and each is labeled underneath: Algorithmica, Heuristica, Pessiland, Minicrypt, Cryptomania.</p>
+<p>The question itself is simple once the notation is stripped away. If a computer can quickly check an answer, can it also quickly find one?</p>
+<p>The piece opens with Sudoku. You might spend all morning solving a puzzle while a friend checks your finished grid in thirty seconds. Checking feels easier than finding, but nobody has proved that it is: even for Sudoku, no one has ruled out an efficient method that solves every puzzle, however large the grids get.</p>
+<p>AI is the reason the question feels urgent again. It is getting very good at finding shortcuts: eradicating bugs from code, producing work of striking quality, solving Olympiad geometry problems. More and more, you can tell a computer what would count as a solution and let it work out the rest.</p>
+<p>The tension is that we want shortcuts only for some puzzles. We would love them for computational biology, chemistry, and science generally. We need the puzzles designed to protect us to stay impregnable, because much of modern cryptography rests on the assumption that P is not equal to NP: for some problems, answers are easy to check and no shortcut can find one quickly every time.</p>
+<p>Most computer scientists believe that is the case. The piece cites an informal poll published in 2019 in which 109 of 124 respondents sided with P not equal to NP. But it adds a subtlety that drives everything after: even if hard puzzles exist, that alone is not enough for cryptography. We have to be able to produce hard puzzles reliably, on demand, each with a solution the creator knows and nobody else can find.</p>
+<p>That is where Russell Impagliazzo comes in. In 1995, the computer scientist proposed five possible worlds to explore where hard problems turn up and whether we can use them to keep secrets. The piece invites readers to decide, as they go, which world they think we live in, and which one they hope we live in.</p>
+<p>A second graphic, placed before the tour begins, compresses the whole framework into a table titled &quot;The five worlds of P vs. NP.&quot; Four questions run across the top: do hard puzzles exist, can you efficiently generate them, can you efficiently generate them with an answer key, and can two strangers establish a shared secret in public? Each world answers one more question yes than the world before it, and the yes answers are lit in bright green, so the table fills like a staircase. Algorithmica answers no to all four. Heuristica adds only the first yes: hard puzzles exist. Pessiland adds the second: they can be generated. Minicrypt adds the third: they can be generated with an answer key. Cryptomania alone answers yes to all four. A footnote defines a puzzle as a problem, like Sudoku, whose solution can be checked efficiently even if finding it is hard.</p>
+<p>The first world is Algorithmica. If a computer can quickly check a solution, it can also quickly find one, which is what we would get if P equals NP. Impagliazzo imagined what this would mean for programming: you could specify what a correct output should look like and, as long as the computer could easily check that the output met your specifications, leave it to figure out how to produce it. The piece&#x27;s verdict is that he basically anticipated vibe coding decades early.</p>
+<p>A sidebar then slows down the word &quot;quickly.&quot; The P in P vs. NP stands for polynomial time: the number of steps grows no faster than some fixed power of the input size, n. In that sense even n to the 100th power counts as mathematically efficient, although for an input of size 10 it means 10 to the 100th steps, far more than the number of atoms in the observable universe, about 10 to the 80th. Computer scientists call such algorithms galactic. So even if P equals NP, a practical shortcut might still elude us.</p>
+<p>The second world is Heuristica. Some puzzles really are hard. The trouble is that they are also hard to come up with. The piece tells this world through a recurring pair: Professor Grouse, determined to stump his star pupil, the young mathematician Carl Friedrich Gauss. Grouse might spend a week devising a problem that takes Gauss a day. But if Grouse writes a program to churn out puzzles instead, the bind appears: whatever efficient method he finds for generating puzzles, a computer can solve them quickly on average.</p>
+<p>A sidebar explains why one hard puzzle is not enough. Messaging apps need to spin up fresh encryption keys on demand, each taking a fraction of a second to produce and a prohibitively long time for an eavesdropper to crack. In Heuristica, if Grouse can mass-produce the puzzles, Gauss can mass-produce the answers.</p>
+<p>The third world is Pessiland, and it earns its name. Grouse can walk into class every morning with a fresh problem hard enough to stump Gauss. The hitch is that when Gauss gives up and asks how to solve it, Grouse is stumped too. Starting from the answer does not help, because in Pessiland Gauss can quickly crack any puzzle built around a known solution. The only puzzles that stump him are ones nobody, not even Grouse, knows the answers to.</p>
+<p>Even here, one secret-keeping tool survives. A sidebar notes that a one-time pad works even against an eavesdropper with unlimited computing power. The catch is logistics: the two correspondents must agree in advance on a truly random secret key as long as the message, and a reply needs a fresh key. Washington and Moscow actually did this for their Cold War hotline, exchanging keying tapes through their embassies. It worked for two governments sharing one hotline. The piece asks us to imagine doing it for every website we visit.</p>
+<p>The fourth world is Minicrypt, where Grouse can finally stump Gauss and supply an answer key. The ingredient is a one-way function: easy to compute, hard to reverse. Grouse can quickly turn an answer into a puzzle Gauss would be hard-pressed to solve. That is enough to build digital signatures, which the piece illustrates with software updates: your laptop can verify the developer&#x27;s signature on the exact version being downloaded, while the developer keeps the signing key secret. In Minicrypt you can also encrypt reams of correspondence with a single short secret key. What you still cannot do is exchange that key without a private channel in the first place.</p>
+<p>A sidebar returns to Sudoku for the world&#x27;s most playful trick. Suppose your friend wants proof that you solved the puzzle but still wants to play it without spoilers. In Minicrypt, a zero-knowledge proof lets you convince your friend that you know a solution without giving away a single square. Researchers have even worked out how to do this with playing cards.</p>
+<p>The fifth world is Cryptomania. The piece stages it as a show: invite two strangers, Alice and Bob, ask them to agree on a secret key on the air, record everything their computers exchange, and publish a full transcript for any eavesdropper who wants it. By the end, Alice and Bob know the key and the rest of us are out of luck. That is the remarkable property of public-key cryptography, and if you are reading the piece on the web, your browser and a server did something much like it. A short sidebar adds that signatures also answer the identity question: you can have a beautifully encrypted conversation with the wrong person, so your browser checks the website&#x27;s certificate and verifies the server&#x27;s signature on the exchange.</p>
+<p>So which world are we in? The piece is honest: we do not know. In 1995, Impagliazzo described Cryptomania as the one closest to the real world, and it is the world most people are still betting we live in today.</p>
+<p>The closing move asks the opposite question: not which world we are in, but which one we should hope for. Tim&#x27;s version is the opposite of Pessiland. In Pessiland, we get stuck on problems we would love to solve, and all that difficulty buys us precious little privacy. Turn it around, and you get a world where computers can solve most problems, except for the ones we use to keep secrets.</p>
+<p>The piece says you can feel that world today. Prompt an AI, tell your computer what you want, and it generates the code, much as Impagliazzo imagined in Algorithmica. Then send that code privately to a friend over an encrypted messaging app, and you are counting on a little Cryptomania too. It is a world that feels like P equals NP everywhere except where we desperately need P not equal to NP.</p>
+<p>Roughgarden names this hoped-for world Goldiland: a cozy corner of Cryptomania where the climate is just right. For now, at least, we seem to be living in it, though the piece closes by noting that how long it lasts is anyone&#x27;s guess.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>The best-of-both-worlds picture rests on a feeling: everyday problems behave as if they are easy while cryptographic problems stay hard. As AI gets better at hunting for shortcuts, what evidence would tell us whether that split is a stable fact about the world rather than a lucky stretch?</li>
+<li>The five worlds are all-or-nothing mathematical possibilities, yet the piece&#x27;s optimism lives in the gap between mathematical efficiency and practical efficiency, the galactic-algorithm loophole. How much of modern cryptography&#x27;s safety margin actually sits inside that gap?</li>
+<li>If nobody knows which world we live in, and the worlds differ mainly in what kinds of secrets can be kept, how should builders today weigh the Minicrypt-style tools that need only one-way functions against the Cryptomania-style tools that need more?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded in the full public article at a16z Frontier (a16zfrontier.substack.com), read in full through the page extraction and the Substack API, which lists the piece as public for everyone with no paywall, gives a word count of 1,966, names Tim Roughgarden, Robert Hackett, and a16z Frontier in its byline data, and dates it December 19, 2026. The card is dated December 19, 2026, the day it was commissioned, which is also the source publication date. The piece carries two images, the five-globes hero and the five-worlds table, and neither carried alt text or a caption, so both were read directly from the published image files and are covered above in article order, using only what the graphics themselves print. This piece is a companion to the a16z Frontier show conversation with Roughgarden published as the December 6, 2026 card &quot;Why Everyone&#x27;s Talking About P vs. NP, and Why It Matters for Cryptography (ft. Tim Roughgarden),&quot; and the article itself closes by pointing readers to that conversation. The overlap is real but conceptual: a wording comparison found only 1 shared 8-gram out of 1,992 in this article against the conversation&#x27;s full transcript (0.05 percent) and no shared 10-grams, so this is a distinct written piece rather than a rewording of the episode. It shares the five-worlds framework and several illustrations with the conversation, including Sudoku, galactic algorithms, the one-time pad, and the best-of-both-worlds conclusion, while its own material includes the Professor Grouse and Gauss framing, the Goldiland coinage, the 2019 poll figure, the Cold War hotline and playing-card sidebars, and the two graphics; the conversation&#x27;s news material, including the VP versus VNP lower-bound result and the quantum discussion, does not appear here. All claims, including the poll figure and the historical details, are reported as the article presents them and not independently verified.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-19.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 19, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "a16z-frontier-p-vs-np-five-worlds": "P vs. NP and the five worlds"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
