@@ -1,6 +1,6 @@
 {
- "total": 1248,
- "playable": 1235,
+ "total": 1249,
+ "playable": 1236,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/interconnects-anthropic-guardrails-open-science.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#interconnects-anthropic-guardrails-open-science",
    "source_url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+  },
+  {
+   "slug": "latentspace-scaling-discovery-requires-forgetting-resetting-research-agents",
+   "title": "Scaling Discovery Requires Forgetting: Resetting Research Agents | Paper Club",
+   "channel": "Latent Space TV",
+   "date": "2026-12-19",
+   "duration": "6:13",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-scaling-discovery-requires-forgetting-resetting-research-agents.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#latentspace-scaling-discovery-requires-forgetting-resetting-research-agents",
+   "source_url": "https://www.youtube.com/watch?v=Ucpm6iBgqHI"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
