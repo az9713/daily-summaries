@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 20, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Sunday &middot; December 20, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#xamualexander-rank-bsd-millenium-solved-comments-breakthrough"><span class="num">01</span><span><span class="card-title">The Rank BSD millenium math problem is SOLVED: comments on this breakthrough</span><span class="card-byline">Dr. Samuel Allen Alexander</span></span><span class="card-dur">4:24</span><span class="listen-state" data-slug="xamualexander-rank-bsd-millenium-solved-comments-breakthrough"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="xamualexander-rank-bsd-millenium-solved-comments-breakthrough" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-20.html" data-route="index">&larr; December 20, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">The Rank BSD millenium math problem is SOLVED: comments on this breakthrough &mdash; December 20, 2026 <span class="dur">&middot; 4:24</span></p>
+        <audio controls preload="none" src="../podcasts/xamualexander-rank-bsd-millenium-solved-comments-breakthrough.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/xamualexander-rank-bsd-millenium-solved-comments-breakthrough.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="xamualexander-rank-bsd-millenium-solved-comments-breakthrough" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="xamualexander-rank-bsd-millenium-solved-comments-breakthrough"></div>
+        <div class="episode-download"><a href="../podcasts/xamualexander-rank-bsd-millenium-solved-comments-breakthrough.mp3" download>Download xamualexander-rank-bsd-millenium-solved-comments-breakthrough.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Dr. Samuel Allen Alexander</dd></div>
+        <div><dt>Published</dt><dd>December 20, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=C9OBAqApLpM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Dr. Samuel Allen Alexander, filmed at an airport between flights, reads the early reaction to OpenAI's announcement that the rank Birch and Swinnerton-Dyer conjecture is solved, covering the dispute over whether solving the rank part alone settles the Millennium Prize statement, a Hacker News explainer of rank and the Hasse-Weil L-function, the prediction that Hodge will fall last in March 2027, and arithmetic tensor geometry as the tool behind the recent run of results</p>
+        <h2>The Rank BSD millenium math problem is SOLVED: comments on this breakthrough</h2>
+        <div>
+<p>On Dr. Samuel Allen Alexander, &quot;The Rank BSD millenium math problem is SOLVED: comments on this breakthrough&quot; is a follow-up filmed at an airport, between flights. Alexander, a mathematician and philosopher, had posted a five minute video about OpenAI&#x27;s announcement that the Birch and Swinnerton-Dyer conjecture is solved just before his previous flight took off. Now, waiting for his next plane, he reads the announcement&#x27;s abstract once more and then works through the early reaction: comments on his own video, a Hacker News thread, and the mathematics subreddit, reacting to each in his usual dry register.</p>
+<p>He opens with the framing that has run through his recent videos: in the video&#x27;s telling, three Clay Mathematics Institute Millennium Prize problems have now fallen in 2026, each of them to AI, and this announcement is the third. The paper behind it runs to 896 pages, which he jokes he will have to save until he is out of the airport. The abstract states the claim as rank equality: for every elliptic curve over the rational numbers, the rank of the curve equals the order of vanishing of its L-function at s equals one.</p>
+<p>The first comments he reads are on his own earlier video, and they open a genuine dispute about what exactly has been solved. A commenter he reads first, Gregory Morse, calls the news untrue: the rank part of the conjecture was solved, he says, but the exact leading coefficient formula for general elliptic curves over the rationals remains open, and misinformation is everywhere, just as Yang-Mills is, in his words, half a solve. Alexander notes that there seem to be different versions of the conjecture depending on who is asked, and that Andrew Wiles, who wrote the official problem statement for the Clay Institute, was somewhat ambiguous in it. The consensus forming in the thread, he says, is that the version the prize is offered for has been solved.</p>
+<p>The replies sharpen both sides. David Jao answers that the rank portion alone is already enough to resolve the congruent number problem, which is a pretty big deal. Another commenter replies that the Millennium Prize statement is the rank statement, and that it does not require finding the coefficient. Morse pushes back in turn: Wiles&#x27; statement gives the rank conjecture followed by a long remark and never explicitly says what is needed, leaving a big gray area, and the fuller statement of the conjecture adds points and remarks that also must be solved. For the prize, he concedes, a confirmed proof of the stated problem may be enough; for a video title that simply says the BSD conjecture, he insists it is not. Alexander&#x27;s verdict is wry: mathematicians, in this instance, are not being their characteristic clear selves, and that is probably why OpenAI labels its result the rank conjecture of BSD rather than the conjecture plain and simple. They are, he says, skirting around this minefield.</p>
+<p>On Hacker News, the first commenter he reads asks for someone to talk about the math rather than the AI for a second, admitting the conjecture is more than a bit above them. Alexander sympathizes: six months ago he would have felt unqualified to discuss such a development at all, since it is not his area, but the AI mathematics revolution has changed what a human commentator adds. If you want a grandmaster, he says, go ask an AI; neither he nor Terence Tao can compete with one now, so he is as qualified to talk about this as Tao is.</p>
+<p>Another Hacker News commenter takes up the explanation challenge, and Alexander reads the attempt with approval. An elliptic curve, the comment explains, is a curve given by an equation like y squared equals x cubed plus a x plus b, with a and b rational numbers in the case that matters here. If you have two rational points on the curve, you can usually generate a third by drawing a line between them and finding the next intersection, or by reflecting, or by drawing a tangent. You can reach all the rational solutions this way, but you may need several starting points, and the number of starting points needed is the rank. The rank is finite for any given curve, though it is unknown whether it can grow arbitrarily high; the highest known rank is 32, which the comment notes was itself a recent AI mathematics result. The other side of the conjecture is the order of a zero: for the function x minus one, squared, the zero at x equals one has order two, because each copy of the factor counts once. There is a special function, the Hasse-Weil L-function, built from the curve, and the conjecture says the order of its zero at s equals one is exactly the rank. Alexander likes the attempt, while noting it never quite defines the L-function, and he lingers on why the conjecture is so striking: the connection between the two quantities seems so strange, and yet it holds, and connections between seemingly unrelated things are, for him, among the most beautiful events in mathematics.</p>
+<p>The rest of the Hacker News comments are about the pace of it all. One commenter says they have never seen progress like this in their life, and Alexander answers that such a commenter must have been born after the 1700s, when Newton and Leibniz independently produced calculus and open problems began falling left and right; people centuries from now, he suggests, will think of 2026 the way we think of that era. Another compares the run to the days of Dennard scaling in computing, when speeds doubled every couple of years, and Alexander wishes that trend had continued. A third finds it odd that so many extremely difficult theoretical problems are being solved while almost no applied problems are, and says the practical payoff so far underwhelms them. A fourth calls the speed terrifying, describes Navier-Stokes as ancient history and the Riemann hypothesis as brutal, and raises a possibility Alexander repeats with interest: the first mathematical result whose significance humans cannot comprehend, but which an AI could use to unlock others, a so-called xeno proof, a hidden lemma too big for the human mind.</p>
+<p>The mathematics subreddit is in a similar mood, part awe and part routine. One commenter says it is getting to the point where it just feels like another Tuesday. Alexander counters that for him it feels like another flight, since a major Millennium problem seems to fall every time he boards a plane, and he invites viewers to band together and sponsor his travel, first class only. On how many problems remain, the thread settles on three, or two and a half, since Yang-Mills counts as half solved. One commenter who had predicted in September that the Hodge conjecture would fall in March 2027 keeps the date but revises the order: Hodge, he now predicts, will be the last one solved, which Alexander flags as a big prediction, since P versus NP is still open and many consider it the most important problem left. He pauses to note that the Collatz conjecture and the twin prime conjecture, whatever their fame, are not Millennium Prize problems, and that conjectures in general will never run out.</p>
+<p>The subreddit also games out the P versus NP endgame. One commenter jokes that it is their turn to solve a Millennium problem; another answers, throw your agent at it, you do have a chance. When someone repeats the count of three problems solved in six months, a reply adds: that we know of, with P versus NP rumored to have been solved internally. Alexander calls that tinfoil hat business, but reads the serious reply too: a proof that P equals NP, in the form of a usable algorithm, might plausibly be kept secret for its industrial, cryptographic, and intelligence applications, whereas a proof that P is not equal to NP, the outcome nearly everyone expects, would be published immediately, since there would be no reason to hide it. Another commenter doubts P versus NP could be easier than Hodge; Alexander, pressed, guesses P versus NP is probably the harder problem, while admitting it is pure speculation. Someone else notes that people said similar things about Schanuel&#x27;s conjecture, which, in the thread&#x27;s telling, was proved this very week.</p>
+<p>The last comments he reads turn reflective, and then technical. One commenter from graduate school days says they once thought such questions might never be settled, and that they are left baffled and in awe at how big mathematics is and how small the individual human mind is beside it; the way forward, that comment argues, is to take the ego out of mathematics, remember that AI was still created by humans, and fight so it is not used to oppress people. A reply insists the best way forward is to keep investing in mathematics education, not the reverse. Alexander is less sure the funding question will matter: the models may soon teach mathematics better than humans do, and in any case mathematics is so enjoyable, especially after the last few months, that people will come to it on their own, which he thinks is worth more than forcing them in.</p>
+<p>He closes with a thread about a tool rather than a theorem. A commenter remarks that it is arithmetic tensor geometry again, of course, and Alexander expands: in the past month, problems in number theory and neighboring areas have been falling left and right, he says, and all of it is due to this mysterious arithmetic tensor geometry, which may be the closest modern analogue of what calculus was when Newton and Leibniz introduced it in the seventeenth century, a golden key that knocks down crazy numbers of open problems. The commenter adds that the discovery behind it, tied to a matrix multiplication result, may end up mattering more than the Millennium problems themselves. Alexander agrees: the Millennium list is an artificial institute&#x27;s construction, while the new geometry will be remembered long after the Clay Institute is forgotten, and another commenter makes the same point from the other side, that the point of the Millennium problems was never the thing itself but the tools developed to prove it, and AI, he says, can now do exactly that. With his gate filling up, Alexander signs off: what an amazing time to be alive, and he is thrilled to witness it.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>The comment thread under Alexander&#x27;s own video cannot agree on whether the solved statement is the conjecture itself or only its rank part, because Wiles&#x27; official statement leaves the boundary unclear. Who settles what the Clay Institute&#x27;s prize actually requires, and what happens if the Institute and the community read the statement differently?</li>
+<li>Several commenters predict the Hodge conjecture will be the last Millennium problem solved, after P versus NP. What would it mean for that ordering if P versus NP, the problem with the largest practical stakes, turns out to be the one a laboratory has reason to sit on?</li>
+<li>Alexander and his commenters keep returning to arithmetic tensor geometry as the real story, a new tool behind many of the recent results. If the lasting legacy of this period is a method rather than any single theorem, how should credit and prizes be assigned when the method itself emerges from AI systems?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full English automatic captions of the exact 1,054 second video itself, fetched as json3 through yt-dlp (the en-orig track; the en track file downloaded was byte-identical), giving 953 segments and 3,106 words spanning 0.62 to 1,054.362 seconds, saved verbatim to the build record and read in full before writing. The exact title used here is player-served: the Android 21.02.35, Android 20.10.38, and iOS 20.10.4 player clients all returned playability OK with the identical title, author, and duration, the web embedded player errored, and yt-dlp metadata and the YouTube oEmbed record agree with the player title word for word, including its spelling of &quot;millenium.&quot; The commission arrived as a bare URL with a share timestamp, which per standing practice commissions the full video, so there was no listing variant and no retitle to report. The video&#x27;s own description states that Alexander reads and commentates on early comments about OpenAI&#x27;s announcement that the rank BSD conjecture is solved, and this summary follows that structure: the abstract and the theorem claim are OpenAI&#x27;s announcement as read aloud by Alexander, the long middle is other people&#x27;s comments as he reads and answers them, and the jokes, rankings, and predictions are his. None of the underlying events is independently verified here: the claimed solutions of the BSD rank conjecture and of the Riemann hypothesis and Navier-Stokes problems, the claimed Yang-Mills partial result, the claimed proof of Schanuel&#x27;s conjecture, the March 2027 Hodge prediction, and the rumor of an internal P versus NP solution are all claims, jokes, or predictions made in or around the video, not established results confirmed by this summary, and several of them contradict the public record outside the video. Automatic captions garble a number of names and terms, among them the first commenter&#x27;s surname (rendered both &quot;Morse&quot; and &quot;Morris&quot;; the first rendering is used here), the explainer commenter&#x27;s username (rendered &quot;Sisyphus&#x27;s rhythm&quot;), the mathematician credited with the rank 32 record (rendered &quot;Levandal Pegay,&quot; and so not named in this summary), and one commenter&#x27;s closing technical term (rendered &quot;absolute stuka&quot;), and published spellings are used where they are known. This video is the direct follow-up to the December 20, 2026 card on the same announcement, and the two are distinct pieces: this one reads the reaction rather than the announcement page, and transcript 8-gram overlap against all prior local transcripts peaked at 24 shared grams, about 0.75 percent, against an October 8 episode from the same channel, consistent with shared sign-off and recurring phrases. The video ID and title were absent from local entries before booking. This card is dated December 20, 2026, the day Simon commissioned it; the video&#x27;s upload date metadata also reads December 20, 2026.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-20.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 20, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "xamualexander-rank-bsd-millenium-solved-comments-breakthrough": "The Rank BSD millenium math problem is SOLVED: comments on this breakthrough"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
