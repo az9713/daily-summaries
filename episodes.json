@@ -1,6 +1,6 @@
 {
- "total": 1257,
- "playable": 1244,
+ "total": 1258,
+ "playable": 1245,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycrootaccess-airtable-founder-building-ai-teams-small-businesses.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#ycrootaccess-airtable-founder-building-ai-teams-small-businesses",
    "source_url": "https://www.youtube.com/watch?v=Al3Qfuib04I"
+  },
+  {
+   "slug": "rajshamani-build-million-dollar-business-ai-agents-vaibhav-sisinty",
+   "title": "Build A Million-Dollar Business Using AI Agents & Automations | Vaibhav Sisinty | FO602 Raj Shamani",
+   "channel": "Raj Shamani",
+   "date": "2026-12-19",
+   "duration": "8:40",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/rajshamani-build-million-dollar-business-ai-agents-vaibhav-sisinty.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#rajshamani-build-million-dollar-business-ai-agents-vaibhav-sisinty",
+   "source_url": "https://www.youtube.com/watch?v=Vq4w8JAWjtE"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
