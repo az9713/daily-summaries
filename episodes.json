@@ -1,6 +1,6 @@
 {
- "total": 1258,
- "playable": 1245,
+ "total": 1259,
+ "playable": 1246,
  "episodes": [
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
@@ -157,6 +157,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/rajshamani-build-million-dollar-business-ai-agents-vaibhav-sisinty.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#rajshamani-build-million-dollar-business-ai-agents-vaibhav-sisinty",
    "source_url": "https://www.youtube.com/watch?v=Vq4w8JAWjtE"
+  },
+  {
+   "slug": "xamualexander-bsd-conjecture-solved",
+   "title": "The BSD conjecture has been solved. Only Yang-Mills, Hodge, and P vs NP remain!",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-19",
+   "duration": "3:15",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-bsd-conjecture-solved.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-19.html#xamualexander-bsd-conjecture-solved",
+   "source_url": "https://www.youtube.com/watch?v=pee3FAUydyo"
   },
   {
    "slug": "nate-herk-n8n-founder-jan-oberhauser-why-n8n-died",
