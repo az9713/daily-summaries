@@ -1,7 +1,19 @@
 {
- "total": 1259,
- "playable": 1246,
+ "total": 1260,
+ "playable": 1247,
  "episodes": [
+  {
+   "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
+   "title": "The Rank BSD millenium math problem is SOLVED: comments on this breakthrough",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-20",
+   "duration": "4:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-rank-bsd-millenium-solved-comments-breakthrough.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
+   "source_url": "https://www.youtube.com/watch?v=C9OBAqApLpM"
+  },
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
    "title": "P vs. NP and the five worlds",
