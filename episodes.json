@@ -1,6 +1,6 @@
 {
- "total": 1264,
- "playable": 1251,
+ "total": 1265,
+ "playable": 1252,
  "episodes": [
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/gdiy-if-you-use-claude-every-day-you-need-to-hear-this-jack-clark.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#gdiy-if-you-use-claude-every-day-you-need-to-hear-this-jack-clark",
    "source_url": "https://www.youtube.com/watch?v=VOcHp9yFFkA"
+  },
+  {
+   "slug": "sabrinahalper-alex-karp-people-who-built-palantir-sovereign-ai",
+   "title": "Alex Karp & the People Who Built Palantir | On Sovereign AI",
+   "channel": "Sabrina Halper Show",
+   "date": "2026-12-20",
+   "duration": "7:49",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sabrinahalper-alex-karp-people-who-built-palantir-sovereign-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#sabrinahalper-alex-karp-people-who-built-palantir-sovereign-ai",
+   "source_url": "https://www.youtube.com/watch?v=sRhRi9AKYbQ"
   },
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
