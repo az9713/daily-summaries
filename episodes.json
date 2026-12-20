@@ -1,6 +1,6 @@
 {
- "total": 1263,
- "playable": 1250,
+ "total": 1264,
+ "playable": 1251,
  "episodes": [
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mts-software-uis-arent-dying-theyre-changing-tanya-bragin.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#mts-software-uis-arent-dying-theyre-changing-tanya-bragin",
    "source_url": "https://www.youtube.com/watch?v=UWwVe35rgLY"
+  },
+  {
+   "slug": "gdiy-if-you-use-claude-every-day-you-need-to-hear-this-jack-clark",
+   "title": "If You Use Claude Every Day, You NEED To Hear This (feat. Jack Clark, Anthropic Co-Founder)",
+   "channel": "Génération Do It Yourself",
+   "date": "2026-12-20",
+   "duration": "10:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/gdiy-if-you-use-claude-every-day-you-need-to-hear-this-jack-clark.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#gdiy-if-you-use-claude-every-day-you-need-to-hear-this-jack-clark",
+   "source_url": "https://www.youtube.com/watch?v=VOcHp9yFFkA"
   },
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
