@@ -1,7 +1,19 @@
 {
- "total": 1268,
- "playable": 1255,
+ "total": 1269,
+ "playable": 1256,
  "episodes": [
+  {
+   "slug": "ryanpeterman-internet-co-creator-vint-cerf",
+   "title": "Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf",
+   "channel": "Ryan Peterman",
+   "date": "2026-12-21",
+   "duration": "6:18",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-internet-co-creator-vint-cerf.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#ryanpeterman-internet-co-creator-vint-cerf",
+   "source_url": "https://www.youtube.com/watch?v=F3NZJxrE3Fo"
+  },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
    "title": "The Rank BSD millenium math problem is SOLVED: comments on this breakthrough",
