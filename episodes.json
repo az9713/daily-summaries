@@ -1,6 +1,6 @@
 {
- "total": 1267,
- "playable": 1254,
+ "total": 1268,
+ "playable": 1255,
  "episodes": [
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lexfridman-anthropic-claude-code-ai-agents-future-of-programming.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#lexfridman-anthropic-claude-code-ai-agents-future-of-programming",
    "source_url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA"
+  },
+  {
+   "slug": "opencompany-24-hours-inside-25m-ai-startup-new-york",
+   "title": "24 Hours Inside a $25M AI Startup in New York",
+   "channel": "opencompany",
+   "date": "2026-12-20",
+   "duration": "4:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/opencompany-24-hours-inside-25m-ai-startup-new-york.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-20.html#opencompany-24-hours-inside-25m-ai-startup-new-york",
+   "source_url": "https://www.youtube.com/watch?v=51t3iDRPhH0"
   },
   {
    "slug": "a16z-frontier-p-vs-np-five-worlds",
