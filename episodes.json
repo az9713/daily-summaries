@@ -1,6 +1,6 @@
 {
- "total": 1275,
- "playable": 1262,
+ "total": 1276,
+ "playable": 1263,
  "episodes": [
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-vast-ceo-max-haot-space-station-replace-iss.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#twist-vast-ceo-max-haot-space-station-replace-iss",
    "source_url": "https://www.youtube.com/watch?v=vstWzqW195Q"
+  },
+  {
+   "slug": "claude-mike-krieger-david-rosenthal-whats-next-for-startups",
+   "title": "Mike Krieger x David Rosenthal: What's next for startups",
+   "channel": "Claude",
+   "date": "2026-12-21",
+   "duration": "6:22",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/claude-mike-krieger-david-rosenthal-whats-next-for-startups.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#claude-mike-krieger-david-rosenthal-whats-next-for-startups",
+   "source_url": "https://www.youtube.com/watch?v=YacP2xlzrlY"
   },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
