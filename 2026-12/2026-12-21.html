@@ -402,7 +402,7 @@
     <header class="masthead">
       <div>
         <p class="date">Monday &middot; December 21, 2026</p>
-        <h1>2 summaries, distilled.</h1>
+        <h1>3 summaries, distilled.</h1>
       </div>
       <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
     </header>
@@ -410,6 +410,7 @@
         <div class="cards">
         <a class="card" href="#ryanpeterman-internet-co-creator-vint-cerf"><span class="num">01</span><span><span class="card-title">Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf</span><span class="card-byline">Ryan Peterman · Vint Cerf</span></span><span class="card-dur">6:18</span><span class="listen-state" data-slug="ryanpeterman-internet-co-creator-vint-cerf"></span></a>
         <a class="card" href="#davidshapiro-my-2027-ai-predictions"><span class="num">02</span><span><span class="card-title">My 2027 AI Predictions</span><span class="card-byline">David Shapiro</span></span><span class="card-dur">5:20</span><span class="listen-state" data-slug="davidshapiro-my-2027-ai-predictions"></span></a>
+        <a class="card" href="#juliaturc-rl-is-an-infrastructure-problem-now"><span class="num">03</span><span><span class="card-title">RL is an infrastructure problem now</span><span class="card-byline">Julia Turc</span></span><span class="card-dur">7:40</span><span class="listen-state" data-slug="juliaturc-rl-is-an-infrastructure-problem-now"></span></a>
         </div>
       </nav>
     </section>
@@ -505,6 +506,56 @@
       <nav class="article-nav" aria-label="More summaries">
         <a class="prev" href="#ryanpeterman-internet-co-creator-vint-cerf" data-route="article">&larr; Ryan Peterman</a>
         <a class="to-index" href="2026-12-21.html" data-route="index">All summaries</a>
+        <a class="next" href="#juliaturc-rl-is-an-infrastructure-problem-now" data-route="article">Julia Turc &middot; RL is an infrastructure problem now &rarr;</a>
+      </nav>
+    </section>
+    <section class="article-view" id="juliaturc-rl-is-an-infrastructure-problem-now" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-21.html" data-route="index">&larr; December 21, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">RL is an infrastructure problem now &mdash; December 21, 2026 <span class="dur">&middot; 7:40</span></p>
+        <audio controls preload="none" src="../podcasts/juliaturc-rl-is-an-infrastructure-problem-now.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/juliaturc-rl-is-an-infrastructure-problem-now.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="juliaturc-rl-is-an-infrastructure-problem-now" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="juliaturc-rl-is-an-infrastructure-problem-now"></div>
+        <div class="episode-download"><a href="../podcasts/juliaturc-rl-is-an-infrastructure-problem-now.mp3" download>Download juliaturc-rl-is-an-infrastructure-problem-now.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Julia Turc</dd></div>
+        <div><dt>Published</dt><dd>December 21, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=lHt20Ink8Zs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Julia Turc argues the hard part of reinforcement learning has moved from training algorithms to infrastructure: keeping GPUs busy while training and inference alternate in one loop, choosing between co-location in lockstep and disaggregation with its policy staleness trade-offs, and running tens of thousands of fresh sandboxed environments at once, from Reflection's reported hundred thousand sandbox Beam run to Modal's rewritten scheduler reaching a million concurrent sandboxes, with open source RL libraries like slime, Miles, and Dojo letting smaller teams skip much of the build</p>
+        <h2>RL is an infrastructure problem now</h2>
+        <div>
+<p>On Julia Turc, &quot;RL is an infrastructure problem now&quot; is a solo explainer arguing that the hard part of reinforcement learning has moved. Until recently, Turc says, pushing the frontier meant better training algorithms. In 2026 it means engineering: juggling training and inference so GPUs stay busy, and running tens of thousands of sandboxed environments at once.</p>
+<p>Her scale marker is a large RL run reported in October by Reflection, a neo-lab: over ten thousand NVIDIA Blackwell GPUs, a hundred million rollouts, and one point three billion sandboxes. Numbers like that, she argues, come from giving models agentic capabilities. A model that clicks through a browser or controls a machine has to practice those skills at training time, inside dedicated environments, sometimes tens of thousands of them running concurrently.</p>
+<p>The video starts with the classic RL loop for reasoning models. DeepSeek&#x27;s R1, released in January 2025, popularized models that verbalize a chain of thought before answering. The policy generates a thinking trace and a response, together called a rollout. A heuristic checks the output, for example looking up the expected answer 42, and assigns a numeric reward. The trainer then updates the policy to reinforce actions that earned positive rewards. The loop alternates between inference and training, and fitting those two very different workloads into one loop is the first engineering problem.</p>
+<p>Batching is where the friction shows. One rollout might run ten tokens and another ten thousand, and in a naive batch the short ones finish early and sit idle waiting for the longest. Dedicated inference engines such as vLLM and SGLang fix much of this with continuous batching, which swaps a finished rollout for a fresh one, plus smarter caching and quantization. The catch is that an inference engine needs its own copy of the model, free to fuse tensors or convert weights to lower precision. With two copies of the model, Turc says, you reach a fork: put both on the same GPUs, called co-location, or split them across separate GPUs, called disaggregation.</p>
+<p>In co-location, the trainer and the inference engine work in lockstep, one running while the other sleeps and releases shared resources like GPU memory. When the trainer finishes an update, the new weights are converted into inference format and generation resumes. Turc calls this synchronous RL. Co-location also works when a model is sharded across a whole cluster, with every GPU running both roles on smaller slices, but then weights, optimizer states, and activations constantly move between machines.</p>
+<p>That data movement has its own bottleneck. The default is plain TCP over Ethernet, where every byte passes through host memory and the kernel on both sides. Networks such as InfiniBand support RDMA, remote direct memory access, letting one machine&#x27;s network card read and write another GPU&#x27;s memory with almost no CPU or operating system involvement. Modal estimates RDMA transfers run up to a hundred times faster than TCP. The catch is access: hyperscalers and neoclouds sell RDMA capacity as reserved blocks booked in advance, paid for whether you use it or not. Modal, the video&#x27;s sponsor, sells it as a boolean flag on a Python decorator, with per-second billing once the nodes are up.</p>
+<p>Disaggregation takes the other fork. Every GPU runs either a trainer or an inference engine, never both, so the two phases can use different hardware, perhaps a bigger fleet of cheaper GPUs for inference. More importantly, the phases can run in parallel instead of lockstep, which is asynchronous RL. Rollout workers generate rollouts into a shared queue; when enough accumulate, the trainer takes a batch, performs a gradient step, and broadcasts the new weights while generation continues.</p>
+<p>Parallelism buys efficiency at the price of staleness. A batch sitting in the queue was produced by an older policy than the one the trainer is about to update, so the rollouts are off policy. It gets worse when a worker picks up new weights mid-rollout, leaving half the tokens generated by one checkpoint and half by another. Turc quotes Reflection&#x27;s write-up of its Beam model: at scale, policy staleness becomes a major source of instability, and long rollouts carry tokens from multiple checkpoints. The fix is to tag every token with its policy version, reweight it by how much the policy has since changed, and discard rollouts past a certain age. Beyond Reflection, she notes, disaggregation has been adopted by Cursor for Composer 2, by Mistral for Magistral, and by GLM-4.5.</p>
+<p>Agentic RL then multiplies the environment problem. Turc walks through a real rollout from her own post-training run on Qwen 3.5-9B, working a SWE-Gym task: a bug in moto, the AWS mocking library, where subtracting 88.3 from a stored 100 returns a long decimal instead of DynamoDB&#x27;s exact 11.7. The model reasons, issues a tool call, and pauses while a separate machine runs the command inside the task&#x27;s Docker environment and returns the output. The loop repeats until the model stops calling tools. And once the rollout ends, scoring it needs a brand new environment, because the old one cannot be trusted after the model has run commands in it.</p>
+<p>Those environments need real isolation. A plain container makes its system calls directly to the host kernel, and since that kernel is shared by every container on the machine, a kernel bug can expose the host or neighboring containers; Turc cites the Dirty COW privilege flaw as the cautionary example. Modal&#x27;s default sandbox uses gVisor, Google&#x27;s application kernel, which intercepts system calls and translates them into a smaller, restricted set. For agents that need a whole machine, such as a graphical environment or a mobile simulator, Modal offers virtual machine sandboxes built on Cloud Hypervisor.</p>
+<p>Scale is what turns all this into an infrastructure problem. Turc lists the concurrent sandbox counts behind recent open models: INTELLECT-3 used 4,000, Qwen3-Coder 20,000, Kimi K2.5 100,000, and Reflection&#x27;s Beam 110,000. The sandboxes exist to keep inference GPUs fed, since a rollout can block for milliseconds on a simple search or minutes on a test suite, and idle GPUs are wasted money. Algorithms multiply the count further: GRPO, DeepSeek&#x27;s group relative method, runs a whole group of rollouts per task and scores each against the group. With a group of 32 and a batch of 1,000 tasks, that is 32,000 concurrent sandboxes, plus another 32,000 fresh ones to compute rewards, and under synchronous RL they all have to spin up at once, right after each gradient step.</p>
+<p>The standard orchestration tool cannot keep up. Even a highly tuned Kubernetes cluster, Turc says, creates at most about a thousand pods per second, because a central, strongly consistent database tracks which pod sits on which machine and can only accept so many writes per second. At that rate, 32,000 sandboxes leave the GPUs idle for 32 seconds on every training step. She describes how Modal rewrote its sandbox scheduler to remove the central coordination: worker machines push their state to a stream, many schedulers each build their own in-memory view of the world, and a worker simply accepts or rejects a placement based on whether it has room. Trading a little consistency for scale got Modal to a million concurrent sandboxes in under a minute, with a median start time under half a second.</p>
+<p>She closes on the ecosystem that lets smaller teams skip much of this. Alongside open weights models there are open source RL libraries at several levels of abstraction: slime from the GLM team, Miles from the makers of SGLang, and Modal&#x27;s own Dojo. RL used to be something people found scary to try, she says, because it was costly and hard to manage. Her argument is that the difficulty has not vanished, it has moved into infrastructure, and increasingly someone else will run that infrastructure for you.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>As asynchronous RL becomes the default, how much policy staleness can training tolerate before the instability Reflection describes outweighs the utilization gains, and how should the field measure that trade-off?</li>
+<li>If concurrent sandbox counts keep climbing past a hundred thousand toward millions, which layer breaks next: networking, storage, reward evaluation, or something nobody is watching yet?</li>
+<li>Modal&#x27;s scheduler trades consistency for scale, accepting placements from schedulers working off stale views of the world. What failure modes does that trade hide, and how would a training team notice them before a run is ruined?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full creator-provided English caption track (en-US) of the video itself, fetched through the YouTube player API with the Android 21.02.35 client. A json3 request returned srv3 XML, with 282 caption segments and 2,739 words spanning 0.197 to 1,065.081 seconds of the 1,067 second video. The player served the exact title used here, &quot;RL is an infrastructure problem now&quot;, identically through the Android 21.02.35, Android 20.10.38, and iOS 20.10.4 clients, each with playability OK, while the web embedded client errored. The video had 2,313 views at fetch. Turc speaks solo throughout; the description carries a chapter list that matches the transcript section by section, plus references to the Reflection Beam post, DeepSeek-R1, Cursor Composer 2, Mistral Magistral, GLM-4.5, INTELLECT-3, Qwen3-Coder, Kimi K2.5, and SWE-Gym. The video is sponsored by Modal, an AI infrastructure platform, and that sponsorship is disclosed in the description and in the video itself. Several passages present Modal&#x27;s own engineering, including the RDMA speed estimate and the million sandbox scheduler result, and one passage quotes a Modal engineer directly; those claims are the sponsor&#x27;s and are attributed to Modal above rather than treated as independently established. The Reflection passage on policy staleness is quoted from Reflection&#x27;s own Beam write-up. All run figures, including Reflection&#x27;s GPU, rollout, and sandbox counts and the per-model sandbox numbers, are as stated in the video. The captions read &quot;tempered with the tests&quot; in one place where &quot;tampered&quot; is plainly meant; the published wording is used. There was no prior entry by video ID, normalized title and channel, or transcript overlap in the local catalog; the peak overlap against all prior local transcripts was 1 shared 8-gram (about 0.04 percent) with zero shared 10-grams, so this is not a repeat.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <a class="prev" href="#davidshapiro-my-2027-ai-predictions" data-route="article">&larr; David Shapiro</a>
+        <a class="to-index" href="2026-12-21.html" data-route="index">All summaries</a>
         <span class="spacer"></span>
       </nav>
     </section>
@@ -517,7 +568,8 @@
     (() => {
       const TITLES = {
       "ryanpeterman-internet-co-creator-vint-cerf": "Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf",
-      "davidshapiro-my-2027-ai-predictions": "My 2027 AI Predictions"
+      "davidshapiro-my-2027-ai-predictions": "My 2027 AI Predictions",
+      "juliaturc-rl-is-an-infrastructure-problem-now": "RL is an infrastructure problem now"
     };
       const slugs = Object.keys(TITLES);
       const indexView = document.getElementById('index-view');
