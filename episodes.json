@@ -1,6 +1,6 @@
 {
- "total": 1269,
- "playable": 1256,
+ "total": 1270,
+ "playable": 1257,
  "episodes": [
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-internet-co-creator-vint-cerf.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#ryanpeterman-internet-co-creator-vint-cerf",
    "source_url": "https://www.youtube.com/watch?v=F3NZJxrE3Fo"
+  },
+  {
+   "slug": "davidshapiro-my-2027-ai-predictions",
+   "title": "My 2027 AI Predictions",
+   "channel": "David Shapiro",
+   "date": "2026-12-21",
+   "duration": "5:20",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidshapiro-my-2027-ai-predictions.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#davidshapiro-my-2027-ai-predictions",
+   "source_url": "https://www.youtube.com/watch?v=iS7RVanLacU"
   },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
