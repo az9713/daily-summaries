@@ -1,6 +1,6 @@
 {
- "total": 1271,
- "playable": 1258,
+ "total": 1272,
+ "playable": 1259,
  "episodes": [
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/juliaturc-rl-is-an-infrastructure-problem-now.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#juliaturc-rl-is-an-infrastructure-problem-now",
    "source_url": "https://www.youtube.com/watch?v=lHt20Ink8Zs"
+  },
+  {
+   "slug": "a16z-manuel-bronstein-future-of-consumer-ai",
+   "title": "Former Roblox CPO and YouTube VP on the Future of Consumer AI",
+   "channel": "a16z",
+   "date": "2026-12-21",
+   "duration": "8:10",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-manuel-bronstein-future-of-consumer-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#a16z-manuel-bronstein-future-of-consumer-ai",
+   "source_url": "https://www.youtube.com/watch?v=8KrSnQMZtqY"
   },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
