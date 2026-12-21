@@ -1,6 +1,6 @@
 {
- "total": 1272,
- "playable": 1259,
+ "total": 1273,
+ "playable": 1260,
  "episodes": [
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-manuel-bronstein-future-of-consumer-ai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#a16z-manuel-bronstein-future-of-consumer-ai",
    "source_url": "https://www.youtube.com/watch?v=8KrSnQMZtqY"
+  },
+  {
+   "slug": "sourcery-ashlee-vance-inside-neuralink",
+   "title": "Inside Neuralink: 2 Years Documenting Elon Musk’s Brain Implant Company | Ashlee Vance",
+   "channel": "Sourcery with Molly O'Shea",
+   "date": "2026-12-21",
+   "duration": "12:51",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourcery-ashlee-vance-inside-neuralink.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#sourcery-ashlee-vance-inside-neuralink",
+   "source_url": "https://www.youtube.com/watch?v=961-3vMjBP8"
   },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
