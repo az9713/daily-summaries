@@ -1,6 +1,6 @@
 {
- "total": 1270,
- "playable": 1257,
+ "total": 1271,
+ "playable": 1258,
  "episodes": [
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidshapiro-my-2027-ai-predictions.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#davidshapiro-my-2027-ai-predictions",
    "source_url": "https://www.youtube.com/watch?v=iS7RVanLacU"
+  },
+  {
+   "slug": "juliaturc-rl-is-an-infrastructure-problem-now",
+   "title": "RL is an infrastructure problem now",
+   "channel": "Julia Turc",
+   "date": "2026-12-21",
+   "duration": "7:40",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/juliaturc-rl-is-an-infrastructure-problem-now.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-21.html#juliaturc-rl-is-an-infrastructure-problem-now",
+   "source_url": "https://www.youtube.com/watch?v=lHt20Ink8Zs"
   },
   {
    "slug": "xamualexander-rank-bsd-millenium-solved-comments-breakthrough",
