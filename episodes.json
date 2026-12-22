@@ -1,6 +1,6 @@
 {
- "total": 1279,
- "playable": 1266,
+ "total": 1280,
+ "playable": 1267,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/claude-jared-kaplan-dianne-penn-building-for-the-next-model.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#claude-jared-kaplan-dianne-penn-building-for-the-next-model",
    "source_url": "https://www.youtube.com/watch?v=pApih-JI1hE"
+  },
+  {
+   "slug": "a16z-gemini-post-training-vp-api-lead-google-breakthroughs",
+   "title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+   "channel": "a16z",
+   "date": "2026-12-22",
+   "duration": "9:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-gemini-post-training-vp-api-lead-google-breakthroughs.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#a16z-gemini-post-training-vp-api-lead-google-breakthroughs",
+   "source_url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
