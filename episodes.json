@@ -1,6 +1,6 @@
 {
- "total": 1278,
- "playable": 1265,
+ "total": 1279,
+ "playable": 1266,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lennyspodcast-jack-brody-suno-creator-economy.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#lennyspodcast-jack-brody-suno-creator-economy",
    "source_url": "https://www.youtube.com/watch?v=jYb8SDka3aw"
+  },
+  {
+   "slug": "claude-jared-kaplan-dianne-penn-building-for-the-next-model",
+   "title": "Jared Kaplan and Dianne Penn: Building for the next model",
+   "channel": "Claude",
+   "date": "2026-12-22",
+   "duration": "8:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/claude-jared-kaplan-dianne-penn-building-for-the-next-model.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#claude-jared-kaplan-dianne-penn-building-for-the-next-model",
+   "source_url": "https://www.youtube.com/watch?v=pApih-JI1hE"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
