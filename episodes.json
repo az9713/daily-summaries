@@ -1,6 +1,6 @@
 {
- "total": 1281,
- "playable": 1268,
+ "total": 1282,
+ "playable": 1269,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-saas-isnt-dead-10-billion-for-everybody-else.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#natebjones-saas-isnt-dead-10-billion-for-everybody-else",
    "source_url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk"
+  },
+  {
+   "slug": "20vc-best-founder-best-investor-biggest-comeback-2026-startup-awards",
+   "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
+   "channel": "20VC with Harry Stebbings",
+   "date": "2026-12-22",
+   "duration": "9:15",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-best-founder-best-investor-biggest-comeback-2026-startup-awards.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#20vc-best-founder-best-investor-biggest-comeback-2026-startup-awards",
+   "source_url": "https://www.youtube.com/watch?v=utTTa5vPlrw"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
