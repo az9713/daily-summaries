@@ -1,6 +1,6 @@
 {
- "total": 1280,
- "playable": 1267,
+ "total": 1281,
+ "playable": 1268,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16z-gemini-post-training-vp-api-lead-google-breakthroughs.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#a16z-gemini-post-training-vp-api-lead-google-breakthroughs",
    "source_url": "https://www.youtube.com/watch?v=6XL5RtYNyTc"
+  },
+  {
+   "slug": "natebjones-saas-isnt-dead-10-billion-for-everybody-else",
+   "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-22",
+   "duration": "7:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-saas-isnt-dead-10-billion-for-everybody-else.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#natebjones-saas-isnt-dead-10-billion-for-everybody-else",
+   "source_url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
