@@ -1,6 +1,6 @@
 {
- "total": 1282,
- "playable": 1269,
+ "total": 1283,
+ "playable": 1270,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-best-founder-best-investor-biggest-comeback-2026-startup-awards.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#20vc-best-founder-best-investor-biggest-comeback-2026-startup-awards",
    "source_url": "https://www.youtube.com/watch?v=utTTa5vPlrw"
+  },
+  {
+   "slug": "vaibhavsisinty-agi-is-here-asked-openai-what-happens-to-our-jobs",
+   "title": "AGI Is Here. I Asked OpenAI What Happens to Our Jobs.",
+   "channel": "Vaibhav Sisinty",
+   "date": "2026-12-22",
+   "duration": "8:30",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/vaibhavsisinty-agi-is-here-asked-openai-what-happens-to-our-jobs.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#vaibhavsisinty-agi-is-here-asked-openai-what-happens-to-our-jobs",
+   "source_url": "https://www.youtube.com/watch?v=exibHlVno4o"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
