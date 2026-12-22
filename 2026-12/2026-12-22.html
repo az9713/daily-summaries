@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 22, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Tuesday &middot; December 22, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#no-priors-jensen-huang-rebuilding-trust"><span class="num">01</span><span><span class="card-title">A Conversation with Jensen Huang: Rebuilding Trust Through Action</span><span class="card-byline">No Priors · Sarah Guo · Gavin Baker · Jensen Huang</span></span><span class="card-dur">9:05</span><span class="listen-state" data-slug="no-priors-jensen-huang-rebuilding-trust"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="no-priors-jensen-huang-rebuilding-trust" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-22.html" data-route="index">&larr; December 22, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">A Conversation with Jensen Huang: Rebuilding Trust Through Action &mdash; December 22, 2026 <span class="dur">&middot; 9:05</span></p>
+        <audio controls preload="none" src="../podcasts/no-priors-jensen-huang-rebuilding-trust.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/no-priors-jensen-huang-rebuilding-trust.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="no-priors-jensen-huang-rebuilding-trust" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="no-priors-jensen-huang-rebuilding-trust"></div>
+        <div class="episode-download"><a href="../podcasts/no-priors-jensen-huang-rebuilding-trust.mp3" download>Download no-priors-jensen-huang-rebuilding-trust.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>No Priors: AI, Machine Learning, Tech, &amp; Startups</dd></div>
+        <div><dt>Published</dt><dd>December 22, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=RW2ExRs1U3o" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Jensen Huang, NVIDIA's founder, president and chief executive, returns to lead the company after personal mistakes he discusses openly, and lays out NVIDIA's next chapter: AI as a five layer industrial revolution that America must lead at every layer, a new business model that retains ownership of its hardware through the entire supply chain rather than selling it, a board level compliance overhaul built around a chief compliance officer and intelligence community veterans, an open source strategy spanning the Nemotron, Cosmos, GR00T, Alpamayo and BioNeMo families, and a management architecture of sixty equals with no heir apparent, now backed by an interim operating team</p>
+        <h2>A Conversation with Jensen Huang: Rebuilding Trust Through Action</h2>
+        <div>
+<p>On No Priors: AI, Machine Learning, Tech, &amp; Startups, &quot;A Conversation with Jensen Huang: Rebuilding Trust Through Action&quot; is a special episode of the No Priors podcast in which hosts Sarah Guo and Gavin Baker sit down with Jensen Huang, the founder, president, and chief executive of NVIDIA. Huang has returned to leading the company after a period away that followed personal mistakes he discusses openly at the top of the episode, and the conversation ranges over NVIDIA&#x27;s next chapter, the company&#x27;s place in American national security, a new business model built on retaining ownership of its hardware, a compliance overhaul, open source strategy, and how NVIDIA&#x27;s unusual management structure handles succession.</p>
+<p>Huang begins with the personal reckoning. He says he made deep personal mistakes, that he was unfaithful to his wife, and that he hurt his family and the people he loves most. Because of who NVIDIA is, he says, those mistakes did not stay personal: they hurt the company and the employees who built it with him, and people who had come to count on him. He describes himself as humbled, says he has learned an extraordinary lesson, and says he is determined to channel it into becoming the best father, husband, and leader he can be. Asked whether he is back, his answer is unqualified: he is, in his words, one hundred percent back.</p>
+<p>His case for why the moment matters starts with the claim that AI is not just a technology shift but a complete industrial revolution, which he describes as a five layer cake running from chips and data centers through models and energy to manufacturing. America, he argues, has a once in a multi generation opportunity, and it has to lead at every layer, because each layer depends on the others. He wants the American AI stack to represent eighty or ninety percent of the world at each layer, and he wants every American company, whether founded a hundred and fifty years ago or a hundred and fifty days ago, to benefit. Framed that way, he says, the revolution brings everybody along rather than enriching two or three famous technology companies.</p>
+<p>That framing leads to the economy. Intelligence, Huang argues, is manufactured: the output is mathematics, but it is produced around the clock because people use it across every segment of society, which makes AI a manufacturing problem. That gives the United States the chance to become a country of builders again, making chips, computers, data centers, robots, rockets, and ships, and he calls AI the best thing in fifty years for blue collar work, pointing to millions of jobs, many in small communities where NVIDIA and its partners will need to be good neighbors.</p>
+<p>Asked what NVIDIA&#x27;s job in national security is, Huang answers that it is all of it at once: delivering winning chips, compliance, and new technologies and business models. The most important contribution, he says, is staying at the frontier and building the technology the whole world needs. But the supply chain complicates the compliance half. NVIDIA sells to customers it knows and that comply with export controls, yet responsibility passes downstream through a vast, multi trillion dollar supply chain, and valuable technology leaks along the way.</p>
+<p>His answer is a change to the business model itself. NVIDIA will still sell chips to its most trusted American and global partners, but wherever there are questions, it will retain ownership of its technology through the entire supply chain. Instead of selling the product, the company will in effect rent it. Because NVIDIA never gives up ownership, it can know where an asset is, physically and digitally, for its entire life, including its final disposition, rather than trusting a customer&#x27;s word that a system reached end of life. For partners, he argues, this lowers the capital needed to deploy large infrastructure. For shareholders, it lets NVIDIA monetize computing over a much longer period, because its hardware is versatile, fungible across workloads, and kept current by software upgrades. His estimate is that this becomes one of the largest recurring revenue businesses in the world, and he presents the national security control as the first reason for doing it.</p>
+<p>Underlying the plan is a changed sense of what NVIDIA is. Huang says the company has transitioned from a fast growing technology company into a critical infrastructure company that hundreds of thousands of companies and many countries depend on, and that this demands an elevated sense of responsibility. Complying with export controls, he says, is only the first step.</p>
+<p>The trust rebuilding is meant to happen through action, and he describes the machinery. The board has created a chief compliance officer, and the compliance organization will sit across every organization in the company, report directly to the board, and also sit on the management team, covering everything from behavioral compliance to national security and export control compliance. For the first time, NVIDIA has hired experienced veterans of the intelligence community as employees, a small team that will grow, to partner with the US government: watching for threats, keeping the company out of harm&#x27;s way, and reporting end use concerns to the government to decide how to handle. Physical security matters far more now that the company holds assets it must track for decades, cybersecurity will get stronger, and the board will be equipped to oversee AI safety work and compliance across the stack, with external auditors in the mix.</p>
+<p>Open source gets its own argument, tied to cybersecurity. An AI, Huang insists, is not just a model but a system: the model, its harness, and the tools it can use. A near frontier open model in the right harness can do a great deal of security work, and the expensive frontier models can be reserved for the hardest parts. His central claim is about asymmetry: one attacking model should be met by swarms of defending models, and that is only possible if the defending models are practically free, which is why he says ninety nine percent of the cybersecurity work every company needs should run on open models rather than paying a ninety percent margin to fix a problem the industry helped create. He names CrowdStrike, Palo Alto Networks, and Cisco as partners working in this direction, alongside startups and companies&#x27; own post trained models.</p>
+<p>NVIDIA&#x27;s own open source plans follow the same logic. Huang lists five areas: language, physical AI, humanoid robotics, navigation robotics, and biology, naming the Nemotron, Cosmos, GR00T, Alpamayo, and BioNeMo families. With the exception of language, he says, NVIDIA defines the frontier in each. In language, the plan is a coalition: NVIDIA builds the fundamental core, and partners such as Perplexity, Mistral, and Cognition fine tune and reinforcement learn it into something stronger, with Nemotron 4 as the foundation and a possible Mistral release built on it. The goal is not to beat the general purpose frontier labs at their own game, he says, but to stay close, because the real prize is specialized intelligence: once a near frontier base exists, a Walmart, an ExxonMobil, or a Ford can post train its own, and every American company can become an intelligence company. Diversity of computing, he adds, is something NVIDIA has a genuine strategic interest in protecting.</p>
+<p>The last third of the conversation turns to how NVIDIA itself is run. Huang calls the company his greatest source of pride: the machine that builds all the machines. He describes three pillars, the architecture of the organization, the architecture of the products, and the culture as the operating system that binds them. Because NVIDIA&#x27;s products require world class work in chips, networking, systems, software, and algorithms all at once, a discipline he calls extreme co design, no team can be ranked above another, so the answer was to elevate everybody to the top. Supply chain, marketing, and software engineering are treated at the same level, and marketing itself, in his telling, is really about the ecosystem of developers and industries around the company.</p>
+<p>Succession planning is where that architecture was recently pressure tested. Huang&#x27;s philosophy is that management&#x27;s job is to create the conditions under which the board, when the time comes, can choose the best chief executive from a large, deep pool of people who have sat at the same table solving the company&#x27;s problems, whether the winner comes from inside or outside. NVIDIA has deliberately avoided naming an heir apparent: the moment you select one, he says, you demotivate the other fifty nine, the management team stops being equal, and the chosen one often leaves anyway. What was missing, the last month exposed, was an interim arrangement if he were suddenly gone. He and the board have now created an interim chief operating team, drawn from supply chain, sales, and the chief financial officer, designated in advance to keep the company executing quarter to quarter without missing a heartbeat. He has written the succession approach up for the management team and the board, and describes it as a living process that still needs work.</p>
+<p>The management team itself numbers about sixty people, organized by deep function, by vertical market, or by corporate function, and Huang rejects the idea that he makes its decisions. He compares the team to a loosely coupled distributed computing system: by the time someone sits on it, he says, they are close to being chief executive material, and they make most decisions autonomously. They are empowered, in his account, by transparency: because everyone is in the room when strategy is set and problems are worked, everyone knows what to do and why, and nobody needs permission to work with another team. His own role is to tee up the problems too hard for any two or three organizations, offer a direction, and let the group tear it apart. Micromanagement, he says, is precisely the opposite of what NVIDIA does.</p>
+<p>He closes on the employees and the road ahead. The pace of innovation at NVIDIA is accelerating, he says, and each generation of technology is more miraculous than the last. He describes an outpouring of letters of support, says the company turned out to be even greater than its builders thought, and says he is grateful they welcomed him back. He wants to work harder than ever, and says he cannot wait to see what NVIDIA looks like a year from now.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Retaining ownership of its hardware through the whole supply chain gives NVIDIA lifelong visibility into where its technology sits, but it also turns a product company into something closer to a landlord for critical infrastructure. How will large customers, foreign governments, and regulators respond to computing they can use but never own, and does the recurring revenue case survive if major buyers insist on owning their machines outright?</li>
+<li>The compliance build out is substantial on paper: a chief compliance officer reporting to the board, intelligence veterans inside the company, and closer partnership with the US government. What observable evidence over the next year or two would show this machinery is actually changing decisions inside NVIDIA, rather than functioning as a public rebuilding of trust after a scandal?</li>
+<li>NVIDIA&#x27;s succession design refuses to name an heir apparent in order to keep sixty senior executives motivated and equal, yet it depends on the board picking well under pressure when the moment arrives. Does the new interim operating team genuinely solve the sudden vacancy problem, or does it only cover the next few quarters while leaving the harder choice exactly as hard as before?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full English caption track of the video itself, fetched through the YouTube player API with the Android 21.02.35 client. The track used is the creator uploaded English track (a separate English ASR track also exists); a json3 request returned srv3 XML, with 692 caption segments and 6,707 words spanning 5.941 to 2,354.453 seconds of the 2,356 second video. The player served the exact title used here, &quot;A Conversation with Jensen Huang: Rebuilding Trust Through Action&quot;, identically through the Android 21.02.35, Android 20.10.38, and iOS 20.10.4 clients, each with playability OK, while the web embedded client errored, so there was no competing title to reconcile. The player gives the author as the channel &quot;No Priors: AI, Machine Learning, Tech, &amp; Startups&quot;, and the video had 1,557 views at fetch. The match is confirmed by the description, which names hosts Sarah Guo and Gavin Baker and guest Jensen Huang, founder, president and CEO of NVIDIA, and lists chapters that the transcript follows section by section, from his return and personal reflections through the AI race, national security, the new business model, compliance, open source, leadership architecture, and succession planning. The caption track renders a few NVIDIA product names loosely (the navigation family appears as &quot;Alpamaio&quot; and the humanoid robotics family as &quot;Groot&quot;); the published product names Alpamayo and GR00T are used in the prose above. Statements attributed above, including the ownership retention business model, the compliance organization reporting to the board, the ninety nine percent figure for open model cybersecurity work, and the succession arrangements, are the speakers&#x27; own statements in this conversation rather than independently verified here. There was no prior entry by video ID, normalized title and channel, or transcript overlap in the local catalog; the peak overlap against all prior local transcripts was 45 shared 8-grams and 43 shared 10-grams (about 0.67 percent), all of it the No Priors show&#x27;s standard introduction and closing boilerplate shared with other episodes of the same podcast, so this is not a repeat.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-22.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 22, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "no-priors-jensen-huang-rebuilding-trust": "A Conversation with Jensen Huang: Rebuilding Trust Through Action"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
