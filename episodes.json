@@ -1,6 +1,6 @@
 {
- "total": 1288,
- "playable": 1275,
+ "total": 1289,
+ "playable": 1276,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/drbriankeating-steven-strogatz-ai-ripping-math.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#drbriankeating-steven-strogatz-ai-ripping-math",
    "source_url": "https://www.youtube.com/watch?v=U5qmKrQcLbk"
+  },
+  {
+   "slug": "nerdsnipe-anthropics-response-to-astra-again",
+   "title": "Anthropic's Response to Astra (Again)",
+   "channel": "Nerd Snipe",
+   "date": "2026-12-22",
+   "duration": "9:55",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nerdsnipe-anthropics-response-to-astra-again.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#nerdsnipe-anthropics-response-to-astra-again",
+   "source_url": "https://www.youtube.com/watch?v=EQF75BPLQkA"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
