@@ -1,6 +1,6 @@
 {
- "total": 1297,
- "playable": 1284,
+ "total": 1298,
+ "playable": 1285,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cowenconvos-2026-retrospective.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#cowenconvos-2026-retrospective",
    "source_url": "https://www.youtube.com/watch?v=VupQRPkUCeE"
+  },
+  {
+   "slug": "scientificamerican-ai-comes-for-math-emily-riehl-humbling-experience",
+   "title": "AI Comes for Math: Emily Riehl says 2026 has been a 'humbling' experience for many mathematicians",
+   "channel": "Scientific American",
+   "date": "2026-12-23",
+   "duration": "5:52",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/scientificamerican-ai-comes-for-math-emily-riehl-humbling-experience.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#scientificamerican-ai-comes-for-math-emily-riehl-humbling-experience",
+   "source_url": "https://www.youtube.com/watch?v=D54G6HrVYTA"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
