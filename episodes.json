@@ -1,6 +1,6 @@
 {
- "total": 1295,
- "playable": 1282,
+ "total": 1296,
+ "playable": 1283,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-the-anduril-thesis-100-years-of-military-history.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#sourceryvc-the-anduril-thesis-100-years-of-military-history",
    "source_url": "https://www.youtube.com/watch?v=bJMF7t9-kdA"
+  },
+  {
+   "slug": "norgesbank-masayoshi-son-can-society-manage-superintelligence",
+   "title": "Masayoshi Son: Can Society Manage Superintelligence? | Podcast | In Good Company",
+   "channel": "Norges Bank Investment Management",
+   "date": "2026-12-23",
+   "duration": "8:11",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/norgesbank-masayoshi-son-can-society-manage-superintelligence.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#norgesbank-masayoshi-son-can-society-manage-superintelligence",
+   "source_url": "https://www.youtube.com/watch?v=cfiaTM2QP78"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
