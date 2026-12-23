@@ -1,6 +1,6 @@
 {
- "total": 1292,
- "playable": 1279,
+ "total": 1293,
+ "playable": 1280,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidshapiro-ai-risks-and-safety.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#davidshapiro-ai-risks-and-safety",
    "source_url": "https://www.youtube.com/watch?v=3MZ0plTwTlc"
+  },
+  {
+   "slug": "ycombinator-xendit-built-a-company-doing-70b-in-payments-by-starting-with-lego",
+   "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+   "channel": "Y Combinator",
+   "date": "2026-12-23",
+   "duration": "8:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-xendit-built-a-company-doing-70b-in-payments-by-starting-with-lego.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#ycombinator-xendit-built-a-company-doing-70b-in-payments-by-starting-with-lego",
+   "source_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
