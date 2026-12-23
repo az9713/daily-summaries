@@ -1,6 +1,6 @@
 {
- "total": 1293,
- "playable": 1280,
+ "total": 1294,
+ "playable": 1281,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-xendit-built-a-company-doing-70b-in-payments-by-starting-with-lego.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#ycombinator-xendit-built-a-company-doing-70b-in-payments-by-starting-with-lego",
    "source_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ"
+  },
+  {
+   "slug": "reidhoffman-ivan-zhao-notion-rebuilt-age-of-ai",
+   "title": "Re-release of Ivan Zhao | How Notion rebuilt for the age of AI",
+   "channel": "Reid Hoffman",
+   "date": "2026-12-23",
+   "duration": "7:32",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/reidhoffman-ivan-zhao-notion-rebuilt-age-of-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#reidhoffman-ivan-zhao-notion-rebuilt-age-of-ai",
+   "source_url": "https://www.youtube.com/watch?v=DVMZvi99Fdc"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
