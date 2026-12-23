@@ -1,6 +1,6 @@
 {
- "total": 1290,
- "playable": 1277,
+ "total": 1291,
+ "playable": 1278,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingapp-monk-who-solved-a-decades-old-conjecture.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#turingapp-monk-who-solved-a-decades-old-conjecture",
    "source_url": "https://www.youtube.com/watch?v=LyAvGjpVbHQ"
+  },
+  {
+   "slug": "davidsenra-media-marketing-masterclass-jordi-hays-john-coogan-tbpn",
+   "title": "A Media & Marketing Masterclass | Jordi Hays & John Coogan, TBPN",
+   "channel": "David Senra",
+   "date": "2026-12-23",
+   "duration": "10:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-media-marketing-masterclass-jordi-hays-john-coogan-tbpn.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#davidsenra-media-marketing-masterclass-jordi-hays-john-coogan-tbpn",
+   "source_url": "https://www.youtube.com/watch?v=d3OScbLK-MQ"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
