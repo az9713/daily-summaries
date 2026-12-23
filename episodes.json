@@ -1,6 +1,6 @@
 {
- "total": 1286,
- "playable": 1273,
+ "total": 1287,
+ "playable": 1274,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-sebastian-thrun-biggest-business-opportunities.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#siliconvalleygirl-sebastian-thrun-biggest-business-opportunities",
    "source_url": "https://www.youtube.com/watch?v=9jyAYHFLEd0"
+  },
+  {
+   "slug": "cleoabram-doomsday-what-next-kevin-feige",
+   "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
+   "channel": "Cleo Abram",
+   "date": "2026-12-22",
+   "duration": "8:06",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cleoabram-doomsday-what-next-kevin-feige.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#cleoabram-doomsday-what-next-kevin-feige",
+   "source_url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
