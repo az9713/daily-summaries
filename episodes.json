@@ -1,6 +1,6 @@
 {
- "total": 1296,
- "playable": 1283,
+ "total": 1297,
+ "playable": 1284,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -85,6 +85,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/norgesbank-masayoshi-son-can-society-manage-superintelligence.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#norgesbank-masayoshi-son-can-society-manage-superintelligence",
    "source_url": "https://www.youtube.com/watch?v=cfiaTM2QP78"
+  },
+  {
+   "slug": "cowenconvos-2026-retrospective",
+   "title": "Conversations with Tyler 2026 Retrospective",
+   "channel": "Conversations with Tyler",
+   "date": "2026-12-23",
+   "duration": "8:17",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cowenconvos-2026-retrospective.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#cowenconvos-2026-retrospective",
+   "source_url": "https://www.youtube.com/watch?v=VupQRPkUCeE"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
