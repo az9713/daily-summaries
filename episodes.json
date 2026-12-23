@@ -1,6 +1,6 @@
 {
- "total": 1287,
- "playable": 1274,
+ "total": 1288,
+ "playable": 1275,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/cleoabram-doomsday-what-next-kevin-feige.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#cleoabram-doomsday-what-next-kevin-feige",
    "source_url": "https://www.youtube.com/watch?v=AYJb2HVLPHY"
+  },
+  {
+   "slug": "drbriankeating-steven-strogatz-ai-ripping-math",
+   "title": "Steven Strogatz: AI Is RIPPING Math Away From Mathematicians",
+   "channel": "Dr Brian Keating",
+   "date": "2026-12-22",
+   "duration": "11:51",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/drbriankeating-steven-strogatz-ai-ripping-math.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#drbriankeating-steven-strogatz-ai-ripping-math",
+   "source_url": "https://www.youtube.com/watch?v=U5qmKrQcLbk"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
