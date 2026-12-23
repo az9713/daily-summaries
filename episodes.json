@@ -1,6 +1,6 @@
 {
- "total": 1294,
- "playable": 1281,
+ "total": 1295,
+ "playable": 1282,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/reidhoffman-ivan-zhao-notion-rebuilt-age-of-ai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#reidhoffman-ivan-zhao-notion-rebuilt-age-of-ai",
    "source_url": "https://www.youtube.com/watch?v=DVMZvi99Fdc"
+  },
+  {
+   "slug": "sourceryvc-the-anduril-thesis-100-years-of-military-history",
+   "title": "The Anduril Thesis: 100 Years of Military History",
+   "channel": "Sourcery with Molly O'Shea",
+   "date": "2026-12-23",
+   "duration": "19:31",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-the-anduril-thesis-100-years-of-military-history.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#sourceryvc-the-anduril-thesis-100-years-of-military-history",
+   "source_url": "https://www.youtube.com/watch?v=bJMF7t9-kdA"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
