@@ -1,7 +1,19 @@
 {
- "total": 1289,
- "playable": 1276,
+ "total": 1290,
+ "playable": 1277,
  "episodes": [
+  {
+   "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
+   "title": "Monk Who Solved a Decades Old Conjecture",
+   "channel": "Turing",
+   "date": "2026-12-23",
+   "duration": "9:03",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/turingapp-monk-who-solved-a-decades-old-conjecture.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#turingapp-monk-who-solved-a-decades-old-conjecture",
+   "source_url": "https://www.youtube.com/watch?v=LyAvGjpVbHQ"
+  },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
    "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
