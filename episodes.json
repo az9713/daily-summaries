@@ -1,6 +1,6 @@
 {
- "total": 1285,
- "playable": 1272,
+ "total": 1286,
+ "playable": 1273,
  "episodes": [
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-what-the-hell-is-anthropic-doing.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#matthewberman-what-the-hell-is-anthropic-doing",
    "source_url": "https://www.youtube.com/watch?v=eDYEtCdAZlA"
+  },
+  {
+   "slug": "siliconvalleygirl-sebastian-thrun-biggest-business-opportunities",
+   "title": "Google X Founder: The 3 Biggest Business Opportunities in the AI Era",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-22",
+   "duration": "6:27",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-sebastian-thrun-biggest-business-opportunities.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-22.html#siliconvalleygirl-sebastian-thrun-biggest-business-opportunities",
+   "source_url": "https://www.youtube.com/watch?v=9jyAYHFLEd0"
   },
   {
    "slug": "ryanpeterman-internet-co-creator-vint-cerf",
