@@ -1,6 +1,6 @@
 {
- "total": 1300,
- "playable": 1287,
+ "total": 1301,
+ "playable": 1288,
  "episodes": [
   {
    "slug": "xamualexander-optimistic-take-ai-infinite-beach-mathematics",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-24.html#xamualexander-optimistic-take-ai-infinite-beach-mathematics",
    "source_url": "https://www.youtube.com/watch?v=OTTVzMRayDc"
+  },
+  {
+   "slug": "latentspace-death-of-human-code-review-greptile-daksh-gupta",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "channel": "Latent Space",
+   "date": "2026-12-24",
+   "duration": "14:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-death-of-human-code-review-greptile-daksh-gupta.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-24.html#latentspace-death-of-human-code-review-greptile-daksh-gupta",
+   "source_url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"
   },
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
