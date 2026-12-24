@@ -1,6 +1,6 @@
 {
- "total": 1298,
- "playable": 1285,
+ "total": 1299,
+ "playable": 1286,
  "episodes": [
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/scientificamerican-ai-comes-for-math-emily-riehl-humbling-experience.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#scientificamerican-ai-comes-for-math-emily-riehl-humbling-experience",
    "source_url": "https://www.youtube.com/watch?v=D54G6HrVYTA"
+  },
+  {
+   "slug": "allin-hugging-face-ceo-inside-openai-hack-selling-nvidia-open-source",
+   "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+   "channel": "All-In Podcast",
+   "date": "2026-12-23",
+   "duration": "9:13",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/allin-hugging-face-ceo-inside-openai-hack-selling-nvidia-open-source.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-23.html#allin-hugging-face-ceo-inside-openai-hack-selling-nvidia-open-source",
+   "source_url": "https://www.youtube.com/watch?v=22RCfIWi4-Y"
   },
   {
    "slug": "no-priors-jensen-huang-rebuilding-trust",
