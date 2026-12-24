@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 24, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Thursday &middot; December 24, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#xamualexander-optimistic-take-ai-infinite-beach-mathematics"><span class="num">01</span><span><span class="card-title">An optimistic take on AI and the Infinite Beach of Mathematics</span><span class="card-byline">Dr. Samuel Allen Alexander · Adam Larios</span></span><span class="card-dur">8:57</span><span class="listen-state" data-slug="xamualexander-optimistic-take-ai-infinite-beach-mathematics"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="xamualexander-optimistic-take-ai-infinite-beach-mathematics" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-24.html" data-route="index">&larr; December 24, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">An optimistic take on AI and the Infinite Beach of Mathematics &mdash; December 24, 2026 <span class="dur">&middot; 8:57</span></p>
+        <audio controls preload="none" src="../podcasts/xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="xamualexander-optimistic-take-ai-infinite-beach-mathematics" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="xamualexander-optimistic-take-ai-infinite-beach-mathematics"></div>
+        <div class="episode-download"><a href="../podcasts/xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3" download>Download xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Dr. Samuel Allen Alexander</dd></div>
+        <div><dt>Published</dt><dd>December 24, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=OTTVzMRayDc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Samuel Allen Alexander reads and comments on Adam Larios's guest essay on Terence Tao's blog, which pictures mathematics as an infinite beach where each stone hides a beautiful proof or a strange new object, and asks what AI means for the mathematicians who turn those stones out of curiosity</p>
+        <h2>An optimistic take on AI and the Infinite Beach of Mathematics</h2>
+        <div>
+<p>On Dr. Samuel Allen Alexander, &quot;An optimistic take on AI and the Infinite Beach of Mathematics&quot; is Alexander&#x27;s read-through and running commentary on &quot;AI and the Infinite Beach of Mathematics&quot;, a guest essay by Adam Larios published on Terence Tao&#x27;s blog on December 20, 2026. Larios, a mathematician who has worked on the Navier-Stokes equations since 2007, pictures mathematics as a beach he first met as a six year old in the San Juan Islands, where a rock crab pinched his finger and taught him that there are monsters on the beach. Each stone is a problem, he writes, and under it there may be a beautiful proof or a strange new object. He says he turns stones out of curiosity rather than usefulness: secretly, he is looking for monsters.</p>
+<p>Into that picture, Larios brings the robots. AI systems arrived on the beach as feeble rock turners that could barely manage basic arithmetic, he writes, then grew strong enough to ace exams and find new Lyapunov functions, and then lifted a boulder that had sat unmoved for 92 years: the Navier-Stokes problem was solved. Alexander, reading this, adds his own framing. The recent run of AI results, which he calls the math apocalypse, has been bringing many more young minds into mathematics, he says, even if they arrive by routes the old guard does not approve of, and they are welcome either way.</p>
+<p>The heart of the essay is what the Navier-Stokes result actually settled. OpenAI&#x27;s announced resolution of the blow-up problem, dated September 8, 2026 in the essay, came down on the exciting side, Larios writes: solutions to the equations can blow up in finite time. That means the equations, for all their success at describing rivers, tornadoes, and cream swirling in coffee, admit behavior that real fluids never show, so the work now is to map where blow-up happens and where it does not, explain why equations derived from reasonable physical arguments allow unphysical solutions, and build models that suppress the singularities while keeping what matters. Far from ending the subject, he argues, the result is informative: it rules out a hidden maximum principle that many had sought for years, and it shows the three dimensional model is flawed in a way the two dimensional one is not, a difference his footnote ties to the vortex stretching term present in three dimensions. Alexander lingers over Larios&#x27;s description of the blow-up solution itself, rings of rotating vortices with an inner core built to break physics, and pictures the Navier-Stokes monster as a house-sized crab with flaming claws.</p>
+<p>Both men reject the fear that followed the result. There was real worry, Alexander says, that AI would kill mathematics and trigger an exodus from the field. Instead, he says, the months since have brought a renaissance: people who never thought of mathematics as more than required classes are suddenly paying attention. Larios makes the same point from inside his own practice. He had been handing the robots his half-formed ideas and watching them flesh out the full story before he could think, he writes, so he stopped, built AI-free zones into his life, and wrote the essay without AI. He misses the pace of being human, he writes, and he misses his voice. Alexander says he keeps AI-free zones too, and suggests, half seriously, that smartphone-free zones might be even better.</p>
+<p>Underneath the metaphor sits an argument about motivation. Students come to mathematics to learn and to test themselves, Larios writes, the way athletes aim to be their best at a sport rather than to invent new sports. We emulate before we create, he writes, and students will still need teachers, because human achievement and human understanding are the goal: AI only subtracts from those goals if we let it. Alexander picks at the analogy. Mathematicians, he notes, are exactly the people who constantly invent new sports, forming journals of baseball studies instead of playing baseball, and he wonders aloud whether the field has been doing mathematics wrong all along.</p>
+<p>Larios gives five reasons his awe outweighed his fear. He got to see, in his lifetime, the answer under a rock he had wondered about for nearly twenty years. The result taught the field something definite. It filled him with pride in our species, because the robots were themselves a discovery on the beach: AI, he writes, is not something happening to mathematics, it is something coming from mathematics. The problem&#x27;s story is a human story, running from Bernoulli, Euler, Navier, and Stokes through Hopf, Kolmogorov, Leray, Ladyzhenskaya, Lions, and Foias to the recent work of Córdoba, De Lellis, Székelyhidi, Alpöge, Martínez-Zoroa, and others. And the beach is infinite, so there will always be larger rocks. Infinite is an understatement, Alexander interjects: it is transfinite. Against the worry that robots will strip-mine the beach, Alexander offers Newton, whose calculus trivialized finding areas under curves and was a beginning, not an end.</p>
+<p>The essay does not dodge the casualties. Some researchers have already seen major problems solved and theses scooped, Larios writes, and the field should respond: guidelines that let students finish degrees even when AI scoops their work, evaluation standards that recognize AI-related difficulties, assessment metrics beyond paper counts, and a public message that mathematics is thriving. Here Alexander pushes back. He asks why mathematicians should be singled out for support when many people would love the same grace, and he suggests that some customs of mathematical culture are not virtues to preserve but obsolete habits to abandon.</p>
+<p>The strain falls hardest on graduate students, Larios writes: at his university the news was not met with wide celebration, and his department held a town hall where students could voice their fears, the first of several planned. Alexander calls the town hall a good idea while wondering whether it is practical help or group therapy. He also notes the strange upside: with AI&#x27;s help, a newcomer who discovers mathematics today can, in technical skill, stand at the frontier almost at once, something he calls absolutely amazing.</p>
+<p>On whether the profession itself survives, the two sources part ways. Larios argues by analogy: the camera did not end painting, it democratized image making without democratizing artistry, and what we pay a photographer for is the eye, not the machine. Just so, he writes, generations of mathematicians decided which equations were worth pointing the machine at, and mathematicians will give the results their meaning. Alexander answers with a rival analogy. Telescopes ended the profession of naked-eye astronomer, he points out, so the metaphor you choose decides the answer, and nobody knows, not even whether paid human work in general survives. He also objects to the essay&#x27;s quiet slide between mathematicians and paid professionals: plenty of people do mathematics for love, he says, and they count as mathematicians too.</p>
+<p>The essay closes with the famous seashore passage attributed to Newton, a boy finding smoother pebbles while the great ocean of truth lay undiscovered before him, and asks whether 2026 will be the year mathematics died or the year the field set sail. Alexander has no doubt. We were born too late to explore a new continent and too early for the nearest stars, he says, but just in time to be the first explorers of the open high seas of mathematics. 2026, he says, is the beginning, not the end.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Larios argues from the camera, which democratized image making but not artistry, that professional mathematicians will survive; Alexander answers with the telescope, which ended naked-eye astronomy as a job. What evidence over the next few years would tell the field which analogy it is actually living through?</li>
+<li>Larios proposes degree protections for scooped students, evaluation standards that recognize AI-related difficulties, and possibly funding for researchers rebuilding after a scoop, while Alexander asks why mathematicians should be singled out for support that others would also love to receive. Who should bear the cost of this disruption, and on what principle?</li>
+<li>If the beach is infinite but the robots keep lifting the largest rocks first, the distinctively human work moves toward choosing which problems matter and interpreting what the answers mean. Does that shift change what mathematical training should look like for the students now arriving?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> this card synthesizes two sources, as Simon directed. The first is the video &quot;An optimistic take on AI and the Infinite Beach of Mathematics&quot; on the channel Dr. Samuel Allen Alexander (watch OTTVzMRayDc), whose exact title was served identically by the YouTube player API clients Android 21.02.35, Android 20.10.38, and iOS 20.10.4, all with playability OK; the player reports a length of 2,113 seconds (35:13), and the video&#x27;s own description states that Alexander reads and commentates on the article &quot;AI and the Infinite Beach of Mathematics&quot; by Adam Larios. The summary is grounded in the video&#x27;s full English auto generated caption track, served by the player API in srv3 format (the json3 request returned the same srv3 document), with 983 text caption lines and 6,143 words spanning 0.2 to 2,114.3 seconds of the 2,113 second video. The second source is the essay itself, &quot;AI and the Infinite Beach of Mathematics&quot; by Adam Larios, a guest post on Terence Tao&#x27;s blog What&#x27;s new, dated December 20, 2026, fetched in full from https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ and saved alongside the transcript; claims from the essay are attributed to Larios and claims from the commentary to Alexander. Tao&#x27;s editor note on the post says it was initially written in a different file format and converted using AI, while Larios states in the essay that he did not use AI to write the article. Neither source presents charts or data graphics: the video is a single speaker commentary, and the essay is prose with hyperlinks and two footnotes, one of which (on the vortex stretching term) is reflected in the summary. Caption spellings were normalized to the essay&#x27;s published forms where they clearly differed, including Gödel (heard as &quot;Girdle&quot;), Foias (heard as &quot;Fojas&quot;), Alpöge (heard as &quot;Alpege&quot;), Martínez-Zoroa (heard as &quot;Martinez-Zoro&quot;), Córdoba, Gómez-Serrano, and Székelyhidi; the captions&#x27; &quot;Terry Tao&quot; is the essay&#x27;s host, Terence Tao. One short garbled stretch of the captions (rendered &quot;Barry de Jager&quot;) could not be resolved and nothing in the summary rests on it. Events the sources describe, such as OpenAI&#x27;s Navier-Stokes announcement of September 8, 2026 and the subsequent Riemann hypothesis and BSD results, are reported as the sources state them and were not independently verified here. Dedupe was run in full: no prior entry matches this video ID or normalized title, and transcript overlap against every prior local transcript peaked at 16 shared 8-grams and 13 shared 10-grams (0.26 percent of this transcript&#x27;s 8-grams), entirely against Alexander&#x27;s other videos and consisting of his recurring introduction and sign-off lines, so this is a distinct episode.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-24.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 24, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "xamualexander-optimistic-take-ai-infinite-beach-mathematics": "An optimistic take on AI and the Infinite Beach of Mathematics"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
