@@ -1,7 +1,19 @@
 {
- "total": 1299,
- "playable": 1286,
+ "total": 1300,
+ "playable": 1287,
  "episodes": [
+  {
+   "slug": "xamualexander-optimistic-take-ai-infinite-beach-mathematics",
+   "title": "An optimistic take on AI and the Infinite Beach of Mathematics",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-24",
+   "duration": "8:57",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-optimistic-take-ai-infinite-beach-mathematics.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-24.html#xamualexander-optimistic-take-ai-infinite-beach-mathematics",
+   "source_url": "https://www.youtube.com/watch?v=OTTVzMRayDc"
+  },
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
    "title": "Monk Who Solved a Decades Old Conjecture",
