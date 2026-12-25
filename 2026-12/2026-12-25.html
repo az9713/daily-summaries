@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 25, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Friday &middot; December 25, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking"><span class="num">01</span><span><span class="card-title">Phantom Neuro&#x27;s Implant Lets You Control a Robot by Thinking | E2379</span><span class="card-byline">This Week in Startups · Jason Calacanis · Connor Glass · Damien Lewke</span></span><span class="card-dur">13:26</span><span class="listen-state" data-slug="twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-25.html" data-route="index">&larr; December 25, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Phantom Neuro&#x27;s Implant Lets You Control a Robot by Thinking | E2379 &mdash; December 25, 2026 <span class="dur">&middot; 13:26</span></p>
+        <audio controls preload="none" src="../podcasts/twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking"></div>
+        <div class="episode-download"><a href="../podcasts/twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking.mp3" download>Download twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>This Week in Startups</dd></div>
+        <div><dt>Published</dt><dd>December 25, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=wFXy-ePSPo4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Jason Calacanis interviews Phantom Neuro founder Connor Glass on an implant that reads residual muscle signals so amputees can fly drones, move robotic hands, and type by thought alone, then Nebulock founder Damien Lewke on running 90 customer interviews in 90 days to land design partners</p>
+        <h2>Phantom Neuro&#x27;s Implant Lets You Control a Robot by Thinking | E2379</h2>
+        <div>
+<p>On This Week in Startups, &quot;Phantom Neuro&#x27;s Implant Lets You Control a Robot by Thinking | E2379&quot; pairs two very different conversations. Host Jason Calacanis first interviews Dr. Connor Glass, the founder and chief executive of Phantom Neuro, whose muscle-signal implants and wearables let amputees control robotic hands, computer cursors, and drones by thought alone. Calacanis says his friend D. A. Wallach, an investor, tipped him to the company, and he opens by playing demo footage and asking Glass to narrate what is on screen.</p>
+<p>The first demo shows a man who has lost an arm wearing the company&#x27;s wearable on his residual limb and wirelessly piloting an off-the-shelf drone. Glass explains that the man is imagining moving his thumb as if he were pushing a joystick, and the system reads the electrical signals from his muscles and turns them into directional commands for the drone. The wearable version, called the Phantom Force, simply sticks onto the skin. The same decoding drives a robotic hand, Glass says: the system takes the signals associated with whatever the person intends to do and tells the machine to do that.</p>
+<p>Calacanis then asks about the device he has seen in the demos that looks like a strip about three inches long with a round disc, like an AirTag, attached. Glass says the clear strip is an electrode array, a set of sensors embedded in a ribbon, and the disc holds the wireless electronics. Signals travel from the sensors to the electronics, are amplified, and are sent wirelessly out of the body to the drone or robotic limb. The whole thing is implanted under the skin, sitting around the residual limb or arm much like an armband or a watch band.</p>
+<p>Glass places the work in the field of human-machine interfacing, the same field as Neuralink and Meta&#x27;s neural armband, which he notes works on the same muscle-signal principle as Phantom Neuro&#x27;s technology and lets wearers click and move a cursor in their field of view while using smart glasses. The ground zero, he says, was DARPA, the Defense Advanced Research Projects Agency, which spent billions of dollars roughly twenty years ago testing whether it was feasible to tap into the human nervous system, starting with people with limb loss, spinal cord injury, and stroke, and expanding toward human augmentation. What is happening now at Neuralink, Synchron, Phantom Neuro, and others, he says, is that decades of academic work finally translating into the commercial sector.</p>
+<p>A photo shows Glass with the first person to receive the implants, a man named Michael, as part of the company&#x27;s ongoing clinical trial in Australia. Glass is shown wirelessly interrogating the device, extracting data from the implant under Michael&#x27;s skin and sending it to a laptop. In a video clip, Michael uses the implant to move a mouse cursor on a MacBook, clicking and typing out a &quot;hello world&quot; message on an on-screen keypad. Glass stresses that the implant is a platform: once the signals are available, developers can build applications on top of them, which is why neurotechnology is drawing so much investor interest. The obvious use is a robotic limb that mimics the missing one, but the same signals can drive a computer instead.</p>
+<p>Calacanis asks whether a person with one hand could use the phantom limb for the home-row keys their missing hand would have covered while the intact hand types normally. Glass says that is absolutely feasible, and that the experience is customizable rather than one size fits all: the missing limb could handle hot keys or other functions so the person can interact with a computer two-handed again, with the control being wireless rather than a robotic hand physically pressing keys.</p>
+<p>On commercial readiness, Glass says Neuralink has roughly 30 participants implanted with its brain technology, while Phantom Neuro has implanted two people and is about to implant another. For decades, he says, the field demonstrated feasibility in comfortable laboratory settings; the hardest part is making the technology work in a person&#x27;s home. Venture capital flowing into neurotechnology, robotics, and artificial intelligence is funding the research and iteration needed to close that gap, and he expects these technologies to be applied at scale over the coming five to ten years.</p>
+<p>Battery, it turns out, is not a blocker. The implant has no onboard battery at all. It is continuously powered the way a phone charges on a wireless charging mat, through infrastructure built into the prosthesis socket, drawing on the same battery that powers the robotic system. The wearable version does carry a battery, and Glass says it can last a day or multiple days.</p>
+<p>An older wearable demo shows a user moving individual fingers and rotating the wrist of a robotic hand, and the wrist keeps rotating, a full 360 degrees, over and over, in both directions, which no human wrist can do. Glass invites the audience to imagine a manual laborer, the kind of worker who often loses a limb in a traumatic accident, fitted with a spinning screwdriver attachment instead of a hand. A person could, in his telling, surpass human capability. Glass adds his broader view: biological evolution has reached its peak and can no longer keep pace with technology, and neural interfaces, robotics, and edge computing are how humans will maintain their relevance and expand what they can do.</p>
+<p>The applications extend well beyond limb loss. Glass says almost everyone with a stroke, spinal cord injury, or ALS still has signals traveling from the brain down to the muscles; in 90 percent or more of cases, signals can be found when the person attempts to move their fingers, even when no movement is visible. Phantom Neuro has tested wearables on paralyzed people who, just by having a device stuck on a limb, controlled mouse cursors, computers, and robotic limbs, with nothing implanted and nothing touching the brain.</p>
+<p>From there the conversation turns to defense. DARPA funded this research to expand human capability, not as a health care investor, and Glass says openly that Phantom Neuro is actively working on defense applications. The military has largely moved away from large exoskeletons, he says, because powerful motors strapped to a body could tear a person apart without extremely good control. The real application is replacing handheld touch interfaces, games controllers, tablets, and voice with the human body as a universal controller for drones, computers, and ground vehicles, so a person can interact with complex machines while still carrying out their primary mission. It is, he says, about multitasking and integrating human and machine more efficiently, not about making an individual stronger, and he calls the technology 100 percent strategic.</p>
+<p>Raising money for this was slow. Glass was a medical doctor doing a research fellowship at Johns Hopkins when he decided to pivot and start the company alone, with no prior company behind him, and it took him a year and a half to bring investors in. Venture capitalists do not love implantable medical devices, he says: the risk is high, the timelines are long, and a company can win FDA approval and still not get paid after spending tens or hundreds of millions of dollars. A friends and family round was impossible, because an implantable system needs millions of dollars from the start. He had to find technically savvy investors who could read the literature and see that using muscle signals to control machines had already been proven over decades. Elon Musk&#x27;s Neuralink announcement then made the field mainstream, and investors have come to see that a muscle-based approach can target many of the same populations as brain implants, with implications far beyond health care. The company is based in Austin, and Glass says its hardest hires are machine learning scientists who can build foundation models and decoding algorithms for these use cases.</p>
+<p>After a sponsor break, co-host Lon Harris introduces the second conversation: Damien Lewke, founder and chief executive of Nebulock, an AI-native security platform whose agents continuously hunt for attackers inside a company&#x27;s systems. Lewke shares his screen to present the method he calls 90 in 90: ninety customer interviews in ninety days, run when Nebulock was a one-person company. He is a solo founder, and Nebulock now has 65 people.</p>
+<p>Lewke says he believes in two principles: a founder must continuously test their core thesis, and it is arrogant to assume that at the start you have discovered some strange secret and nothing needs to change. The 90 in 90 was a big, accountable goal, set before he had raised any venture money, designed to answer three questions: is the problem worth solving, is it a key priority for customers, and which of his assumptions needed to be challenged? His background made him want outside evidence: he had worked as an operator at the Department of Defense, built products at CrowdStrike and Arctic Wolf, and done graduate work at MIT. The interviews validated the thesis, shaped the roadmap, and caught a couple of key architectural assumptions he had gotten wrong. They also produced his first eight design partners, all eight of whom became paying customers, and one conversation led to an introduction that prompted Bain Capital Ventures to lead his seed round.</p>
+<p>Getting the interviews took guerrilla effort: cold outreach, working through investors, LinkedIn messages including recorded videos sent to prospects, and the MIT and UCLA alumni networks. Once a meeting is booked, Lewke says, the work is homework. Research the person, research the business, and find common ground. Asking a customer questions that are easily searchable is, in his words, a cardinal sin of discovery; for a public company there are regulatory filings and news coverage, and a founder should understand the state of the business, especially one in transition, before the call. Common ground matters because people are people: a shared sports team, a television show, a LinkedIn post. His worked example is a hypothetical prospect whose post about cutting her security alert backlog in half gives him an opener about where she has invested her time, talent, and treasure.</p>
+<p>His most recommended book is The Mom Test by Rob Fitzpatrick, which he says can be finished on a train ride at double speed. Its core discipline is to get customers talking about their lives instead of your idea, to focus on specifics, and to ask about what people have actually done in the past rather than their opinions about the future. You have two ears and one mouth, he says, quoting his first grade teacher: listen more than you talk.</p>
+<p>The six questions themselves fall into two buckets. The first bucket is priority and cost. Question one: what are the three most important things you need to accomplish this year? The point is to learn whether your problem is actually one of their priorities. Question two: how have you tried to solve this problem before? A problem can be a stated top priority, but if they have never done anything about it, Lewke treats that as a yellow flag: they are still in market discovery mode, likely headed for a formal procurement process, and will not have a clear view of what they need. Question three, which he calls the most important in the bucket: what did your previous attempt require in time, talent, and treasure? If a company hired a team for the problem, people are earning salaries on it and it clearly matters; if they outsourced it to a services provider, the conversation will be more economic than value oriented.</p>
+<p>The second bucket is what they would buy, and why. Question four: knowing what you know now, what would you approach differently? That reveals the desired future state and the timeline. Question five: describe the thing you want in five words or less, and then talk pricing. Lewke found open-ended pricing conversations less useful than naming a price point and watching the reaction: if a prospect looks shocked at a figure like $100,000, that is information, and if they say it sounds cheap, you may be undercharging. Question six, the one he calls the most important for building a network: who else should I speak with? Only eight of his ninety interviewees became design partners, because timing is not right for everyone, but a willingness to open up a personal network is a non-verbal signal that the conversation was genuinely valuable, since the person introducing you is putting their own reputation alongside yours. Throughout, he warns against solutioning: if you are drilling into widgets, buttons, and specific workflows in a thirty-minute conversation, you have not listened enough to the problem.</p>
+<p>Calacanis closes by praising the discipline on display. A name like 90 in 90, or his own 30 in 30 variant of thirty demos in thirty days, signals a business athlete, he says, and when Lewke described the program to investors, it aligned his team and marked him as a founder who would not fail for lack of understanding his customers. Calacanis says investors run a pre-mortem on every deal, a practice he attributes to Roelof Botha at Sequoia, writing down why a startup would fail; for Nebulock, customer understanding, sales, and discipline would not be on that list. Lewke adds that an interview beats a sales call early on because the pool of early adopters in any market is finite, a point he connects to Crossing the Chasm, and the goal is to build a relationship and understand the market&#x27;s timing, moving to a customer conversation only when the timing is right. His wider reading list is The Challenger Sale, Good to Great, and Four Steps to the Epiphany. Harris notes the same homework principle transformed his own podcast booking outreach: adding a sentence or two about why he was interested in a specific person sharply improved his response rates. Lewke describes his research tiers as personal, what a prospect has said publicly about the problem on LinkedIn, X, Substack, or podcasts; professional, mutual connections and alumni ties that triangulate an introduction; and general background. Asked where his phrase time, talent, and treasure comes from, Lewke credits his parents, both former lawyers, and a literate household. He is based in Boston and splits his time with the Bay Area.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Glass expects muscle-signal interfaces to reach people at scale within five to ten years, but Phantom Neuro has implanted two people so far and the hardest problem is making lab technology work reliably in a home. What has to go right, in clinical evidence, manufacturing, and reimbursement, for that timeline to hold?</li>
+<li>Phantom Neuro&#x27;s implant is deliberately a platform, and Glass is open about defense work that would make the human body a universal controller for drones and vehicles. Who should set the boundaries on what these interfaces get connected to, and how should a company weigh defense revenue against its medical mission?</li>
+<li>Lewke&#x27;s 90 in 90 converted eight of ninety interviews into design partners and one introduction into a seed round, and he treats an offered introduction as the truest signal an interview went well. For a founder with limited time, how should they weigh the network compounding of many interviews against the depth of a few, and what would tell them the method is not working?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded in the video&#x27;s full English caption track (the auto generated ASR track, the only English track the player serves for this video), fetched via the YouTube player API in srv3 format and saved verbatim as transcript.txt in the build directory: 1,650 caption segments, 11,026 words, spanning 0.1 to 3,241.1 seconds of the 3,243 second video. The player API client Android 21.02.35 served the exact title, &quot;Phantom Neuro&#x27;s Implant Lets You Control a Robot by Thinking | E2379&quot;, with playability OK; the other player clients checked returned login required or error responses, so the title rests on that one client, and it matches the title given in the video description. The player serves the title with a typographic apostrophe in &quot;Phantom Neuro&#x27;s&quot;; a straight apostrophe is used in this summary. Simon&#x27;s screenshot showed the title truncated as &quot;Phantom Neuro&#x27;s Implant Lets You Control a Robo...&quot;, with 2K views, 15 likes, and a &quot;1d ago&quot; posting time, and its visible caption line, &quot;great conversations for you. First up, we&#x27;re bringing on Conor Glass. He&#x27;s the&quot;, appears in the transcript at the start of the episode, confirming this is the commissioned video. Name spellings follow the video description and official sources rather than the ASR track, and the differences are disclosed here: the ASR track and Calacanis&#x27;s spoken introduction render the Phantom Neuro founder as &quot;Conor Glass&quot;, while the video description and the company&#x27;s own materials spell &quot;Connor Glass&quot;, which is used here; the ASR track renders the Nebulock founder as &quot;Damian Loki&quot; and &quot;Damian Lukey&quot; and Calacanis addresses him as Damian throughout, while the video description and the episode thumbnail spell &quot;Damien Lewke&quot;, which is used here; the ASR track renders co-host Lon Harris as &quot;Lan&quot;; it renders Glass&#x27;s fellowship institution as &quot;a Hopkins&quot;, read here as Johns Hopkins, and the Sequoia partner Calacanis credits for the pre-mortem practice as &quot;Rule of Both&quot;, read here as Roelof Botha. The first implant recipient&#x27;s first name, Michael, is used as spoken; the ASR track renders his surname phonetically and it could not be confirmed, so the surname is omitted. The episode contains three sponsor reads (Northwest Registered Agent and G2I in the first conversation, and Deel between the conversations); they are noted as sponsor reads rather than summarized as content. Figures stated in the episode, including Neuralink&#x27;s roughly 30 implanted participants, Phantom Neuro&#x27;s two implant recipients, the 90 percent signal figure, and Nebulock&#x27;s 65 employees and eight for eight design partner conversion, are the speakers&#x27; claims as stated and were not independently verified here. Dedupe was run in full: no prior entry matches this video ID or normalized title, and transcript overlap against every prior local transcript peaked at 305 shared 8-grams and 295 shared 10-grams, all of it against other This Week in Startups episodes and consisting entirely of the show&#x27;s repeated sponsor read scripts (the G2I and Northwest Registered Agent reads); zero shared n-grams touched this episode&#x27;s interview content, so this is a distinct episode.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-25.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 25, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking": "Phantom Neuro's Implant Lets You Control a Robot by Thinking | E2379"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
