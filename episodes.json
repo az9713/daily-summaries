@@ -1,6 +1,6 @@
 {
- "total": 1301,
- "playable": 1288,
+ "total": 1302,
+ "playable": 1289,
  "episodes": [
   {
    "slug": "xamualexander-optimistic-take-ai-infinite-beach-mathematics",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-death-of-human-code-review-greptile-daksh-gupta.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-24.html#latentspace-death-of-human-code-review-greptile-daksh-gupta",
    "source_url": "https://www.youtube.com/watch?v=-qR0XiuQCDo"
+  },
+  {
+   "slug": "newsthink-why-are-there-so-many-young-billionaires",
+   "title": "Why Are There So Many Young Billionaires",
+   "channel": "Newsthink",
+   "date": "2026-12-24",
+   "duration": "10:07",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/newsthink-why-are-there-so-many-young-billionaires.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-24.html#newsthink-why-are-there-so-many-young-billionaires",
+   "source_url": "https://www.youtube.com/watch?v=nM9JjHVg_FM"
   },
   {
    "slug": "turingapp-monk-who-solved-a-decades-old-conjecture",
