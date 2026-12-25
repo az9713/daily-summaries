@@ -1,7 +1,19 @@
 {
- "total": 1302,
- "playable": 1289,
+ "total": 1303,
+ "playable": 1290,
  "episodes": [
+  {
+   "slug": "twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking",
+   "title": "Phantom Neuro's Implant Lets You Control a Robot by Thinking | E2379",
+   "channel": "This Week in Startups",
+   "date": "2026-12-25",
+   "duration": "13:26",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-25.html#twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking",
+   "source_url": "https://www.youtube.com/watch?v=wFXy-ePSPo4"
+  },
   {
    "slug": "xamualexander-optimistic-take-ai-infinite-beach-mathematics",
    "title": "An optimistic take on AI and the Infinite Beach of Mathematics",
