@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 26, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Saturday &middot; December 26, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#semianalysis-2027-outlook-money-is-the-new-bottleneck"><span class="num">01</span><span><span class="card-title">2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)</span><span class="card-byline">SemiAnalysis · Jordan Nanos · Clara Ee · Nick · Abhilash</span></span><span class="card-dur">9:18</span><span class="listen-state" data-slug="semianalysis-2027-outlook-money-is-the-new-bottleneck"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="semianalysis-2027-outlook-money-is-the-new-bottleneck" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-26.html" data-route="index">&larr; December 26, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View) &mdash; December 26, 2026 <span class="dur">&middot; 9:18</span></p>
+        <audio controls preload="none" src="../podcasts/semianalysis-2027-outlook-money-is-the-new-bottleneck.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/semianalysis-2027-outlook-money-is-the-new-bottleneck.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="semianalysis-2027-outlook-money-is-the-new-bottleneck" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="semianalysis-2027-outlook-money-is-the-new-bottleneck"></div>
+        <div class="episode-download"><a href="../podcasts/semianalysis-2027-outlook-money-is-the-new-bottleneck.mp3" download>Download semianalysis-2027-outlook-money-is-the-new-bottleneck.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>SemiAnalysis</dd></div>
+        <div><dt>Published</dt><dd>December 26, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=rfLgMnNM0JY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">The SemiAnalysis Weekly year-end roundtable, hosted by Jordan Nanos with Clara Ee, Nick, and Abhilash, grades 2026 and lays out graded predictions for 2027 on who pays for the AI buildout, neocloud financing, GPU rental prices, and the memory cycle</p>
+        <h2>2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)</h2>
+        <div>
+<p>On SemiAnalysis, &quot;2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)&quot; is the year-end episode of SemiAnalysis Weekly, recorded as a roundtable. Host Jordan Nanos is joined by three colleagues from different parts of the firm: Clara Ee from the networking and industry models team, Nick from core research, and Abhilash, who runs the consulting business. They look back at 2026 and finish with predictions for 2027 that Nanos says they will be graded on in twelve months.</p>
+<p>The conversation opens with how their own work changed during the year. Nick says he started using Claude Code in the first week of January, after a colleague, Doug, pushed it. The firm&#x27;s article &quot;Claude Code is the Inflection Point&quot; kicked off their year: they took it on a road show to investors in New York, got plenty of pushback, and then watched the stocks start moving in March and rip through the summer.</p>
+<p>Clara came later. She started in July, having relied before that on Claude inside Excel and heavy spreadsheet modeling. The shift to dashboards changed her work, and she says she spent about $25,000 on AI tools in the first two weeks of December alone. She calls herself a Claude Code loyalist, saying that every coding interface is like getting to know a new person, and she understands Claude&#x27;s mistakes and hallucinations better than any rival&#x27;s.</p>
+<p>Abhilash started in February and was kicking himself for not starting sooner. The consulting team was set up in October 2025, and in January he was its only member, running five projects at once the old-fashioned way: making every cell in Excel himself, making every design change in the slides himself, and reading every document himself. He has since switched his loyalty to Perplexity Computer, which he uses as a control plane, replying to fifty emails a day and tracking his Slack messages through it.</p>
+<p>Nick says there was no single model release that changed things for him. Usage ground steadily higher instead, through releases like Fable, and into more and more of his routines. He switched to Astra for a while, drifted back to Opus, uses Perplexity Computer heavily in Slack and on mobile, and has taken to voice conversations with an agent while running or walking, talking through technical topics out loud to understand them better.</p>
+<p>Asked for the biggest market moment of the year, Nick picks the firm&#x27;s June note on the 800 volt and CPO push-out. SemiAnalysis argued that the highest-beta, most aggressively priced stocks were overpriced because the technology, 800-volt datacenter power and co-packaged optics, was being pushed out. They were nervous publishing it and got a ton of backlash. For Nick, the excitement of the job is a differentiated call that moves a stock five or ten percent the moment it publishes.</p>
+<p>Clara offers the counterpoint. Her panel-level packaging note moved nothing, which still stings, though she concedes it was super technical, far out, and a small piece of revenue. She says the firm is often two or three months early: they observed early that near-packaged optics programs do not require high-power lasers, which changes the supply and demand dynamic in the laser market, and they were saying in March that CPO adoption would not be as big as everyone thought, well before it became a landmark call.</p>
+<p>Abhilash names a different moment as the most consequential for consulting clients: the Jensen news cycle. Before it, he says, Nvidia was playing the role of central bank of AI very effectively, supporting the neoclouds, the labs, and the off-takers who did not have the standalone creditworthiness to raise huge amounts of debt and equity. Then the IFR rule came out restricting remote access, interest rates in the credit markets went up, and within fifteen days the credit markets dried up pretty significantly. Neoclouds with signed contracts were suddenly back at the table, renegotiating off-takers, looking for new investors, and wondering whether the chips could even come to their datacenter sites.</p>
+<p>His top theme of the year is alternative silicon. The year started with Nvidia holding a clear lead in both training and inference. Working closely with alternative silicon vendors, the consulting team found them genuinely good along parts of the throughput and latency curve, and then started seeing real deals signed between those vendors and consequential players. He expects that theme to emerge even more significantly in 2027. Nanos puts it more bluntly: it was a slow boil-the-frog process, but for inference, 2026 was the year the CUDA moat ended.</p>
+<p>Nick&#x27;s theme is the shift in the questions clients asked. From the beginning of the year through June, everyone cared about supply and bottlenecks: what is the bottleneck, and what is the next bottleneck. Then it became demand. Investors asked how to model demand, whether AI lab revenue is real, and what ARR is at any point in time. Finally it became who pays for all of it. Nanos sums it up: the bottleneck moved from components in the supply chain to capital. Money is the new bottleneck.</p>
+<p>Clara&#x27;s theme is optics, and how investor understanding kept evolving, roughly every two months. First came the CPO trade on technological advantage, then a phase of quantifying the components, then near-packaged optics in the third quarter, then ever more granular work on components and on differences between deployment types. By the end of the year, she says, investors were hunting for shorts and trying to differentiate them from the long-term winners.</p>
+<p>On which hyperscalers set networking architecture assumptions, Clara says it is slightly fragmented, but a top group drives the demand side: Nvidia and AMD in one camp, and then AWS with its Trainium program. The top four players each have a distinct philosophy on sourcing vendors, bargaining, and investing, with AWS&#x27;s relationships with suppliers like Lumentum as an example of the vendor-specific dynamics everyone else has to model around.</p>
+<p>Clara also describes moving from Singapore to San Francisco this year, and a diligence style built on sense checks. She had just come back from a China supply-side trip with a colleague, Timothy. Often, she says, you do not need the actual numbers: sitting with the management teams who make the decisions and hearing how they talk frames demand more accurately, in a directional manner, than hard information would.</p>
+<p>The panel then turns inward. The biggest change at SemiAnalysis itself was headcount: the firm passed one hundred people during the year. Nick realized just before the mid-November offsite that he no longer knew everybody, and Clara says she gave up tracking new joiners in March, though she still keeps up with the AI supply chain team and its neighbors. Abhilash points to two other changes: research consumption inside the firm shifted from reading every note to API-based consumption, and in October the firm finally got a proper New York City office with room for more than ten people in two rooms. It was, he says, a huge evolution in how he thinks about the company: not really a startup anymore.</p>
+<p>For the predictions round, Nanos warns them he prepared none of the questions, that they will revisit the calls in exactly twelve months, and that a correct prediction earns a prize Labubu. Abhilash goes first: he expects at least four neocloud acquisitions next year, at five hundred million dollars or more each, with liquidations counting toward the total. The panel sets the line at four and a half and takes the over. The logic is that the big players will scoop up smaller ones for datacenter capacity, access to power, and sites that are ready, possibly for pennies on the dollar, and that Southeast Asian neoclouds holding GPUs sold out of Chinese off-take deals are candidates as the IFR rule comes into play by February. Nanos agrees on the count but is bullish that most neoclouds will not go bankrupt, because they hold profitable five-year contracts, and he thinks the big players will mostly build sites they fully control rather than pick up operations that were not working.</p>
+<p>Nick&#x27;s prediction is about CPUs. He expects CPU unit growth in 2027 on the same order as Nvidia GPU growth, and, the hotter part, that CPUs keep growing in 2028 even through a pretty big reduction in accelerator capex. The logic is that GPUs and ASICs train and run the models, but CPUs are needed to act on them, to run the harness and implement what the models produce, and the industry is moving toward implementation and multi-agent swarms. GPU performance grows far faster per year than CPU performance, so more CPU units are needed just to hold the ratio between them, and since the Vera Rubin generation does not raise the CPU to GPU ratio the way the GB200 and GB300 did relative to Hopper, more standalone CPU-only nodes should ship. The panel formalizes it: December 2027&#x27;s monthly CPU shipment growth rate, in percentage terms, will exceed the GPU figure.</p>
+<p>Clara predicts that at some point next year investors will start trying to quantify compute efficiency, at the level of whole systems: for the same hardware, the same model, and the same interactivity, how much throughput uplift comes from software and algorithmic improvements. She and Nick agree that uplift could exceed the hardware efficiency gains going into next year, which is highly deflationary for the AI trade and could feed a downcycle. There is a limit, Nanos notes, the speed of light, the laws of physics. The panel points out that models have already been used to squeeze much better inference performance out of Ampere GPUs that are seven years old.</p>
+<p>Nanos offers his own hot take last: at some point next year, OpenAI reclaims its spot as the model the median Twitter user thinks is the best in the world. OpenAI&#x27;s current model, Astra, is unbelievable, he says, at tasks the average software engineer does not do, in quant trading, materials science, and chip design, and it tops the firm&#x27;s GDPx benchmark. What it lacks is the mix of instruction following, personality, and design taste that Claude keeps leading on. If OpenAI translates that domain strength into the average person&#x27;s experience, the vibes will follow. He adds a related prediction: SemiAnalysis&#x27;s own company AI spend could tick over to a majority share for OpenAI.</p>
+<p>The loyalty roundtable that follows splits the panel. Clara is one hundred percent Claude. Nick is generally Claude and Opus, though he uses Astra too. Abhilash is an Astra loyalist, on version 6.3, and says he makes decks in fewer steps with Codex and Computer than with Fable 5.2, though he notes that when he asked Perplexity Computer that morning which model it was running, it told him Opus 5.5. Nanos recuses himself: he has used Gemini Neon exclusively for three weeks, because he finds its writing style so much easier to understand, and understanding the model&#x27;s output matters more to him than one-shot answers. The panel tallies the vote and concludes the firm is still majority Claude. They sign off with a Merry Christmas and a promise to talk in 2027.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>Money is the new bottleneck: if capital rather than chips or power is now the binding constraint on the AI buildout, which projects get rationed first when credit tightens, and who does the rationing, lenders, hyperscalers, or Nvidia?</li>
+<li>The panel expects at least four neocloud acquisitions or liquidations above five hundred million dollars in 2027, while also arguing that most neoclouds hold profitable five-year contracts that protect them. What would have to change for the consolidation call to fail?</li>
+<li>Nick expects CPU shipments to outgrow GPUs through an accelerator capex downcycle because agentic workloads need CPUs to act on model output. What evidence arriving during 2027 would confirm that thesis earliest, and what would kill it?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded in the video&#x27;s full creator-uploaded English caption track (the en-US track, not the auto-generated one), fetched via the YouTube player API in srv3 format and saved verbatim as transcript.txt in the build directory: 608 caption segments, 6,590 words, spanning 14.9 to 2,478.9 seconds of the 2,507 second video. The English ASR track (1,146 segments, 7,443 words) was fetched as a cross-check and covers the same span and content. The player-served title, &quot;2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)&quot;, was identical on the Android 21.02.35, Android 20.10.38, and iOS 20.10.4 player clients, all with playability OK; the web embedded client returned an error. The watch ID, rfLgMnNM0JY, was resolved from the SemiAnalysis channel&#x27;s videos page, where this is the newest upload: 669 views and &quot;3h ago&quot; when fetched at about 07:27 PST on December 26, 2026, consistent with Simon&#x27;s screenshot, which showed the title truncated as &quot;2027 Outlook - Money Is the New Bottleneck. Wh...&quot;, with 332 views, 15 likes, and a &quot;2h ago&quot; posting time at 06:22 PST. The speakers are the people actually heard in the episode: host Jordan Nanos with Clara Ee, Nick, and Abhilash. SemiAnalysis promo descriptions of the special named other analysts, Reyk Knutsen and Jeremie Eliahou Ontiveros, who do not speak in the video, so this summary follows the audio. Nick&#x27;s and Abhilash&#x27;s surnames are never spoken in the episode and are not stated here. The ASR track renders Abhilash as &quot;Avalash&quot; and in one place renders Clara as &quot;Meta&quot;; the creator track&#x27;s spellings are used throughout. IFR is the interim final rule restricting remote access to chips, as the panel describes it, and CPO and NPO are co-packaged and near-packaged optics. The episode is a talking-head roundtable and presents no charts or infographics in its audio, so none are described; promo material for the special mentioned a datacenter gigawatt chart, but no such chart is walked through in the episode. Figures stated in the episode, including the roughly $25,000 of AI spend in two weeks, the firm passing one hundred people, and the four and a half line on neocloud deals, are the speakers&#x27; claims as stated and were not independently verified here. Dedupe was run in full: no prior entry matches this video ID or normalized title, and transcript overlap against every prior local transcript peaked at 2 shared 8-grams and 0 shared 10-grams, about 0.03 percent of this transcript&#x27;s 8-grams, so this is a distinct episode.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-26.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 26, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "semianalysis-2027-outlook-money-is-the-new-bottleneck": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
