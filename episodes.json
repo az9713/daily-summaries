@@ -1,6 +1,6 @@
 {
- "total": 1305,
- "playable": 1292,
+ "total": 1306,
+ "playable": 1293,
  "episodes": [
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/startalk-heat-problem-no-one-talks-about-running-ai-in-space.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#startalk-heat-problem-no-one-talks-about-running-ai-in-space",
    "source_url": "https://www.youtube.com/watch?v=69fDK_EVNio"
+  },
+  {
+   "slug": "theeconomist-ai-in-2027-faster-than-anyone-expects",
+   "title": "AI in 2027: faster than anyone expects | The Economist",
+   "channel": "The Economist",
+   "date": "2026-12-26",
+   "duration": "5:55",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theeconomist-ai-in-2027-faster-than-anyone-expects.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#theeconomist-ai-in-2027-faster-than-anyone-expects",
+   "source_url": "https://www.youtube.com/watch?v=NcjogL087yU"
   },
   {
    "slug": "twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking",
