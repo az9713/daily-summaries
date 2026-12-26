@@ -1,6 +1,6 @@
 {
- "total": 1304,
- "playable": 1291,
+ "total": 1305,
+ "playable": 1292,
  "episodes": [
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semianalysis-2027-outlook-money-is-the-new-bottleneck.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#semianalysis-2027-outlook-money-is-the-new-bottleneck",
    "source_url": "https://www.youtube.com/watch?v=rfLgMnNM0JY"
+  },
+  {
+   "slug": "startalk-heat-problem-no-one-talks-about-running-ai-in-space",
+   "title": "The Heat Problem No One Talks About: Running AI in Space",
+   "channel": "StarTalk",
+   "date": "2026-12-26",
+   "duration": "7:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/startalk-heat-problem-no-one-talks-about-running-ai-in-space.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#startalk-heat-problem-no-one-talks-about-running-ai-in-space",
+   "source_url": "https://www.youtube.com/watch?v=69fDK_EVNio"
   },
   {
    "slug": "twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking",
