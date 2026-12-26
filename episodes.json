@@ -1,6 +1,6 @@
 {
- "total": 1308,
- "playable": 1295,
+ "total": 1309,
+ "playable": 1296,
  "episodes": [
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/joelonsdale-trumps-science-advisor-predicts-the-next-decade.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#joelonsdale-trumps-science-advisor-predicts-the-next-decade",
    "source_url": "https://www.youtube.com/watch?v=Sx8r3skCBV8"
+  },
+  {
+   "slug": "imagination-action-nanotechnology-shaping-future-of-everything",
+   "title": "How Nanotechnology Is Shaping the Future of Everything | Studio Sessions",
+   "channel": "Imagination in Action",
+   "date": "2026-12-26",
+   "duration": "10:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/imagination-action-nanotechnology-shaping-future-of-everything.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-26.html#imagination-action-nanotechnology-shaping-future-of-everything",
+   "source_url": "https://www.youtube.com/watch?v=JbAIIOyzw6E"
   },
   {
    "slug": "twist-phantom-neuro-implant-lets-you-control-a-robot-by-thinking",
