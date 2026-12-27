@@ -1,6 +1,6 @@
 {
- "total": 1313,
- "playable": 1300,
+ "total": 1314,
+ "playable": 1301,
  "episodes": [
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-f1-synthetic-arithmetic-cohomology-full-bsd.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-27.html#xamualexander-f1-synthetic-arithmetic-cohomology-full-bsd",
    "source_url": "https://www.youtube.com/watch?v=OZIPykavG7g"
+  },
+  {
+   "slug": "natebjones-people-lost-16-billion-to-fraud-in-2025-protect-your-family-2027",
+   "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
+   "channel": "AI News & Strategy Daily | Nate B Jones",
+   "date": "2026-12-27",
+   "duration": "7:56",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/natebjones-people-lost-16-billion-to-fraud-in-2025-protect-your-family-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-27.html#natebjones-people-lost-16-billion-to-fraud-in-2025-protect-your-family-2027",
+   "source_url": "https://www.youtube.com/watch?v=wtEzkMzKj1A"
   },
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
