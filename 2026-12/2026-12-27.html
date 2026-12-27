@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 27, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Sunday &middot; December 27, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra"><span class="num">01</span><span><span class="card-title">How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra</span><span class="card-byline">David Senra · Bret Taylor</span></span><span class="card-dur">14:37</span><span class="listen-state" data-slug="davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-27.html" data-route="index">&larr; December 27, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra &mdash; December 27, 2026 <span class="dur">&middot; 14:37</span></p>
+        <audio controls preload="none" src="../podcasts/davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra"></div>
+        <div class="episode-download"><a href="../podcasts/davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3" download>Download davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>David Senra</dd></div>
+        <div><dt>Published</dt><dd>December 27, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=SqWNNX5L-mA" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">David Senra talks with Bret Taylor, co-founder and chief executive of Sierra and chairman of OpenAI, about what AI does to competition, from becoming Facebook's chief technology officer at 29 and co-leading Salesforce to the personal lessons Taylor drew from nearly failing in the biggest job of his twenties</p>
+        <h2>How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra</h2>
+        <div>
+<p>On David Senra, &quot;How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra&quot; is a conversation with Bret Taylor, co-founder and chief executive of Sierra, which builds AI agents that talk directly to a company&#x27;s customers, and chairman of OpenAI. Taylor became chief technology officer of Facebook at 29, later served as co-chief executive of Salesforce, and co-founded FriendFeed and Quip before Sierra. Senra says he waited a year to record the episode, and it ranges from what AI does to competition to the personal lessons Taylor drew from nearly failing in the biggest job of his twenties.</p>
+<p>The conversation opens on optimism. Taylor says he has literally never met a pessimistic entrepreneur. Starting a company, he argues, means facing a thousand reasons it could fail, so an innately pessimistic person censors every idea before it starts. Not everyone who is optimistic is an entrepreneur, he says, but everyone who is an entrepreneur is optimistic, because the unreasonable vision a new business requires is an optimistic act by definition.</p>
+<p>From there Taylor makes his central claim about the moment: AI lowers the barrier between an idea and the world more drastically than anything in human history, and innovation usually comes from a single unreasonably curious and determined person. He reaches for Christopher Nolan as the model. Nolan, by the account the two discuss, conceived Inception early in his career and spent some twenty years learning how to tell the story, but he also had to build a reputation large enough that a studio would fund a film costing on the order of a hundred million dollars. Making Batman Begins, a billion dollar film, earned him the blank check. The gatekeepers were structural, not personal.</p>
+<p>AI removes those gatekeepers, Taylor argues. A future Nolan in film school could now do the post-production and effects with AI and skip the decade of permission seeking. Cloud computing did the same for computing itself: at his first startup, around 2007, they built their own servers, and then suddenly you could lease computers in the sky. Now you no longer need to be an expert coder to write code. Each removed gatekeeper works like a matchmaking service between people with ideas and the world, and Taylor expects a free market of ideas to produce remarkable art and businesses as a result.</p>
+<p>Senra asks what Taylor learned from Tobi Lütke of Shopify, where Taylor served on the board for about a year after leaving Salesforce, stepping off when he joined the OpenAI board because he could not do both. Part of the admiration is simple affinity: Lütke is one of the few chief executives who still codes and goes deep on engineering, and the two can talk for hours. Taylor also loves the mission, a platform whose median customer is close to a sole proprietor reaching a global audience without being technical.</p>
+<p>Mostly, though, Taylor admires how Lütke thinks. Calling yourself a first principles thinker, he says, is mostly status signaling in Silicon Valley, done inside a shell of biases and self-preservation. Lütke actually does it: Taylor has watched him change his mind when the data changed, and calls him the most AI-pilled chief executive he knows, entirely undefensive about a technology that upends his own industry. Lütke gives up an old identity and embraces a new one effortlessly, which Taylor takes to be the essence of entrepreneurship.</p>
+<p>That point connects to how AI is remaking software work itself. Senra quotes Lütke&#x27;s view that people&#x27;s real skill is not knowledge of a narrow tool but the ability to master tools of value, and AI is simply a more powerful tool. Taylor sorts engineers into those who identified with obscure, hard to debug technology and those, often called full stack, who identified with making products for people. The second group is thriving, because having an idea and having something built within an hour or two is now normal. The first group&#x27;s skill has become a commodity. Handwritten code, he suggests, becomes like carpentry in your garage: a pleasure, but no longer the economically valuable thing. He finds it delightful, and close to unprecedented, that the industry being disrupted first and hardest is the software industry itself.</p>
+<p>The identity lesson is personal. Taylor became Facebook&#x27;s chief technology officer at 29, relatively old for a company staffed by people who had used the product in college, and he arrived self-identifying as a technologist with a fixed picture of what the best CTO does. He was not good at the job. Sheryl Sandberg gave him blunt feedback, the hard conversation he needed, and after working through denial and grief he changed his daily question from how to be the best technologist to what is the most important thing I can do today for Facebook. Work he had found tedious, like recruiting, became satisfying once he saw its impact, and the feedback loop made him better at the job and happier in it.</p>
+<p>He generalizes the lesson to founders. A founder starts as a product person with a vision, but a company of three thousand or ten thousand people, going public and dealing with regulators, demands a different job. The great entrepreneurs are the ones who make that transition instead of remaining single issue voters. Letting go of your identity, he says, is how you avoid plateauing, and Sandberg&#x27;s intervention was the greatest gift anyone has given him.</p>
+<p>At Sierra he tries to live the same discipline. Building things alone with a computer is, he admits, the most delightful use of his time imaginable right now, but it is rarely the most important thing for the company. He asks each morning what matters most, and he and his co-founder Clay Bavor plan against a simple test: what will make us happy six months from now, and what can we do now to set that up. Six months is the horizon because nobody can honestly see further in AI at the moment. The board he plays on is three dimensional, with a compute buildout, the labs&#x27; progress, competition, and the market all moving at once. He also defends a little wandering, the puttering around Jeff Bezos builds into his mornings, as where creative discovery comes from.</p>
+<p>The next theme is how a successful founder keeps hearing the truth. Charismatic founders with the hearts and minds of their companies tend to have a high batting average, Taylor says, which makes it harder, not easier, to build a culture where people disagree and the founder actually changes a decision when wrong. Senra notes that Steve Jobs, for all his hard-headed reputation, would turn 180 degrees when given better information. Senra also retells Ed Catmull&#x27;s story from an earlier episode: across Pixar&#x27;s ten years as a public company, Jobs fired two board members for the same reason, that they never disagreed with him. If they never disagree, Jobs reasoned, they are adding no value.</p>
+<p>Taylor&#x27;s version of the story comes from his Quip years, when he went to the Microsoft campus to meet Bill Gates. The campus was full of Windows Phones long after the market had moved on, and an employee he spoke with was serenely confident that Windows Phone was about to overtake Android. Taylor compares the man to the Japanese soldier still fighting in the jungle in the 1970s because nobody had told him the war was over. The delusion was structural: most people that employee knew worked at Microsoft, most used its products, and everyone around him believed the same thing. A hundred yards off campus, it was obvious the ship had sailed.</p>
+<p>Bavor has a metaphor for this, which Taylor repeats: as a company grows, the surface of the sphere is its contact with customers and the volume is the company itself, and volume grows far faster than surface area. Internal storytelling gets louder than customer voices, and Taylor lists the casualties: Sun Microsystems, Yahoo, Hewlett-Packard, GE, Silicon Graphics, several of them literally big enough to sell their campuses to Google and Facebook. Senra adds the historical counterexamples: UPS founder Jim Casey stopped trusting his executives and asked drivers instead, because drivers touch customers; Sam Walton spent his time in stores, arriving at loading docks at four in the morning with donuts to ask what he was getting wrong. Walmart still runs that way, Taylor says, and the real judo move is getting the whole company to hunt for truth rather than depending on one founder doing it.</p>
+<p>That obsession is Sierra&#x27;s operating style, because of what Sierra sells. The company serves the global 2000, the largest companies in the world, and Taylor says he personally does hundreds of customer meetings a year, probably more than a thousand, for the same reason Walton walked stores: he wants the relationship direct and unfiltered. What Sierra builds is the AI agent that talks to a company&#x27;s own customers. In 1995, Taylor says, every company was trying to build a website, its digital front door. His claim is that the AI agent becomes the new front door, the primary way a company engages customers digitally, touching acquisition, retention, and the core of the business. A Sierra agent might originate a loan for Rocket Mortgage or answer a where is my order question for Nordstrom.</p>
+<p>Taylor wants Sierra to be more than the technology vendor for that shift. He calls the ambition being a trusted AI advisor: the first phone call a chief executive makes when asking how personal agents change their differentiation in an age of superintelligence. Companies should not have to arrive with the answer already formed and ask Sierra to implement it. In a world where AI generates code, Taylor argues, the advisory relationship is as valuable as the technology, and he credits that stance for Sierra growing faster than anyone else in its market.</p>
+<p>Much of the conversation&#x27;s strategy section is about who sits between a company and its customers. A retailer wholly dependent on Instagram or TikTok advertising, Taylor says, is at the mercy of the algorithm and spends most of its margin on paid discovery. A brand that has earned a place as an app on a customer&#x27;s phone skips that tax. He points to airlines: Delta and United, he says while flagging that he should have fact checked it, capture almost all of the United States airline industry&#x27;s profits, because loyalty programs and branded credit cards keep their best customers in a direct, self-reinforcing relationship. The natural state of sitting behind an aggregator, in the framing Senra attributes to Ben Thompson, is that the aggregator takes the margins and you compete on price.</p>
+<p>Personal agents raise the same risk. If a company&#x27;s only discovery and retention channel runs through agents like Muse, Dot, or Instinct, Taylor warns, its margins will suffer over time, because a personal agent cares far less about your brand than you do. The defense is the airline play: earn, through experience, a direct relationship with your most valuable customers, so that you become the Delta or United of your industry.</p>
+<p>But Taylor does not believe the delegation story goes all the way. Asked whether agents will soon make nearly all purchase decisions, he doubts it. His sixteen year old daughter, he notes, cares far more about what the people at her school think of fashion than about what an agent thinks. And for money, he can imagine people trusting their bank&#x27;s own agent over a general purpose one, simply on trust. Trust, he says, is precisely the opening for first party experiences to stay valuable.</p>
+<p>He is similarly uncommitted on whether one agent wins. It is not a foregone conclusion, he says, any more than it was in messaging: most people carry three or four messaging apps and choose among WhatsApp, iMessage, and Signal by person, privacy, and geography, through an elaborate private algorithm. Convenience argues for a single agent, but trust and specialization argue for several, and people already use multiple AI models today. His guess is a landscape of a few agents with different attributes: not a thousand, and not one.</p>
+<p>Sierra&#x27;s own path into this market was deliberately narrow. Taylor reaches for the Amazon analogy: books were the perfect first category for something that became the everything store, and nobody yet knows what Sierra&#x27;s equivalent of AWS will be. Sierra started with customer service because it was better, faster, and cheaper in a way that was immediately self-evident. Everyone, he notes, has a miserable customer service story, and his running joke is that it is easier to call Sundar Pichai than to reach Google customer support, because Google&#x27;s average revenue per customer is lower than the cost of a phone call, so perfect human support was never economic. AI digitizes the phone line for the first time: every company can answer instantly, in every language, and actually solve the problem, at a cost orders of magnitude lower, which amounts to giving every customer a one to one account manager.</p>
+<p>From the beginning, though, Taylor and Bavor believed the agent would become the company&#x27;s main digital artifact, doing everything the company does, not just answering questions. The channels are voice and chat, and voice matters most in the short term because so much of the economy still runs over a telephone network that is nearly a century old and now digital for the first time. Sierra helps Uber onboard drivers and couriers, and Taylor expects experiences to go multimodal, since talking is the efficient way to instruct an AI while reading and seeing are the efficient ways to take in its output, and nobody wants a web page read aloud to them. The expansion has already happened faster than they expected: Sierra agents are originating billions of dollars of home loans, recouping delinquent debt, and onboarding merchants onto marketplaces. The agents also talk to personal agents; at Sierra&#x27;s own conference, Muse spoke with a Rocket Mortgage agent to help pre-qualify a borrower.</p>
+<p>The economics, he argues, change what companies attempt, not just what things cost. If an AI front line cuts the cost of a sales call by something like two orders of magnitude, leads that were never worth a human call become worth calling, and a company can pursue markets that used to be unprofitable. That is the recurring digitization pattern: first the same thing cheaper, then growth into places that were unreachable, the same dynamic that lets a solo Shopify entrepreneur reach a buyer across the world.</p>
+<p>The first step beyond service was subscription management, because so many service calls are cancellation calls. Sometimes the customer simply wants to leave, but sometimes a knowledgeable save works: Taylor&#x27;s example is a SiriusXM subscriber who listens to Howard Stern less than before and does not know the subscription also carries NFL games, which matters to someone on the road every Sunday. From there Sierra expanded into sales, then loans, then the whole customer life cycle, acquisition through retention.</p>
+<p>His most surprising discovery is how much of the economy still runs on the telephone. In healthcare revenue cycle management, hospitals employ people to call insurers and negotiate claims. Sierra works with companies on both sides, and one of its agents, representing a hospital, has already negotiated a claim over the phone with another of its agents representing an insurer, speaking English. Taylor jokes that if TCP/IP was the protocol of the internet, English over the public telephone network is the protocol of AI: hopelessly inefficient compared with an API call, yet also the technology&#x27;s great advantage, because modern AI works over the rails of the existing world. Its agents navigate IVR menus and schedule appointments with offices that have no API at all, so the world can be upgraded without anyone first rebuilding their infrastructure, fax machines included.</p>
+<p>Against the maximalist timelines, Taylor sides with the skeptics. He cites Tyler Cowen&#x27;s altitude: most household spending goes to housing, transportation, food, and education, and by the time you reach the categories AI transforms, you are far down the share of wallet. A flower shop might get a few percent better. Software and finance will be dramatically affected, much of the economy barely, and GDP expectations should be tempered accordingly. Sierra works with some of the oldest companies in the world, some founded in the 1800s, and Taylor says he finds that intersection of new technology with a company running six thousand stores more stimulating than the lab world.</p>
+<p>Senra tells a dinner story to the same effect: in a room full of lab people predicting no doctors and telepathic helmets within five years, Databricks chief executive Ali Ghodsi sat quiet for an hour and then told them they had never talked to a real person in their lives, that his Fortune 500 customers were barely using any of it, and that even his own thousands of engineers were hard to move. Taylor says he sits on that spectrum closer to Ghodsi than to the AGI maximalists, not because the technology is not there but because diffusion is limited by everything around it. AI may discover molecules quickly, but cures still need clinical trials and the FDA, institutions that exist to protect people. He thinks it is probably good that change will be slow, and that responsible people in AGI should temper how they talk about both the risks and the benefits.</p>
+<p>Asked who he thinks with, Taylor starts with co-founders. Starting a company alone is lonely, and every entrepreneur who has earned a place on the show knows how dark it gets in the middle, when the vision may not work out and every bump feels personal. A co-founder is someone in the trench with you while the artillery comes down. He remains close to the co-founders of both his earlier companies. Beyond that, he leans on peers who already hold the context, naming Lütke, Sam Altman, and Patrick Collison, people who will take his call and whose advice he respects. Senra offers his own summary of Lütke&#x27;s standing: your favorite founder&#x27;s favorite founder, a line Elon Musk endorsed when Senra posted it.</p>
+<p>Isolation gets a hearing too. Daniel Ek told Senra that Spotify benefited from being geographically removed from Apple and the industry&#x27;s groupthink, a Galapagos Islands effect of independent evolution, and Taylor sees the same in Shopify&#x27;s Canadian base, with longer tenured employees and distinctive cultures as the payoff. The tradeoffs run both ways: recruiting to Edmonton winters is hard, while San Francisco&#x27;s density brings talent churn and shiny object syndrome, in a city that feels like it is living four months in the future. What irritates Taylor about the Valley is its premium on being clever over being smart, contrarianism performed for its own sake, and the cult of the little hack. The greatest businesses, he says, are built by scaling something with intensity and attention to detail over a long period: compounding excellence. There is no hack and no trick, and expecting to growth hack your way to an Amazon scale business is delusional. He endorses the older formulations Senra quotes: Jobs saying that if you deliver value, customers keep opening their wallets, and Richard Branson&#x27;s definition of business as an idea to make somebody else&#x27;s life better.</p>
+<p>That brings the conversation to moats, the question in its title. One significant moat simply no longer exists: features and functions. Microsoft Excel&#x27;s functionality can now be watched on video and reproduced by AI, so the code itself is a commodity, and Taylor thinks this is why a SaaS apocalypse is underway. Technology, he argues, has always been a moat destroying force, and even network effects proved weaker than assumed: MySpace gave way to Facebook, which was followed by Instagram, TikTok, and the rest. What survives is brand and trust, and he reaches for Warren Buffett&#x27;s Coca-Cola: sugar water, invented before refrigeration, yet there is only one Coca-Cola. Reliably delivering value and building trust over a long period, Taylor says, is the greatest moat in business, and AI pushes competition back toward exactly that essence.</p>
+<p>Senra closes the loop with another Galapagos case, Luca Ferrari of Bending Spoons, who built his company from Copenhagen and Milan having known no famous founders and read no founder biographies, an engineer with a first principles view formed without outside input. Taylor, who once identified as an engineer, says he now identifies as a builder. He is blunt about his own record: by his hopes, he failed twice, even though both earlier companies ended with good financial outcomes, and Sierra feels like the first with a real chance at escape velocity.</p>
+<p>Competitive intensity is written into the company. Sierra&#x27;s values, as Taylor lists them, are trust, customer obsession, competitive intensity, intensity, craftsmanship, and family, and the competitive one is deliberate. His reasoning is that great technology companies are creatures of platform shifts, mainframe, personal computer, internet: if Larry Page and Sergey Brin had never met, there would still have been a search company, and Jeff Bezos did not invent e-commerce, he outcompeted buy.com and the rest. Sierra likewise invented no new idea. It is diffusing a technology into an important category, which means it has to earn the right to be the trusted brand there, every day, with no entitlement to success. The competitiveness is also familial, he says: his family had not met a type B person for most of his childhood, and card games at his house are intense. His hope for Sierra is the uncommon one in technology, that it outlives him and Bavor. Asked directly, he says yes, he hopes Sierra is his last company.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If features and functions no longer protect a business, and brand and trust are the moats that remain, how does a young company with no accumulated trust compete against incumbents that have been compounding it for decades?</li>
+<li>Will people settle on a handful of specialized agents, as the messaging app pattern suggests, or will convenience push them toward one or two general agents that end up sitting between companies and their customers?</li>
+<li>If AI diffuses through the wider economy as slowly as Taylor expects, how should founders and investors time businesses aimed at the sectors, like the flower shop, that the technology barely touches today?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full auto-generated English caption track of the video itself, fetched through the YouTube player API with the Android 21.02.35 client. A json3 request returned srv3 XML, with 2,340 segments and 15,781 words spanning 2.8 to 4,164.7 seconds of the 4,167-second video. The player served the exact title used here, &quot;How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra&quot;, channel David Senra, with 1,565 views at fetch; Android 20.10.38 and iOS 20.10.4 served the identical title with playability OK, the web-embedded client errored, and the YouTube oEmbed record agreed with the player title word for word. The commission arrived as a bare URL with the same title given from oEmbed, and no variant title was found anywhere, so the player title is used with nothing to reconcile. The guest is named from the title and the episode description, which identifies Bret Taylor as co-founder and chief executive of Sierra and chairman of OpenAI, working with half the Fortune 50, and names Clay Bavor as his co-founder. The episode is a two person conversation recorded on camera; it contains no charts or data graphics, and the only visual material the two discuss is OpenAI&#x27;s computer use demo, which they talk about rather than present. There was no prior entry by video ID or normalized title in the local catalog. Transcript overlap against prior archive transcripts peaked at 607 shared eight-grams, 3.90 percent, and 567 shared ten-grams, against the December 23, 2026 David Senra episode, with every top match a David Senra episode; the shared material is the show&#x27;s recurring sponsor reads for Ramp, Deel, AppLovin, and ChatGPT Dot and its sign-off boilerplate, not interview content, so this is a distinct episode. Spoken sponsor reads in this episode promoted Ramp, ChatGPT Dot, Deel, and AppLovin, and the description lists the same sponsors, with Ramp as presenting sponsor. The caption track renders Tobi Lütke as &quot;Toby&quot;, Clay Bavor as &quot;Clay before&quot;, Deel as &quot;Deal&quot; in its sponsor read and its web address with Senra&#x27;s name misspelled, Senra&#x27;s own site as davidsendra.com, ElevenLabs as &quot;11 Labs&quot;, and Bending Spoons as &quot;Bennie&#x27;s Foods&quot;; the published spellings are used throughout. Figures and anecdotes, including the Delta and United profit share, which Taylor himself flagged on air as unchecked, his estimate of a thousand or more customer meetings a year, the billions of dollars of home loans originated on Sierra, and the Gates and Catmull stories as retold on the show, are the speakers&#x27; own claims and are attributed to them in the summary, not independently verified here.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-27.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 27, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
