@@ -1,6 +1,6 @@
 {
- "total": 1311,
- "playable": 1298,
+ "total": 1312,
+ "playable": 1299,
  "episodes": [
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-27.html#davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
    "source_url": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
+  },
+  {
+   "slug": "peteryang-personal-agents-clearly-explained-2027-josh-elman",
+   "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
+   "channel": "Peter Yang",
+   "date": "2026-12-27",
+   "duration": "10:35",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/peteryang-personal-agents-clearly-explained-2027-josh-elman.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-27.html#peteryang-personal-agents-clearly-explained-2027-josh-elman",
+   "source_url": "https://www.youtube.com/watch?v=2hVMu9GBxDA"
   },
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
