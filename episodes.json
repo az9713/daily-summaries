@@ -1,7 +1,19 @@
 {
- "total": 1310,
- "playable": 1297,
+ "total": 1311,
+ "playable": 1298,
  "episodes": [
+  {
+   "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
+   "title": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+   "channel": "David Senra",
+   "date": "2026-12-27",
+   "duration": "14:37",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-27.html#davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
+   "source_url": "https://www.youtube.com/watch?v=SqWNNX5L-mA"
+  },
   {
    "slug": "semianalysis-2027-outlook-money-is-the-new-bottleneck",
    "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
