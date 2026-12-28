@@ -1,6 +1,6 @@
 {
- "total": 1320,
- "playable": 1307,
+ "total": 1321,
+ "playable": 1308,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/baseten-what-parts-of-your-ai-stack-should-you-own.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#baseten-what-parts-of-your-ai-stack-should-you-own",
    "source_url": "https://www.youtube.com/watch?v=5JCBtk03gKA"
+  },
+  {
+   "slug": "davidondrej-dalton-caldwell-what-to-build-in-2027",
+   "title": "Ex-YC partner reveals what to build in 2027",
+   "channel": "David Ondrej",
+   "date": "2026-12-28",
+   "duration": "13:13",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidondrej-dalton-caldwell-what-to-build-in-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#davidondrej-dalton-caldwell-what-to-build-in-2027",
+   "source_url": "https://www.youtube.com/watch?v=Pk8Ix_4xUWI"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
