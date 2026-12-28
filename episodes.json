@@ -1,6 +1,6 @@
 {
- "total": 1317,
- "playable": 1304,
+ "total": 1318,
+ "playable": 1305,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theoriesofeverything-the-case-for-human-mathematics.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#theoriesofeverything-the-case-for-human-mathematics",
    "source_url": "https://www.youtube.com/watch?v=y4BHwvBvItE"
+  },
+  {
+   "slug": "xamualexander-berkeley-cardinals-inconsistent-with-zf",
+   "title": "Berkeley Cardinals are proved to be inconsistent with ZF (by some guy while he sleeps!)",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-28",
+   "duration": "7:33",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-berkeley-cardinals-inconsistent-with-zf.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#xamualexander-berkeley-cardinals-inconsistent-with-zf",
+   "source_url": "https://www.youtube.com/watch?v=6rvU4_Oq938"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
