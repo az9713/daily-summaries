@@ -1,6 +1,6 @@
 {
- "total": 1316,
- "playable": 1303,
+ "total": 1317,
+ "playable": 1304,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-stephen-wolfram-ai-math-science-human-thinking.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#ryanpeterman-stephen-wolfram-ai-math-science-human-thinking",
    "source_url": "https://www.youtube.com/watch?v=fXyRLOkDz0o"
+  },
+  {
+   "slug": "theoriesofeverything-the-case-for-human-mathematics",
+   "title": "The Case for Human Mathematics",
+   "channel": "Theories of Everything with Curt Jaimungal",
+   "date": "2026-12-28",
+   "duration": "14:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theoriesofeverything-the-case-for-human-mathematics.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#theoriesofeverything-the-case-for-human-mathematics",
+   "source_url": "https://www.youtube.com/watch?v=y4BHwvBvItE"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
