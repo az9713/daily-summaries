@@ -1,6 +1,6 @@
 {
- "total": 1326,
- "playable": 1313,
+ "total": 1327,
+ "playable": 1314,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -145,6 +145,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/mathandcobb-andrew-sutherland-human-mathematicians-in-the-age-of-ai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#mathandcobb-andrew-sutherland-human-mathematicians-in-the-age-of-ai",
    "source_url": "https://www.youtube.com/watch?v=CowYT-TOqgg"
+  },
+  {
+   "slug": "qcware-john-preskill-q2b26-chicago-quantum-summit",
+   "title": "Q2B26 x CQS | John Preskill, Professor & Director, Institute for Quantum Inf. & Matter, CALTECH",
+   "channel": "QC Ware",
+   "date": "2026-12-28",
+   "duration": "8:38",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/qcware-john-preskill-q2b26-chicago-quantum-summit.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#qcware-john-preskill-q2b26-chicago-quantum-summit",
+   "source_url": "https://www.youtube.com/watch?v=nRVYD6eWAII"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
