@@ -1,6 +1,6 @@
 {
- "total": 1323,
- "playable": 1310,
+ "total": 1324,
+ "playable": 1311,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/drbriankeating-will-kinney-universe-frustratingly-simple.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#drbriankeating-will-kinney-universe-frustratingly-simple",
    "source_url": "https://www.youtube.com/watch?v=VqTonfCdmFY"
+  },
+  {
+   "slug": "computerhistory-sri-at-80-inventing-the-future",
+   "title": "CHM Live | SRI at 80: Inventing the Future",
+   "channel": "Computer History Museum",
+   "date": "2026-12-28",
+   "duration": "15:14",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/computerhistory-sri-at-80-inventing-the-future.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#computerhistory-sri-at-80-inventing-the-future",
+   "source_url": "https://www.youtube.com/watch?v=0X3u-_AT-f4"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
