@@ -1,6 +1,6 @@
 {
- "total": 1322,
- "playable": 1309,
+ "total": 1323,
+ "playable": 1310,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/20vc-biggest-acquisition-of-2027-ipo-floodgates-major-tech-ceo-lose-job.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#20vc-biggest-acquisition-of-2027-ipo-floodgates-major-tech-ceo-lose-job",
    "source_url": "https://www.youtube.com/watch?v=rv0w5sCEPkI"
+  },
+  {
+   "slug": "drbriankeating-will-kinney-universe-frustratingly-simple",
+   "title": "Cosmologist: The Universe Turned Out to Be Frustratingly Simple",
+   "channel": "Dr Brian Keating",
+   "date": "2026-12-28",
+   "duration": "13:29",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/drbriankeating-will-kinney-universe-frustratingly-simple.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#drbriankeating-will-kinney-universe-frustratingly-simple",
+   "source_url": "https://www.youtube.com/watch?v=VqTonfCdmFY"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
