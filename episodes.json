@@ -1,6 +1,6 @@
 {
- "total": 1315,
- "playable": 1302,
+ "total": 1316,
+ "playable": 1303,
  "episodes": [
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/hoover-the-future-of-math-with-mathematician-david-bessis.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#hoover-the-future-of-math-with-mathematician-david-bessis",
    "source_url": "https://www.youtube.com/watch?v=5_j4y7zdlqM"
+  },
+  {
+   "slug": "ryanpeterman-stephen-wolfram-ai-math-science-human-thinking",
+   "title": "Stephen Wolfram: What AI Means For Math, Science And Human Thinking",
+   "channel": "Ryan Peterman",
+   "date": "2026-12-28",
+   "duration": "14:18",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ryanpeterman-stephen-wolfram-ai-math-science-human-thinking.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-28.html#ryanpeterman-stephen-wolfram-ai-math-science-human-thinking",
+   "source_url": "https://www.youtube.com/watch?v=fXyRLOkDz0o"
   },
   {
    "slug": "davidsenra-how-to-compete-and-win-age-of-ai-bret-taylor-sierra",
