@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 28, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Monday &middot; December 28, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#hoover-the-future-of-math-with-mathematician-david-bessis"><span class="num">01</span><span><span class="card-title">The Future of Math with Mathematician David Bessis</span><span class="card-byline">Hoover Institution · Russ Roberts, David Bessis</span></span><span class="card-dur">9:59</span><span class="listen-state" data-slug="hoover-the-future-of-math-with-mathematician-david-bessis"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="hoover-the-future-of-math-with-mathematician-david-bessis" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-28.html" data-route="index">&larr; December 28, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">The Future of Math with Mathematician David Bessis &mdash; December 28, 2026 <span class="dur">&middot; 9:59</span></p>
+        <audio controls preload="none" src="../podcasts/hoover-the-future-of-math-with-mathematician-david-bessis.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/hoover-the-future-of-math-with-mathematician-david-bessis.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="hoover-the-future-of-math-with-mathematician-david-bessis" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="hoover-the-future-of-math-with-mathematician-david-bessis"></div>
+        <div class="episode-download"><a href="../podcasts/hoover-the-future-of-math-with-mathematician-david-bessis.mp3" download>Download hoover-the-future-of-math-with-mathematician-david-bessis.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Hoover Institution</dd></div>
+        <div><dt>Published</dt><dd>December 28, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=5_j4y7zdlqM" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Russ Roberts talks with mathematician David Bessis about what happens to mathematics now that AI can prove the theorems the field has organized itself around, the fall of the theorem economy, and why Bessis thinks understanding, not proof, is the real work of mathematicians</p>
+        <h2>The Future of Math with Mathematician David Bessis</h2>
+        <div>
+<p>On EconTalk, the Hoover Institution show hosted by Russ Roberts, &quot;The Future of Math with Mathematician David Bessis&quot; is a conversation about what happens to mathematics now that AI can prove the theorems the field has organized itself around. Bessis is a mathematician and author who spent ten years as a research mathematician before leaving academia, and the episode is built around his April 2026 Substack essay, &quot;The Fall of the Theorem Economy.&quot; It is his third appearance on the program. The conversation was recorded on November 19, 2026, and Roberts adds a note at the top: it was taped the day before Levent Alpöge, working with Claude, was announced to have proved the Riemann hypothesis, in a proof Roberts describes as 17 million lines of code, verified in the programming language Lean. So throughout the episode, the two men discuss that proof as something still to come.</p>
+<p>Roberts opens with Bessis&#x27;s own summary of his mood. In theory, Bessis wrote, he should feel vindicated and happy. In practice he is puzzled, worried, and sad. The vindication is that he saw this coming. What always disturbed him inside academia was the confusion about the goal of mathematics: is it proving theorems, or is it understanding things? He thought the moment was finally arriving when the field would be forced to look at mathematics as it really is, not just formal systems but something more important. The sadness is that the transformation will be, in his word, a bloodbath. A way of life he enjoyed for ten years is going to be transformed irreversibly.</p>
+<p>He describes what is being lost. Mathematics was an exception in academia: money was never really the issue, you did not need a million dollar grant to do research, papers had one to four authors listed alphabetically, and the work was traditional, fraternal, quiet, slow, and artisanal. That cannot survive, he says, if proving a result means burning ten million dollars in tokens.</p>
+<p>Roberts offers a thought experiment from an essay of his own: a pill that lets everyone live to 120 in perfect health, for pennies. Wonderful for humanity, but doctors, nurses, and hospitals become worthless, and something magnificent about medical diagnosis disappears with them. Bessis says the cases differ. For applied mathematics, the pill is fine: nobody should regret years spent solving complex equations for a reactor. The problem is mathematics as cognitive infrastructure for the human species. Solving problems forces the creation of new concepts, and the back and forth between not understanding and understanding transforms our cognition. Get rid of that activity, he says, and the destination is idiocracy.</p>
+<p>His examples are the concepts that escaped mathematics into everyone&#x27;s head. Negative numbers were considered absurd in the Middle Ages, the way imaginary numbers strike people now; today his seven year old knows them from elevator buttons, and anyone with a bank account has an emotional reaction to a negative sign. Calculus made speed and acceleration thinkable. Probability is now a way of thinking about the world, not just a technique. That, he says, is the point of his title: academic mathematics structured itself around proving results because credit was easy to assign that way, but the real value of pure mathematics is the creation of concepts and their slow spread into general cognition. A magic pill that solves every problem could cost us exactly that, and nobody yet knows how to structure mathematics so the concept creating and teaching survive once the theorem economy is gone.</p>
+<p>Roberts pushes back as devil&#x27;s advocate. Advanced mathematics is glorious, but it is also obscure, the property of a small club. Have the useful things not already been discovered? Bessis answers that he used to share the doubt; as a young professor he was troubled writing grant applications he privately thought were dishonest. In hindsight he changed his mind. His own last paper took seven years and four referees to get accepted, and he guessed perhaps twenty people on Earth could understand it, which he offers as a genuine pathology of the field: the person in the next office does not understand your research, and most of mathematics is obscure even to mathematicians. AI may help there, he says, by making the literature easier to explore.</p>
+<p>But obscure is not useless. The Golay code, an error correcting code tied to sphere packings in 24 dimensions, is what let Voyager 1 and 2 communicate reliably with Earth. Modern cryptography rests on advanced mathematics, and there would be no cryptocurrencies without it; one percent of Bitcoin&#x27;s market value, he notes, would fund a century of pure mathematics research, which is remarkably cheap next to the Large Hadron Collider. The catch is that nobody knows in advance which abstract result will matter. Beyond technology, there is the second, unpredictable return: the conceptual elevation of the whole species. People now think in graphs and in algorithms without noticing. Things that are abstract and confined to a few people today may be popular notions years from now, and the research is so cheap that the return on investment is hard to criticize.</p>
+<p>The conversation then turns to how AI mathematics actually works, and why its output differs from a human proof. Bessis points to Andrew Wiles&#x27;s proof of Fermat&#x27;s last theorem: dozens of pages, and its most human feature is that it initially contained a mistake, a serious gap that took a year to fix. That is typical, he says, and it only makes sense through mathematical intuition. Human mathematicians are truth seeking and rely on heavy conceptual compression, because they are slow: to navigate a long proof you need a simplified idea of what is going on and why it should work, including the notion of something being morally true, not literally true but true in spirit. A proof that can be broken and repaired is robust precisely because of that back and forth between formal argument and intuitive understanding.</p>
+<p>An AI stack splits the two jobs into separate software. The language model approximates the intuitive side, pattern and association performed at such scale that it compensates for being a simplified version of human intuition. A formal verifier, currently Lean, checks that each step logically follows. What the models do not yet do, Bessis argues, is truth seeking: the metacognition that notices something is fishy, tracks down the weird feeling, and knows the epistemic status of its own claims. That is why they can produce a hundred pages of reasoning that looks correct and is deeply, unfixably flawed, something a human essentially cannot do; a flawed human proof is usually fixable, or proves something slightly weaker, but it is not pure fluff. The current AI situation sits between the 1976 four color theorem, where a computer ground through thousands of cases with no structure at all, and a human proof. People examining this year&#x27;s AI papers have found some genuinely interesting ideas in them, but so far it is still humans who extract the meaningful insight.</p>
+<p>The deepest value of a human proof, he explains, is what grows around it. Even a messy thousand page human proof usually boils down to five or ten ideas you can explain, plus two or three new definitions, intermediate structures invented along the way that can be reused elsewhere; for Fermat&#x27;s theorem, the machinery built in algebraic geometry matters more than the theorem statement itself. He calls the polishing of a proof into that reusable form canonization: it adds nothing logically, it is extremely difficult and valuable, and AI systems are still far behind humans at it. Roberts quotes Bessis&#x27;s essay back to him: current AI is at once superhuman and subhuman, insanely stronger than humans on some aspects of mathematics, which necessarily implies humans are insanely stronger on others. Bessis doubts any specific benchmarkable cognitive ability will remain a human monopoly forever. What will not go away, he argues, is that humans are a social species. Teaching will remain necessary because mathematics is core cognitive infrastructure, and there will be curiosity, conversation, and specialists who make sense of the giant body of machine mathematics for other humans.</p>
+<p>Roberts reads a passage from the essay about benchmarking: for millennia we measured intelligence by problem solving because it was the best objective proxy, but the thing we really care about is different in kind. Industrial robots are far stronger than humans, yet we still go to the gym; blenders have out-chewed us for a century, yet we do not eat through straws. He then reads Bill Thurston&#x27;s famous reply to an undergraduate who feared nothing was left for ordinary people to contribute: the product of mathematics is clarity and understanding, not theorems by themselves; mathematics exists only in a living community that spreads understanding, and there is no way to run out of ideas in need of clarification. Bessis, who had quoted the same exchange to students at the École Normale Supérieure the day before, says Thurston&#x27;s answer is not feel-good comfort but a profound statement about meaning and truth, and that most mathematicians have always felt like dwarfs next to Gauss or Euler; replace those names with the AI systems and the feeling is the same one Thurston answered.</p>
+<p>That leads to his philosophy of mathematics. Since Euclid, he says, mathematics has been identified with its visible part, the axioms, proofs, and theorems. Formalists say mathematics is nothing more than that; Platonists say it reveals a pre-existing world of ideas, which raises the awkward question of where that world is and why only some people seem to have access to it. Bessis calls himself an anti-Platonist and an anti-formalist. Mathematics, for him, is the back and forth: mathematicians are Platonists on weekdays, when producing work, because you can only do mathematics by treating its objects as real enough to touch, and formalists on weekends, when explaining themselves. Meaning is something our brains produce when we engage in the activity; skip the activity and the meaning does not come. A Lean proof of the Riemann hypothesis, even billions of lines long, is therefore not the end of the matter, because truth lives in a context of meaning, and meaning is a cognitive phenomenon built by plastic brains doing the work.</p>
+<p>Roberts wonders whether mathematicians will respond the way climbers do: if Claude scales the mountain with a billion lines of code, humans may try to redo it unaided, or compress it into fifty pages, creating understanding the black box cannot give. Bessis agrees that is the work, while resisting the framing of mathematics as the new chess, a spectacle humans perform after machines win. Extracting the four or five big ideas from a giant machine proof is real, difficult work, probably still needing machine help given the scale, but it needs a reward system, and that is the problem. He invokes G. H. Hardy&#x27;s A Mathematician&#x27;s Apology and its disdain for explanation as work for second rate minds, what Bessis calls the artist&#x27;s curse. The Fields Medal is nominally for outstanding achievement in mathematics, and extracting one meaningful idea from a billion line proof could qualify, but in practice medals are always awarded &quot;for his proof of&quot; something. Grant Sanderson of 3Blue1Brown might deserve one by the stated standard, yet the tradition does not reward explanation. Roberts notes economics has the same disease: no Nobel Prize for teaching, and a little scorn for those who love it.</p>
+<p>On the Riemann hypothesis itself, Bessis expects it to be proved, and within the current axioms: there are good reasons for confidence, including proved analogues of the hypothesis. He expects it in the coming years and calls it the most symbolically loaded open conjecture in mathematics. Some problems will instead be proved undecidable, as Hilbert&#x27;s tenth problem was; mathematics can prove that certain things cannot be proved. Not every problem hides a neat conceptual solution, though. His example is a packing puzzle about fitting chocolates in a box, whose optimal arrangements are ugly and symmetry free; his hunch is that the four color theorem likewise has no simple proof, and he would not try to find one.</p>
+<p>Roberts closes with a letter signed by senior mathematicians protesting AI&#x27;s approach to their field, and with the analogy of designed constraints: baseballs and wooden bats, Formula 1 limits, rules that keep human contests human. Bessis is sympathetic but unconvinced. He stresses that he is no longer an active mathematician and does not face the disruption himself. The pessimistic view, he says, is genuinely apocalyptic: you cannot give a PhD student a starting problem anymore, because any problem close enough to current techniques is a few clicks away for current AI, so how does anyone begin the journey? The optimistic view is that mathematics is too important to disappear, and civilization will find ways, but he is fully convinced the blow to the field&#x27;s social structure, funding, and public justification is catastrophic, arriving while intellectuals are already under heavy criticism. Repositioning a brand as old as mathematics, and rebuilding its reward systems and sense of worth, will take a very long time.</p>
+<p>Roberts answers from his own field. His favorite economics article, Hayek&#x27;s &quot;The Use of Knowledge in Society,&quot; contains no mathematics at all, yet students ask for courses to be made hard by adding math. Mathematics has been the gold standard of rigor, he says, and fields without it have faced this turmoil for decades, responding badly: either dressing themselves up as rigorous science or turning to activism. The better path, the one he takes from Bessis, is to bring the human part of the field forward with pride rather than shame. Bessis ends with Jean-Pierre Serre, who in a 1985 interview said young people should be discouraged from mathematics: we do not need many mathematicians, but those who insist should be helped. For Serre&#x27;s generation, making a living from mathematics was science fiction. Bessis is certain that in ten, twenty, or fifty years there will still be brilliant people called mathematicians, using computers in ways he cannot imagine, adding illuminating value, paid and prestigious. The field will be transformed. It will not disappear.</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>If AI takes over theorem proving, what institution, funding model, and reward system can keep the human work of creating concepts, canonizing proofs, and teaching alive, when prestige has always been paid out for proofs?</li>
+<li>Bessis argues meaning only arises when human brains do the mathematical work themselves; if that is right, how much machine proof can a mathematical culture absorb before the meaning layer thins out, and how would we know?</li>
+<li>When a machine proof of a great conjecture runs to millions or billions of lines, who should get the credit, and what should count as the contribution: the proof itself, or the human extraction of its few big ideas?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> grounded on the full audio of the identical EconTalk episode, &quot;The Future of Math (with David Bessis),&quot; published December 28, 2026 in EconTalk&#x27;s own podcast RSS feed on Simplecast and transcribed locally with faster-whisper (small model, three chunks): 1,077 segments and 11,072 words spanning 0 to 4,708 seconds of the 4,706-second recording, saved verbatim to transcript.txt in the build directory. The YouTube caption route was tried first and was bot-walled: the YouTube player API returned LOGIN_REQUIRED (&quot;Sign in to confirm you&#x27;re not a bot&quot;) on the Android 21.02.35, Android 20.10.38, and iOS 20.10.4 clients, and on web, TV, and other clients as well, for this video uploaded about an hour earlier, so no caption track could be fetched and the skill&#x27;s podcast RSS twin route was used instead. The recording date, the Alpöge announcement framing, and all claims are the speakers&#x27; own as heard in the episode; the episode&#x27;s description confirms it was recorded the day before Levent Alpöge, working with Claude, proved the Riemann hypothesis, and Bessis&#x27;s remarks about that proof are anticipations made before the announcement. On the title: the commission supplied the listing title &quot;Is Math As We Know It Dead? The Future of Math with Mathematician David Bessis,&quot; matching the title visible in Simon&#x27;s screenshot; the title YouTube currently serves for the video, in both the oEmbed record and the watch page&#x27;s own video details, is &quot;The Future of Math with Mathematician David Bessis,&quot; with channel Hoover Institution, and that served title is used here, with the longer supplied title recorded as a variant, apparently from the video&#x27;s first hour. The video is a two person remote conversation, Roberts in his book-lined office and Bessis speaking from a room with framed art behind him, under the EconTalk and Hoover Institution branding; there are no charts or data graphics, and the only visual material is the two speakers. Whisper renders Bessis as &quot;Bisseis&quot; and &quot;Bacis,&quot; Alpöge variously as &quot;Al-Pujee,&quot; Lean as &quot;LIN,&quot; École Normale Supérieure as &quot;Economist Superior,&quot; and Fermat&#x27;s last theorem once as &quot;Fair Mosley&#x27;s theorem&quot;; the published spellings are used throughout. There was no prior entry by video ID or normalized title in the local catalog, and transcript overlap against all prior archive transcripts peaked at one shared eight-gram and zero shared ten-grams, so this is a distinct episode; a different David Bessis piece, his Substack essay &quot;Beyond the theorem economy&quot; (December 9, 2026), is in the archive, and this episode discusses his earlier, related essay &quot;The Fall of the Theorem Economy&quot; without reproducing it.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-28.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 28, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "hoover-the-future-of-math-with-mathematician-david-bessis": "The Future of Math with Mathematician David Bessis"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
