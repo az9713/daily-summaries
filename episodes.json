@@ -1,7 +1,19 @@
 {
- "total": 1327,
- "playable": 1314,
+ "total": 1328,
+ "playable": 1315,
  "episodes": [
+  {
+   "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
+   "title": "Astranis Spacecraft Factory Tour | Part II",
+   "channel": "Sourcery",
+   "date": "2026-12-29",
+   "duration": "8:59",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-how-spacecraft-are-built-inside-astranis.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#sourceryvc-how-spacecraft-are-built-inside-astranis",
+   "source_url": "https://www.youtube.com/watch?v=ElrBb1Q9zLg"
+  },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
    "title": "The Future of Math with Mathematician David Bessis",
