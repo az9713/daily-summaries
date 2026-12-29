@@ -1,6 +1,6 @@
 {
- "total": 1328,
- "playable": 1315,
+ "total": 1329,
+ "playable": 1316,
  "episodes": [
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-how-spacecraft-are-built-inside-astranis.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#sourceryvc-how-spacecraft-are-built-inside-astranis",
    "source_url": "https://www.youtube.com/watch?v=ElrBb1Q9zLg"
+  },
+  {
+   "slug": "myfirstmillion-happiest-billionaire-plans-his-year",
+   "title": "The happiest billionaire I know showed me how he plans his year",
+   "channel": "My First Million",
+   "date": "2026-12-29",
+   "duration": "13:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/myfirstmillion-happiest-billionaire-plans-his-year.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#myfirstmillion-happiest-billionaire-plans-his-year",
+   "source_url": "https://www.youtube.com/watch?v=_GflnIBL--4"
   },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
