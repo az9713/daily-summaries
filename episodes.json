@@ -1,6 +1,6 @@
 {
- "total": 1332,
- "playable": 1319,
+ "total": 1333,
+ "playable": 1320,
  "episodes": [
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/matthewberman-anthropic-has-a-god-complex.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#matthewberman-anthropic-has-a-god-complex",
    "source_url": "https://www.youtube.com/watch?v=X0w_iz7OM_o"
+  },
+  {
+   "slug": "siliconvalley101-1m-job-fde-alignment-2026",
+   "title": "The $1M Job Explained by the People Doing It | Alignment 2026",
+   "channel": "Silicon Valley 101",
+   "date": "2026-12-29",
+   "duration": "11:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalley101-1m-job-fde-alignment-2026.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#siliconvalley101-1m-job-fde-alignment-2026",
+   "source_url": "https://www.youtube.com/watch?v=ejgby3YmYmo"
   },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
