@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="../favicon-color.svg" type="image/svg+xml" />
+  <title>Summaries - December 29, 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap');
+
+    :root {
+      color-scheme: light dark;
+      --paper: #f3f1eb;
+      --ink: #171b19;
+      --muted: #5d645f;
+      --line: #c8c9c3;
+      --line-strong: #8d938e;
+      --signal: #c74a2b;
+      --signal-ink: #8c2d17;
+      --tab-bg: #e5e3dc;
+      --tab-active: #171b19;
+      --tab-active-ink: #f7f5ee;
+      --note-bg: #e9e5da;
+      --focus: #0c6d72;
+      --max: 1040px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #111513;
+        --ink: #edf0eb;
+        --muted: #aeb6af;
+        --line: #343b37;
+        --line-strong: #707a73;
+        --signal: #f07855;
+        --signal-ink: #ff9a7d;
+        --tab-bg: #202622;
+        --tab-active: #edf0eb;
+        --tab-active-ink: #121614;
+        --note-bg: #1d231f;
+        --focus: #62c5c8;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Source Serif 4", Georgia, serif;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .page {
+      width: min(var(--max), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 46px 0 30px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .date {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.77rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(2.25rem, 7vw, 5.4rem);
+      line-height: 0.94;
+      letter-spacing: -0.055em;
+      font-weight: 600;
+    }
+
+    .edition {
+      margin: 0 0 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .tabs-wrap {
+      position: static;
+      padding: 14px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .tab {
+      appearance: none;
+      min-width: 0;
+      min-height: 48px;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--tab-bg);
+      color: var(--ink);
+      font: 500 0.74rem/1.25 "IBM Plex Mono", monospace;
+      cursor: pointer;
+      text-align: left;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .tab .num {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--signal-ink);
+      font-size: 0.67rem;
+    }
+
+    .tab[aria-selected="true"] {
+      background: var(--tab-active);
+      color: var(--tab-active-ink);
+    }
+
+    .tab[aria-selected="true"] .num { color: var(--signal); }
+
+    .panel {
+      display: none;
+      grid-template-columns: minmax(0, 195px) minmax(0, 1fr);
+      gap: clamp(28px, 7vw, 84px);
+      padding: clamp(42px, 7vw, 78px) 0 72px;
+    }
+
+    .panel.active { display: grid; }
+
+    .meta {
+      align-self: start;
+      position: sticky;
+      top: 92px;
+      padding-top: 5px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    .meta dt {
+      margin: 20px 0 2px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .meta dt:first-child { margin-top: 0; }
+    .meta dd { margin: 0; }
+
+    .watch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 24px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid currentColor;
+      color: var(--signal-ink);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .watch::after { content: "↗"; font-size: 0.95rem; }
+    .watch + .watch { margin-left: 18px; }
+
+    article { min-width: 0; }
+
+    .topic {
+      margin: 0 0 12px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--signal-ink);
+      text-transform: uppercase;
+    }
+
+    h2 {
+      max-width: 820px;
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.85rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .dek {
+      margin: 0 0 34px;
+      padding: 0 0 30px;
+      border-bottom: 1px solid var(--line-strong);
+      font-size: clamp(1.19rem, 2.4vw, 1.46rem);
+      line-height: 1.46;
+      color: var(--ink);
+    }
+
+    .body-copy p {
+      max-width: 740px;
+      margin: 0 0 1.25em;
+      font-size: clamp(1.03rem, 1.65vw, 1.19rem);
+      line-height: 1.72;
+      hyphens: auto;
+    }
+
+    .body-copy p:first-child::first-letter {
+      float: left;
+      margin: 0.04em 0.09em 0 0;
+      color: var(--signal);
+      font-size: 4.05em;
+      line-height: 0.76;
+      font-weight: 600;
+    }
+
+    .source-note {
+      max-width: 740px;
+      margin: 30px 0 0;
+      padding: 18px 20px;
+      border-top: 2px solid var(--signal);
+      background: var(--note-bg);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.76rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+      color: var(--muted);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+    }
+
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    @media (max-width: 700px) {
+      .page { width: min(100% - 30px, var(--max)); padding-top: 28px; }
+      .masthead { grid-template-columns: 1fr; gap: 18px; padding-bottom: 22px; }
+      .edition { text-align: left; }
+      .tabs-wrap { margin-inline: -15px; padding: 10px 15px; }
+      .tabs { grid-template-columns: 1fr 1fr; }
+      .tab { min-height: 54px; font-size: 0.7rem; }
+      .panel, .panel.active { grid-template-columns: 1fr; gap: 34px; padding-top: 38px; }
+      .meta { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; padding: 0 0 24px; border-bottom: 1px solid var(--line); }
+      .meta div { min-width: 0; }
+      .meta dt, .meta dt:first-child { margin: 0 0 2px; }
+      .watch { grid-column: 1 / -1; width: max-content; margin-top: 3px; }
+      h2 { margin-bottom: 22px; }
+      .dek { margin-bottom: 26px; }
+      footer { flex-direction: column; }
+    }
+
+
+    .podcasts {
+      margin: 0 0 26px;
+      padding: 30px 0 34px;
+      border-top: 1px solid var(--line-strong);
+    }
+    .podcasts h3 {
+      margin: 0 0 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .podcasts p.lede {
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+    .episode { margin: 0 0 22px; }
+    .episode:last-of-type { margin-bottom: 18px; }
+    .episode-title {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+    .episode-title .dur {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    audio { width: 100%; max-width: 560px; display: block; }
+    .podcast-credit {
+      margin: 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tab { transition: none; }
+    }
+  
+    /* ---- index / article two-view (redesign 2026-09-22) ---- */
+    .index-view[hidden], .article-view[hidden] { display: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin: 0; padding: 0; }
+    .card { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--tab-bg); border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid transparent; }
+    .card:hover { border-color: var(--line-strong); }
+    .card .num { font-family: "IBM Plex Mono", monospace; color: var(--signal); font-size: .85em; flex: none; padding-top: 2px; }
+    .card-title { font-weight: 600; display: block; line-height: 1.35; }
+    .card-byline { display: block; font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-top: 5px; }
+.card-dur { font-family: "IBM Plex Mono", monospace; font-size: .76em; color: var(--muted); margin-left: auto; flex: none; padding-top: 2px; white-space: nowrap; }
+    .article-bar { padding: 2px 0 20px; font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+    .article-bar a.back { text-decoration: none; color: var(--signal-ink); font-weight: 500; }
+    .article-bar a.back:hover { text-decoration: underline; }
+    .player-top { margin: 8px 0 0; }
+    .player-top .episode-title { font-family: "IBM Plex Mono", monospace; font-size: .86em; margin: 0 0 8px; }
+    /* byline strip: kills the old sticky tab-sidebar .meta (desktop rule) */
+    .article-view .meta { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin: 16px 0 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .78em; line-height: 1.6; color: var(--muted); }
+    .article-view .meta > div { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .article-view .meta dt, .article-view .meta dt:first-child { margin: 0; color: var(--muted); font-weight: 500; }
+    .article-view .meta dd { margin: 0; color: var(--ink); }
+    .article-view .meta .watch { margin: 0; }
+    .article-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--line); font-family: "IBM Plex Mono", monospace; font-size: .86em; }
+    .article-nav a { text-decoration: none; }
+    .article-nav a:hover { text-decoration: underline; }
+    .article-nav .prev { text-align: left; }
+    .article-nav .next { text-align: right; }
+    .article-nav .to-index { color: var(--muted); flex: none; }
+    .article-nav .spacer { flex: 1; }
+    
+    .rating {
+      display: flex; align-items: center; gap: 8px; margin-top: 8px;
+      font-size: 0.88rem; color: var(--muted);
+    }
+    .rating .rate-btn {
+      font: inherit; font-size: 1.1rem; line-height: 1;
+      background: transparent; color: inherit;
+      border: 1px solid var(--line-strong); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .rating .rate-btn:hover, .rating .rate-btn:focus-visible { border-color: var(--signal); }
+    .rating .rate-btn.selected {
+      background: var(--signal); border-color: var(--signal); color: #fff;
+    }
+    .rating .rating-label { font-size: 0.85rem; letter-spacing: 0.01em; }
+
+    .card { flex-wrap: wrap; }
+    .listen-state:empty { display: none; }
+    .card .listen-state { flex: 0 0 100%; min-width: 0; }
+    .listen-state-article { margin-top: 8px; }
+    .listen-bar { height: 4px; background: var(--line); border-radius: 999px; overflow: hidden; }
+    .listen-bar > i { display: block; height: 100%; background: var(--signal); }
+    .listen-meta { display: flex; align-items: center; gap: 8px; margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
+    .listen-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.8rem; font-weight: 600; line-height: 1.2;
+      padding: 3px 10px; border-radius: 999px; border: 1px solid transparent;
+      cursor: pointer; user-select: none;
+    }
+    .listen-badge.is-done { background: #1e7f34; border-color: #1e7f34; color: #fff; }
+    .listen-badge.is-off { background: transparent; color: var(--muted); border-color: var(--line-strong); font-weight: 500; }
+
+    .episode-download { margin-top: 8px; font-size: 0.85rem; }
+    .episode-download a { color: var(--signal-ink); }
+</style>
+    <link rel="stylesheet" href="../player.css">
+  </head>
+<body>
+  <main class="page">
+    <section class="index-view" id="index-view">
+    <header class="masthead">
+      <div>
+        <p class="date">Tuesday &middot; December 29, 2026</p>
+        <h1>1 summary, distilled.</h1>
+      </div>
+      <p class="edition">Created by Muse<br />Summaries &middot; remotely from a phone</p>
+    </header>
+      <nav aria-label="Summaries">
+        <div class="cards">
+        <a class="card" href="#sourceryvc-how-spacecraft-are-built-inside-astranis"><span class="num">01</span><span><span class="card-title">Astranis Spacecraft Factory Tour | Part II</span><span class="card-byline">Sourcery · Molly O'Shea · John Gedmark</span></span><span class="card-dur">8:59</span><span class="listen-state" data-slug="sourceryvc-how-spacecraft-are-built-inside-astranis"></span></a>
+        </div>
+      </nav>
+    </section>
+
+                        <section class="article-view" id="sourceryvc-how-spacecraft-are-built-inside-astranis" hidden>
+      <div class="article-bar"><a class="back" href="2026-12-29.html" data-route="index">&larr; December 29, 2026</a></div>
+      <div class="episode player-top">
+        <p class="episode-title">Astranis Spacecraft Factory Tour | Part II &mdash; December 29, 2026 <span class="dur">&middot; 8:59</span></p>
+        <audio controls preload="none" src="../podcasts/sourceryvc-how-spacecraft-are-built-inside-astranis.mp3">
+          Your browser does not support the audio element.
+          <a href="../podcasts/sourceryvc-how-spacecraft-are-built-inside-astranis.mp3">Download the episode</a>.
+        </audio>
+        <div class="rating" data-slug="sourceryvc-how-spacecraft-are-built-inside-astranis" role="group" aria-label="Rate this episode"><span class="rating-label">Rate this episode</span><button type="button" class="rate-btn rate-up" data-value="up" aria-label="Rate this episode up" aria-pressed="false">&#128077;</button><button type="button" class="rate-btn rate-down" data-value="down" aria-label="Rate this episode down" aria-pressed="false">&#128078;</button></div>
+        <div class="listen-state listen-state-article" data-slug="sourceryvc-how-spacecraft-are-built-inside-astranis"></div>
+        <div class="episode-download"><a href="../podcasts/sourceryvc-how-spacecraft-are-built-inside-astranis.mp3" download>Download sourceryvc-how-spacecraft-are-built-inside-astranis.mp3</a></div>
+      </div>
+      <dl class="meta">
+        <div><dt>Channel</dt><dd>Sourcery</dd></div>
+        <div><dt>Published</dt><dd>December 29, 2026</dd></div>
+        <a class="watch" href="https://www.youtube.com/watch?v=ElrBb1Q9zLg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      </dl>
+      <article>
+        <p class="topic">Molly O'Shea tours the Astranis satellite factory in San Francisco with co-founder and CEO John Gedmark, walking the assembly floor, the test chambers, and the machine shop where the company builds its small geostationary satellites</p>
+        <h2>Astranis Spacecraft Factory Tour | Part II</h2>
+        <div>
+<p>On Sourcery, &quot;Astranis Spacecraft Factory Tour | Part II&quot; is an end to end walk through the Astranis satellite factory in San Francisco, with host Molly O&#x27;Shea following John Gedmark, the company&#x27;s co-founder and chief executive, across the assembly floor, the test facilities, and the machine shop. Gedmark opens the tour in the high bay with a line that frames the whole episode: &quot;And this is where we build our satellites.&quot; The published description calls it the first extensive tour of its kind that Astranis has given, and Gedmark closes by saying the same, that O&#x27;Shea&#x27;s crew is the first to get this kind of end to end look.</p>
+<p>Five satellites are on the floor when the cameras arrive, each one wrapping up its final testing and, Gedmark says, due to ship out the door the following month. They are dedicated satellites for customers in Thailand, Saudi Arabia, Taiwan, Oman, and Mexico, and Gedmark describes it as a busy moment for the business of building a satellite for a single country. The assembly area sits next to the test equipment, and the first test he points out is solar array deployment testing, where a satellite&#x27;s panels are unfolded on the ground to prove they will open in orbit.</p>
+<p>Next to it are the vibration tables. Gedmark says a rocket launch is nothing like the smooth ride it resembles on television: &quot;You are sitting on a tail of fire,&quot; he says, and the rocket shakes its payload for the whole ride up. Vibration testing sweeps a satellite through the full range of vibration modes it will meet on the way to orbit, to make sure nothing shakes loose, because a part that comes free in flight would be, in his word, bad. The testing runs on the ground, over days, for a ride that itself lasts only minutes, and the satellites are rigged with sensors so engineers can watch how each test performs.</p>
+<p>O&#x27;Shea asks which countries Astranis cannot work with, and Gedmark answers plainly. The company works closely with the United States government, knows which countries are off limits, and does no business with Russia, China, or Iran. Those countries have their own systems, he says, and the restriction has not been an issue, because there is a fantastic business to build with countries that are allies of the United States or on very friendly terms with it. O&#x27;Shea jokes that a satellite would be harder to smuggle than smaller hardware, and he agrees.</p>
+<p>On the floor stands a structural qualification unit, a test satellite built so the company can run tests it would never want to run on a spacecraft that will actually fly, pushing it to harsher levels than flight hardware would ever see, on vibration and on other axes. Loading a satellite onto a vibration table is itself a major operation involving the crane, and each individual test runs for minutes even though the full campaign of tests and analysis stretches across days.</p>
+<p>The other major test is the thermal vacuum test, and the crew arrives just as a satellite is being pulled out of a chamber after a test that ran for over a week. Gedmark calls the thermal side of satellite building one of the underappreciated hard problems in the business. Each chamber fits an entire satellite; pumps draw the air down to a hard vacuum, and then the satellite is run across an extreme range of temperatures. The chamber reaches minus 180 degrees Celsius, achieved by pumping liquid nitrogen through pipes in the walls, while components on the satellite can sit at 120 to 130 degrees Celsius at the hot end. &quot;Very, very hot and very, very cold in the same machine,&quot; he says.</p>
+<p>The swings come from orbit itself. In eclipse, when the Earth or the Moon blocks the Sun, a satellite sits in extreme cold; in direct sunlight it heats up. The satellite must survive not only both extremes but the ramp between them, the rapid rate of temperature change, which brings engineering challenges of its own. During a thermal vacuum test the satellite is fully turned on, electronics and software running, so the company is in effect flying the satellite inside the chamber to show it can operate through every environment it is expected to meet.</p>
+<p>Because there are almost no maintenance options once a satellite is in orbit, redundancy is built in: multiple redundant systems, with the ability to switch over when one has a problem. Gedmark contrasts this with low Earth orbit constellations, where a company can fly large numbers of cheap satellites and absorb losses inside the business model, almost without anyone noticing. A satellite built for a higher orbit, often a single satellite serving an entire country, has to be far more reliable, which is why everything that can be tested on the ground is tested on the ground.</p>
+<p>Asked about the hardest challenges of getting the spacecraft to this point, Gedmark says there is no single hardest lesson, only lots of small things learned by doing: building hardware, shipping it, launching it, operating it, and learning from a real system in space. His example is operations. When Astranis launched its last set of satellites, he says, the team did not realize how challenging it is to run a global network of ground stations around the clock, flying a whole pack of satellites at once, handing contact off between stations because no satellite can be talked to all the time, pulling down telemetry, and keeping the whole thing running for months. When you think the job is 80 or 90 percent done because the satellite is built, he says, that is when the real 80 percent kicks in, and there is five times as much work ahead as everything done so far.</p>
+<p>O&#x27;Shea then asks the question the episode had not yet answered directly: what is the difference between Astranis and Starlink? Gedmark explains that in low Earth orbit a constellation of hundreds or thousands of satellites forms one continuous network giving essentially global coverage, a powerful capability. In geosynchronous orbit, by contrast, a single satellite can be parked over one country, in view of it around the clock, dedicated to that one country, customer, or geographic area. The satellite becomes an asset that is truly theirs: the customer controls the network deployed on it, has full insight into how data moves through it, and decides what users and missions it carries. That, he says, is only possible in geosynchronous orbit, the special orbit where a satellite stays in sync with the Earth&#x27;s surface. He admits he has been practicing that answer for a decade.</p>
+<p>After a block of sponsor messages for the show&#x27;s advertisers, the tour moves to an even larger thermal vacuum chamber, bought gently used from one of the legacy space companies and decorated, to O&#x27;Shea&#x27;s delight, with oversized googly eyes. Gedmark says a chamber like it could take a year and a half to two years to arrive if ordered new, so moving fast means finding assets on used markets. Asked the price, he says hundreds of thousands of dollars, not millions, and not a big fraction of the 1.2 billion dollars Astranis has raised. The real challenge is not buying the machine but the specialized team needed to maintain and operate it. This chamber exists for electric propulsion: Astranis buys its electric thrusters from a supplier partner, integrates them with power electronics into a full system, and has run many thousands of hours of electric propulsion testing in the chamber, because onboard propulsion is what lets its satellites reach geosynchronous orbit on their own instead of depending on a rocket to take them all the way there.</p>
+<p>Walking between buildings, O&#x27;Shea asks where the talent comes from, since the factory sits in San Francisco. Gedmark says hardware talent in the city is an overlooked story: the Bay Area has a long industrial and aerospace history, with NASA Ames and Moffett Field just to the south, and facilities from companies such as Space Systems Loral and Lockheed Martin nearby. Software and AI are what people think of first now, he says, but the hardware presence is massive, and companies like Planet sit dead center in the city as hidden gems that most people never notice. Astranis itself occupies a couple of interconnected buildings, plus buildings across the way that it converted into its machine shop a couple of years ago.</p>
+<p>The machine shop is where the tour spends its second half. Behind them stand CNC mill machines, which take big blocks of metal and carve them down into parts the satellite can use. Gedmark&#x27;s candidate for his favorite is the Makino Mag 3 EX, which he calls one of the biggest CNC mill machines money can buy, with only a handful on the West Coast of the United States. Astranis bought this one gently used as well; before Astranis, Gedmark believes, it was building airframe parts for the F-35 fighter jet. It turns big slabs of metal into full structural panels for the satellites, and he says there is no faster way to build a satellite structure, provided you have the right machine.</p>
+<p>As the crew watches, an operator named Muhammad demonstrates the machine&#x27;s feeder system live. Slabs are bolted onto a fixture, raised and turned vertical, and fed onto a turntable; an arm pulls a huge slab out of the machine, the platform swings it 90 degrees, and the slab slides onto a staging area that folds flat for loading. The slab weighs a couple of thousand pounds at least, and Gedmark marvels that the biggest machine in the shop is also its fastest moving one. Inside the mill, a slab is being cut as they watch, cutting oil and water dripping off it for cooling and lubrication. The machine can remove 50 pounds of aluminum a minute, so much metal that a conveyor belt runs underneath to carry the cuttings away before they pile up and fill the machine. A separate rotary tool changer, which looks to O&#x27;Shea like a giant saw blade, holds the different cutting implements and swaps them automatically as a job requires.</p>
+<p>O&#x27;Shea asks what happens in an earthquake, and Gedmark says the buildings went through full earthquake retrofits before Astranis moved in, with an entire second skeleton of additional structure installed, and he calls the building possibly one of the safest places in San Francisco in a quake. He adds that this is part of why old industrial buildings are hard to repurpose: the originals do not meet today&#x27;s code.</p>
+<p>Near the mill sits a test article, a full set of structural panels the team machined and assembled while learning to run the machine. Gedmark says traditional satellites of this type use honeycomb composite structures with lead times of over a year, while a structure machined from parts like these can be built in a single day, a night and day difference. The hard part is that the machine must be both extremely powerful and extremely accurate, holding tolerances down to fractions of a millimeter across the full span of a panel, so that every bolt hole lines up when the structure is assembled. Get a screw hole slightly wrong, O&#x27;Shea offers, and you start over.</p>
+<p>Smaller machines make smaller parts, some measured down to the thickness of a single red blood cell. Gedmark hands O&#x27;Shea a block of aerospace grade titanium, heavier than it looks at roughly 15 pounds, and then shows her the same kind of metal cut down into thin walls. A machine can turn the block into the finished part over the course of about a day, roughly 24 hours of operations. Outside machine shops can do the same work, he says, but with lead times of weeks or months; in house, the engineers send over the CAD file and the part is cut the same day, and prototypes can turn around overnight. That has already paid off when a supplier part arrived out of spec and the mismatch only surfaced during integration: the team machined a new one and had a fix essentially overnight, instead of a major delay.</p>
+<p>The rest of the shop holds more CNC machines, including a nine axis machine, traditional welding setups alongside laser welding, and a newer metal 3D printing capability. Astranis has started designing and prototyping its own propellant tanks, an item it used to buy from outside suppliers at long lead times and high prices; Gedmark says a space rated tank is not easy to come by and very few companies make them. The tanks are pressurized, which is how propellant gets pushed to the thrusters, and holding high pressure is why tanks take the shape of a sphere or a classic scuba tank. The 3D printer has produced a metal Astranis logo, and Gedmark says he has been amazed at how far metal printing has come, printing shapes with the holes already in them, with no need to machine the inside.</p>
+<p>His verdict on printing is specific: rocket engines are the original killer app for metal 3D printing. Most Astranis parts are better made by carving a block of titanium down on a CNC machine, he says, but a rocket engine depends on internal channels, cooling channels and passages for fuel and oxidizer, geometries that no tool could reach in to machine. Printing lets you design and build an engine that could not be built any other way, and he is surprised it is not more widely known, since SpaceX has been doing it for years.</p>
+<p>In closing, Gedmark thanks O&#x27;Shea for coming and says Astranis has wanted to tell the world about this for a long time. The company is hiring across a long list of roles on its website: engineers, business operations staff, and large numbers of technicians, machinists, and welders. Asked which job he would take if he were not chief executive, Gedmark says he might take the job of the operator running the big Makino, work he could do all day, every day. O&#x27;Shea ends the episode by pointing listeners to the Sourcery newsletter and podcast feeds.</p>
+<p>Three questions the tour leaves open:</p>
+<h3 class="open-q">Open questions</h3>
+<ol>
+<li>The five satellites on the floor are described as shipping out the following month, but the episode does not say when they launch, on what rockets, or when each customer country gets its service, so how will Astranis&#x27;s launch cadence and its ground station network hold up as the fleet grows?</li>
+<li>Gedmark credits in house machining with cutting structural lead times from over a year to a single day, but the episode gives no cost figures for the machines, their operators, or the buildings, so at what production volume does owning this factory beat the outside suppliers it replaced?</li>
+<li>Astranis is prototyping its own propellant tanks and printing more parts in metal, so which bought in components are next to come in house, and where does Gedmark draw the line on vertical integration?</li>
+</ol>
+<p class="source-note"><strong>Source note.</strong> Grounded in the full English auto generated caption track of the video, fetched through the Android player API timedtext route (1,311 caption segments, 7,972 words, spanning the full 45:53), saved verbatim as transcript.txt in the build directory and read in full before writing. The player served title, &quot;Astranis Spacecraft Factory Tour | Part II&quot;, is used throughout; the channel uploads page and the screenshot Simon commissioned from carry the different title &quot;How Spacecraft Are Built | Inside Astranis&quot;, which is disclosed here as a variant. The player lists the channel author as &quot;Sourcery with Molly O&#x27;Shea&quot;; the episode is a Sourcery episode hosted by Molly O&#x27;Shea, with Astranis co-founder and chief executive John Gedmark as the guide. Caption garbles were normalized in prose to the spellings the speakers plainly intend, including Astranis (captions: &quot;Astronis&quot;), Makino (captions: &quot;maquino&quot;), Sourcery (captions: &quot;Sorcery&quot; in the sponsor read), and Deel (captions: &quot;Deal&quot;). Sponsor messages inside the recording are part of the show and are noted as such rather than summarized. Figures such as the minus 180 degrees Celsius chamber floor, the 50 pounds of aluminum per minute, and the 1.2 billion dollars raised are Gedmark&#x27;s and O&#x27;Shea&#x27;s statements in the recording, attributed to them.</p>
+<p class="credit">Built by Muse: <a href="https://muse.ai">muse.ai</a></p>
+        </div>
+      </article>
+      <nav class="article-nav" aria-label="More summaries">
+        <span class="spacer"></span>
+        <a class="to-index" href="2026-12-29.html" data-route="index">All summaries</a>
+        <span class="spacer"></span>
+      </nav>
+    </section>
+    <footer>
+      <span>Summaries dated December 29, 2026</span>
+      <span>Built by <a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a> &middot; created remotely from a human&rsquo;s phone</span>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const TITLES = {
+      "sourceryvc-how-spacecraft-are-built-inside-astranis": "Astranis Spacecraft Factory Tour | Part II"
+    };
+      const slugs = Object.keys(TITLES);
+      const indexView = document.getElementById('index-view');
+      const articles = Array.from(document.querySelectorAll('.article-view'));
+      const baseTitle = document.title;
+
+      function route(slug, push) {
+        const target = slug && slugs.includes(slug) ? slug : null;
+        indexView.hidden = !!target;
+        articles.forEach((a) => { a.hidden = a.id !== target; });
+        document.title = target ? TITLES[target] + ' - Summaries' : baseTitle;
+        if (push) {
+          history.pushState({ slug: target }, '', target ? '#' + target : location.pathname);
+        }
+        window.scrollTo(0, 0);
+      }
+
+      document.addEventListener('click', (event) => {
+        const a = event.target.closest('a');
+        if (!a) return;
+        if (a.dataset.route === 'index') {
+          event.preventDefault();
+          route(null, true);
+          return;
+        }
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#') && slugs.includes(href.slice(1))) {
+          event.preventDefault();
+          route(href.slice(1), true);
+        }
+      });
+
+      window.addEventListener('popstate', () => route(location.hash.slice(1), false));
+      route(location.hash.slice(1), false);
+    })();
+  </script>
+
+
+<script>
+(function () {
+  function paint(box, val) {
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      var on = b.getAttribute('data-value') === val;
+      b.classList.toggle('selected', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.rating').forEach(function (box) {
+    var key = 'rating:' + box.getAttribute('data-slug');
+    var val = null;
+    try { val = window.localStorage.getItem(key); } catch (e) {}
+    paint(box, val);
+    box.querySelectorAll('.rate-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-value');
+        var next = (val === v) ? null : v;
+        val = next;
+        try {
+          if (next) window.localStorage.setItem(key, next);
+          else window.localStorage.removeItem(key);
+        } catch (e) {}
+        paint(box, val);
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  var KEY = 'listen:';
+  function load(slug) {
+    try {
+      var raw = window.localStorage.getItem(KEY + slug);
+      if (!raw) return { p: 0, d: 0, done: false, off: false };
+      var o = JSON.parse(raw);
+      return { p: +o.p || 0, d: +o.d || 0, done: !!o.done, off: !!o.off };
+    } catch (e) { return { p: 0, d: 0, done: false, off: false }; }
+  }
+  function save(slug, st) {
+    try { window.localStorage.setItem(KEY + slug, JSON.stringify(st)); } catch (e) {}
+  }
+  function pct(st) {
+    if (!st.d) return 0;
+    return Math.min(100, Math.floor((st.p / st.d) * 100));
+  }
+  function isDone(st) { if (st.off) return false; return st.done || (st.d > 0 && st.p / st.d >= 0.9); }
+
+  var lastRender = {};
+  function render(slug) {
+    var st = load(slug);
+    var done = isDone(st);
+    var started = st.p > 0 || done;
+    var sig = slug + '|' + done + '|' + (done ? 100 : pct(st)) + '|' + started;
+    if (lastRender[slug] === sig) return;
+    lastRender[slug] = sig;
+    document.querySelectorAll('.listen-state[data-slug="' + slug + '"]').forEach(function (box) {
+      var inCard = !box.classList.contains('listen-state-article');
+      if (done) {
+        box.innerHTML = '<span class="listen-badge is-done" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as not listened">\u2713 Listened</span>';
+      } else if (st.p > 0) {
+        box.innerHTML = '<div class="listen-bar" aria-hidden="true"><i style="width:' + pct(st) + '%"></i></div>' +
+          '<div class="listen-meta"><span>Heard ' + pct(st) + '%</span>' +
+          '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span></div>';
+      } else if (!inCard) {
+        box.innerHTML = '<span class="listen-badge is-off" data-listen-toggle role="button" tabindex="0" aria-label="Mark this episode as listened">Mark as listened</span>';
+      } else {
+        box.innerHTML = '';
+      }
+      box.querySelectorAll('[data-listen-toggle]').forEach(function (el) {
+        el.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          toggle(slug);
+        });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault(); ev.stopPropagation();
+            toggle(slug);
+          }
+        });
+      });
+    });
+  }
+  function toggle(slug) {
+    var st = load(slug);
+    if (isDone(st)) { st.done = false; st.off = true; }
+    else { st.done = true; st.off = false; }
+    if (st.done && st.d > 0 && st.p < st.d) { /* keep furthest position; badge shows on its own */ }
+    save(slug, st);
+    delete lastRender[slug];
+    render(slug);
+  }
+
+  var slugs = [];
+  document.querySelectorAll('audio[src^="https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/"]').forEach(function (audio) {
+    var slug = audio.getAttribute('src').split('/').pop().replace(/\.mp3$/, '');
+    slugs.push(slug);
+    var resumed = false;
+    audio.addEventListener('loadedmetadata', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) {
+        if (Math.abs((st.d || 0) - audio.duration) > 0.6) { st.d = audio.duration; save(slug, st); }
+      }
+      if (!resumed && st.p > 1 && !isDone(st) && st.d > 0 && st.p < st.d - 5) {
+        try { audio.currentTime = st.p; } catch (e) {}
+      }
+      resumed = true;
+      render(slug);
+    });
+    var lastWrite = 0;
+    audio.addEventListener('timeupdate', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      var now = Date.now();
+      if (now - lastWrite > 2000) { save(slug, st); lastWrite = now; }
+      render(slug);
+    });
+    function flush() {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) st.d = audio.duration;
+      if (audio.currentTime > st.p) st.p = audio.currentTime;
+      if (st.d > 0 && st.p / st.d >= 0.9) { st.done = true; st.off = false; }
+      save(slug, st);
+      render(slug);
+    }
+    audio.addEventListener('pause', flush);
+    audio.addEventListener('ended', function () {
+      var st = load(slug);
+      if (audio.duration && isFinite(audio.duration)) { st.d = audio.duration; st.p = audio.duration; }
+      st.done = true; st.off = false;
+      save(slug, st);
+      render(slug);
+    });
+  });
+  slugs.forEach(render);
+  document.querySelectorAll('.listen-state[data-slug]').forEach(function (box) {
+    render(box.getAttribute('data-slug'));
+  });
+})();
+</script>
+  <script src="../player.js" defer></script>
+</body>
+</html>
