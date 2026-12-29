@@ -1,6 +1,6 @@
 {
- "total": 1330,
- "playable": 1317,
+ "total": 1331,
+ "playable": 1318,
  "episodes": [
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-3-founder-journeys-taipei-to-silicon-valley.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#ycombinator-3-founder-journeys-taipei-to-silicon-valley",
    "source_url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
+  },
+  {
+   "slug": "xamualexander-first-post-millenium-problem-langlands",
+   "title": "Who just solved the first post-millenium problem (and most of the Langlands program)??",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-29",
+   "duration": "8:13",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-first-post-millenium-problem-langlands.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#xamualexander-first-post-millenium-problem-langlands",
+   "source_url": "https://www.youtube.com/watch?v=V0d_8sPp4ZA"
   },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
