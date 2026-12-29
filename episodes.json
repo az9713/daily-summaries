@@ -1,6 +1,6 @@
 {
- "total": 1333,
- "playable": 1320,
+ "total": 1334,
+ "playable": 1321,
  "episodes": [
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
@@ -73,6 +73,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalley101-1m-job-fde-alignment-2026.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#siliconvalley101-1m-job-fde-alignment-2026",
    "source_url": "https://www.youtube.com/watch?v=ejgby3YmYmo"
+  },
+  {
+   "slug": "nathanlambert-2026-interconnects-year-in-review",
+   "title": "2026 Interconnects year in review",
+   "channel": "Interconnects",
+   "date": "2026-12-29",
+   "duration": "6:24",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nathanlambert-2026-interconnects-year-in-review.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#nathanlambert-2026-interconnects-year-in-review",
+   "source_url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review"
   },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
