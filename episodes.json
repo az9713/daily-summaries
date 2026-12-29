@@ -1,6 +1,6 @@
 {
- "total": 1329,
- "playable": 1316,
+ "total": 1330,
+ "playable": 1317,
  "episodes": [
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/myfirstmillion-happiest-billionaire-plans-his-year.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#myfirstmillion-happiest-billionaire-plans-his-year",
    "source_url": "https://www.youtube.com/watch?v=_GflnIBL--4"
+  },
+  {
+   "slug": "ycombinator-3-founder-journeys-taipei-to-silicon-valley",
+   "title": "3 Founder Journeys From Taipei To Silicon Valley",
+   "channel": "Y Combinator",
+   "date": "2026-12-29",
+   "duration": "8:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/ycombinator-3-founder-journeys-taipei-to-silicon-valley.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-29.html#ycombinator-3-founder-journeys-taipei-to-silicon-valley",
+   "source_url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
   },
   {
    "slug": "hoover-the-future-of-math-with-mathematician-david-bessis",
