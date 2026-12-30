@@ -1,6 +1,6 @@
 {
- "total": 1335,
- "playable": 1322,
+ "total": 1336,
+ "playable": 1323,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16zfrontier-power-of-myth-unix-gilgamesh.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#a16zfrontier-power-of-myth-unix-gilgamesh",
    "source_url": "https://a16zfrontier.com/posts/article/power-myth-unix-gilgamesh/"
+  },
+  {
+   "slug": "siliconvalleygirl-carnegie-mellon-professor-tsunami-of-jobs-po-shen-loh",
+   "title": "Carnegie Mellon Professor: AI Will Create a Tsunami of Jobs. Here's Who Gets Them | Po-Shen Loh",
+   "channel": "Silicon Valley Girl",
+   "date": "2026-12-30",
+   "duration": "8:47",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/siliconvalleygirl-carnegie-mellon-professor-tsunami-of-jobs-po-shen-loh.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#siliconvalleygirl-carnegie-mellon-professor-tsunami-of-jobs-po-shen-loh",
+   "source_url": "https://www.youtube.com/watch?v=2fMtFuI55Jg"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
