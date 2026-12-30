@@ -1,6 +1,6 @@
 {
- "total": 1339,
- "playable": 1326,
+ "total": 1340,
+ "playable": 1327,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-can-ai-breed-better-strawberry-brad-zamft-heritable.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#twist-can-ai-breed-better-strawberry-brad-zamft-heritable",
    "source_url": "https://www.youtube.com/watch?v=oSECvrHnEts"
+  },
+  {
+   "slug": "pragmaticengineer-swyx-creating-your-own-luck-tech",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "channel": "The Pragmatic Engineer",
+   "date": "2026-12-30",
+   "duration": "7:46",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/pragmaticengineer-swyx-creating-your-own-luck-tech.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#pragmaticengineer-swyx-creating-your-own-luck-tech",
+   "source_url": "https://www.youtube.com/watch?v=iz4N7v1awbY"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
