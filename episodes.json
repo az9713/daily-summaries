@@ -1,7 +1,19 @@
 {
- "total": 1334,
- "playable": 1321,
+ "total": 1335,
+ "playable": 1322,
  "episodes": [
+  {
+   "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
+   "title": "The power of myth: Unix as our Gilgamesh",
+   "channel": "a16z Frontier",
+   "date": "2026-12-30",
+   "duration": "6:40",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/a16zfrontier-power-of-myth-unix-gilgamesh.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#a16zfrontier-power-of-myth-unix-gilgamesh",
+   "source_url": "https://a16zfrontier.com/posts/article/power-myth-unix-gilgamesh/"
+  },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
    "title": "Astranis Spacecraft Factory Tour | Part II",
