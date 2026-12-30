@@ -1,6 +1,6 @@
 {
- "total": 1337,
- "playable": 1324,
+ "total": 1338,
+ "playable": 1325,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidshapiro-mustafa-suleymans-15-predictions-for-2027.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#davidshapiro-mustafa-suleymans-15-predictions-for-2027",
    "source_url": "https://www.youtube.com/watch?v=kqimU5VZ4Fw"
+  },
+  {
+   "slug": "xamualexander-math-ai-beat-super-mario-under-one-minute",
+   "title": "Math and AI beat Super Mario in under 1:00 (previous record SHATTERED!) Arbitrary code execution!",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-30",
+   "duration": "5:16",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-math-ai-beat-super-mario-under-one-minute.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#xamualexander-math-ai-beat-super-mario-under-one-minute",
+   "source_url": "https://www.youtube.com/watch?v=SiWVD-R99Ao"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
