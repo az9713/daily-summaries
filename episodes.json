@@ -1,6 +1,6 @@
 {
- "total": 1338,
- "playable": 1325,
+ "total": 1339,
+ "playable": 1326,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-math-ai-beat-super-mario-under-one-minute.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#xamualexander-math-ai-beat-super-mario-under-one-minute",
    "source_url": "https://www.youtube.com/watch?v=SiWVD-R99Ao"
+  },
+  {
+   "slug": "twist-can-ai-breed-better-strawberry-brad-zamft-heritable",
+   "title": "Can AI Breed a Better Strawberry? (w/ Brad Zamft of Heritable) | AI Basics",
+   "channel": "This Week in Startups",
+   "date": "2026-12-30",
+   "duration": "5:44",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/twist-can-ai-breed-better-strawberry-brad-zamft-heritable.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#twist-can-ai-breed-better-strawberry-brad-zamft-heritable",
+   "source_url": "https://www.youtube.com/watch?v=oSECvrHnEts"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
