@@ -1,6 +1,6 @@
 {
- "total": 1342,
- "playable": 1329,
+ "total": 1343,
+ "playable": 1330,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -97,6 +97,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/latentspace-ai-agents-transforming-healthcare-dhruv-parthasarathy-commure.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#latentspace-ai-agents-transforming-healthcare-dhruv-parthasarathy-commure",
    "source_url": "https://www.youtube.com/watch?v=RlczppXDDs8"
+  },
+  {
+   "slug": "forwardfuture-google-deepmind-agi-self-improving-ai",
+   "title": "Google DeepMind: AGI, Self-Improving AI, Gemini, AI Agents, and More!",
+   "channel": "Forward Future",
+   "date": "2026-12-30",
+   "duration": "6:00",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/forwardfuture-google-deepmind-agi-self-improving-ai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#forwardfuture-google-deepmind-agi-self-improving-ai",
+   "source_url": "https://www.youtube.com/watch?v=pOlCl80S8m8"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
