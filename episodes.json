@@ -1,7 +1,19 @@
 {
- "total": 1346,
- "playable": 1333,
+ "total": 1347,
+ "playable": 1334,
  "episodes": [
+  {
+   "slug": "xamualexander-zeilberger-mathematics-experimental-science",
+   "title": "Doron Zeilberger opines mathematics can only survive AI by becoming an experimental science",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-31",
+   "duration": "4:41",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-zeilberger-mathematics-experimental-science.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#xamualexander-zeilberger-mathematics-experimental-science",
+   "source_url": "https://www.youtube.com/watch?v=1d-oG9ZzusE"
+  },
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
    "title": "The power of myth: Unix as our Gilgamesh",
