@@ -1,6 +1,6 @@
 {
- "total": 1344,
- "playable": 1331,
+ "total": 1345,
+ "playable": 1332,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -121,6 +121,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/gregisenberg-4-best-ai-startup-ideas-2027.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#gregisenberg-4-best-ai-startup-ideas-2027",
    "source_url": "https://www.youtube.com/watch?v=HXrD7kddf9A"
+  },
+  {
+   "slug": "joelonsdale-how-ai-will-change-everything-in-2027",
+   "title": "How AI Will Change Everything in 2027",
+   "channel": "Joe Lonsdale",
+   "date": "2026-12-30",
+   "duration": "6:36",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/joelonsdale-how-ai-will-change-everything-in-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#joelonsdale-how-ai-will-change-everything-in-2027",
+   "source_url": "https://www.youtube.com/watch?v=7xkSAKVNLs4"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
