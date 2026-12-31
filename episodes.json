@@ -1,6 +1,6 @@
 {
- "total": 1343,
- "playable": 1330,
+ "total": 1344,
+ "playable": 1331,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -109,6 +109,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/forwardfuture-google-deepmind-agi-self-improving-ai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#forwardfuture-google-deepmind-agi-self-improving-ai",
    "source_url": "https://www.youtube.com/watch?v=pOlCl80S8m8"
+  },
+  {
+   "slug": "gregisenberg-4-best-ai-startup-ideas-2027",
+   "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+   "channel": "Greg Isenberg",
+   "date": "2026-12-30",
+   "duration": "6:42",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/gregisenberg-4-best-ai-startup-ideas-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#gregisenberg-4-best-ai-startup-ideas-2027",
+   "source_url": "https://www.youtube.com/watch?v=HXrD7kddf9A"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
