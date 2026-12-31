@@ -1,6 +1,6 @@
 {
- "total": 1347,
- "playable": 1334,
+ "total": 1348,
+ "playable": 1335,
  "episodes": [
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-zeilberger-mathematics-experimental-science.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#xamualexander-zeilberger-mathematics-experimental-science",
    "source_url": "https://www.youtube.com/watch?v=1d-oG9ZzusE"
+  },
+  {
+   "slug": "sourceryvc-twelve-leaders-on-superintelligence",
+   "title": "Ray Dalio, Elad Gil, Brian Armstrong, Alfred Lin, Brett Adcock +7 More on Superintelligence",
+   "channel": "Sourcery with Molly O'Shea",
+   "date": "2026-12-31",
+   "duration": "5:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-twelve-leaders-on-superintelligence.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#sourceryvc-twelve-leaders-on-superintelligence",
+   "source_url": "https://www.youtube.com/watch?v=yDPg26MLAm4"
   },
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
