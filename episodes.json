@@ -1,6 +1,6 @@
 {
- "total": 1348,
- "playable": 1335,
+ "total": 1349,
+ "playable": 1336,
  "episodes": [
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
@@ -25,6 +25,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/sourceryvc-twelve-leaders-on-superintelligence.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#sourceryvc-twelve-leaders-on-superintelligence",
    "source_url": "https://www.youtube.com/watch?v=yDPg26MLAm4"
+  },
+  {
+   "slug": "nateherk-yc-ceo-new-rules-building-a-company",
+   "title": "Y Combinator CEO Explains: The New Rules of Building a Company",
+   "channel": "Nate Herk | AI Automation",
+   "date": "2026-12-31",
+   "duration": "4:44",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/nateherk-yc-ceo-new-rules-building-a-company.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#nateherk-yc-ceo-new-rules-building-a-company",
+   "source_url": "https://www.youtube.com/watch?v=7act2C9Vwm0"
   },
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
