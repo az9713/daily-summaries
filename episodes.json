@@ -1,6 +1,6 @@
 {
- "total": 1345,
- "playable": 1332,
+ "total": 1346,
+ "playable": 1333,
  "episodes": [
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
@@ -133,6 +133,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/joelonsdale-how-ai-will-change-everything-in-2027.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#joelonsdale-how-ai-will-change-everything-in-2027",
    "source_url": "https://www.youtube.com/watch?v=7xkSAKVNLs4"
+  },
+  {
+   "slug": "semianalysis-2027-outlook-anthropic-hit-2-trillion",
+   "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
+   "channel": "SemiAnalysis",
+   "date": "2026-12-30",
+   "duration": "5:49",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/semianalysis-2027-outlook-anthropic-hit-2-trillion.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-30.html#semianalysis-2027-outlook-anthropic-hit-2-trillion",
+   "source_url": "https://www.youtube.com/watch?v=WWa8ItzqNO8"
   },
   {
    "slug": "sourceryvc-how-spacecraft-are-built-inside-astranis",
