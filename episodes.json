@@ -1,7 +1,19 @@
 {
- "total": 1352,
- "playable": 1339,
+ "total": 1353,
+ "playable": 1340,
  "episodes": [
+  {
+   "slug": "theinformation-google-microsoft-2027",
+   "title": "What's Next For Google and Microsoft in 2027?",
+   "channel": "The Information",
+   "date": "2027-01-01",
+   "duration": "4:50",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theinformation-google-microsoft-2027.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2027-01/2027-01-01.html#theinformation-google-microsoft-2027",
+   "source_url": "https://www.youtube.com/watch?v=q9CRQiHKQuk"
+  },
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
    "title": "Doron Zeilberger opines mathematics can only survive AI by becoming an experimental science",
