@@ -1,6 +1,6 @@
 {
- "total": 1350,
- "playable": 1337,
+ "total": 1351,
+ "playable": 1338,
  "episodes": [
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
@@ -49,6 +49,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/davidsenra-year-with-worlds-greatest-founders-2026.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#davidsenra-year-with-worlds-greatest-founders-2026",
    "source_url": "https://www.youtube.com/watch?v=Wk7xonURmR4"
+  },
+  {
+   "slug": "lexfridman-ai-breaking-cryptography-bruce-schneier",
+   "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+   "channel": "Lex Fridman",
+   "date": "2026-12-31",
+   "duration": "6:21",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lexfridman-ai-breaking-cryptography-bruce-schneier.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#lexfridman-ai-breaking-cryptography-bruce-schneier",
+   "source_url": "https://www.youtube.com/watch?v=NljjYWP_4g0"
   },
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
