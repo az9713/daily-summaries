@@ -1,6 +1,6 @@
 {
- "total": 1351,
- "playable": 1338,
+ "total": 1352,
+ "playable": 1339,
  "episodes": [
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
@@ -61,6 +61,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/lexfridman-ai-breaking-cryptography-bruce-schneier.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#lexfridman-ai-breaking-cryptography-bruce-schneier",
    "source_url": "https://www.youtube.com/watch?v=NljjYWP_4g0"
+  },
+  {
+   "slug": "xamualexander-arithmetic-tensor-curve-openai",
+   "title": "Huge batch of math breakthroughs, the arithmetic tensor curve, released by OpenAI, ends 2026!",
+   "channel": "Dr. Samuel Allen Alexander",
+   "date": "2026-12-31",
+   "duration": "5:39",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/xamualexander-arithmetic-tensor-curve-openai.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2026-12/2026-12-31.html#xamualexander-arithmetic-tensor-curve-openai",
+   "source_url": "https://www.youtube.com/watch?v=WnDyNPVCa5Y"
   },
   {
    "slug": "a16zfrontier-power-of-myth-unix-gilgamesh",
