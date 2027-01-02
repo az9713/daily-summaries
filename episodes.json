@@ -1,6 +1,6 @@
 {
- "total": 1353,
- "playable": 1340,
+ "total": 1354,
+ "playable": 1341,
  "episodes": [
   {
    "slug": "theinformation-google-microsoft-2027",
@@ -13,6 +13,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/theinformation-google-microsoft-2027.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2027-01/2027-01-01.html#theinformation-google-microsoft-2027",
    "source_url": "https://www.youtube.com/watch?v=q9CRQiHKQuk"
+  },
+  {
+   "slug": "simonwillison-2026-in-llms-year-of-tools-in-a-loop",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "channel": "Simon Willison's Weblog",
+   "date": "2027-01-01",
+   "duration": "6:17",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/simonwillison-2026-in-llms-year-of-tools-in-a-loop.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2027-01/2027-01-01.html#simonwillison-2026-in-llms-year-of-tools-in-a-loop",
+   "source_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
   },
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
