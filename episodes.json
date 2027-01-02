@@ -1,6 +1,6 @@
 {
- "total": 1355,
- "playable": 1342,
+ "total": 1356,
+ "playable": 1343,
  "episodes": [
   {
    "slug": "theinformation-google-microsoft-2027",
@@ -37,6 +37,18 @@
    "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/somethingbigai-something-big-is-happening-with-ai.mp3",
    "summary_url": "https://az9713.github.io/daily-summaries/2027-01/2027-01-01.html#somethingbigai-something-big-is-happening-with-ai",
    "source_url": "https://www.youtube.com/watch?v=7RbwAjpncT8"
+  },
+  {
+   "slug": "bigtechnology-2027-predictions-cyberattacks-anthropic-backlash",
+   "title": "Big Technology's 2027 Predictions: Cyberattacks, Anthropic Backlash, End of the Interface?",
+   "channel": "Big Technology Podcast",
+   "date": "2027-01-01",
+   "duration": "10:07",
+   "duration_s": null,
+   "hasAudio": true,
+   "audio_url": "https://pub-1840f0208a47452d84fb4970a9a11850.r2.dev/bigtechnology-2027-predictions-cyberattacks-anthropic-backlash.mp3",
+   "summary_url": "https://az9713.github.io/daily-summaries/2027-01/2027-01-01.html#bigtechnology-2027-predictions-cyberattacks-anthropic-backlash",
+   "source_url": "https://www.youtube.com/watch?v=qIaN_5XeLzE"
   },
   {
    "slug": "xamualexander-zeilberger-mathematics-experimental-science",
